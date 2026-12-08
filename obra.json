@@ -44,6 +44,51 @@
     "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/13"
   },
   {
+    "id": "190220",
+    "titulo": "Guston in Equilibrium",
+    "carpeta": "obra/190220_GustonInEquilibrium",
+    "imagenes": [
+      "01_final.jpg",
+      "02_modelo.jpg",
+      "03_proceso.jpg",
+      "04_proceso.jpg",
+      "05_proceso.jpg",
+      "06_proceso.jpg"
+    ],
+    "ano": [
+      "2019"
+    ],
+    "color": [
+      "green",
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "still life",
+      "interior"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "sin destino"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "60 × 40 cm",
+    "imagen": "original"
+  },
+  {
     "id": "030001",
     "titulo": "Mexi Co. (Portrait sentimental)",
     "carpeta": "obra/030001_MexiCo",

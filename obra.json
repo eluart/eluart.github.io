@@ -632,5 +632,130 @@
     "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/0",
     "serie": "Proof of Work",
     "edicion": "6"
+  },
+  {
+    "id": "230608a",
+    "titulo": "Body and Soul",
+    "carpeta": "obra/230608a_BodyandSoul",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "color": [
+      "red",
+      "blue",
+      "gray"
+    ],
+    "motivo": [
+      "figure",
+      "portrait"
+    ],
+    "medidas": "116 × 150 cm",
+    "link": "https://www.singulart.com/en/artworks/eluart-barajas-body-soul-2350022",
+    "ano": [
+      "2023"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "imagen": "original",
+    "serie": "A little bit Sally"
+  },
+  {
+    "id": "230608b",
+    "titulo": "Cool Meditations",
+    "carpeta": "obra/230608b_CoolMeditations",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "color": [
+      "yellow",
+      "blue",
+      "pink"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "architecture",
+      "portrait"
+    ],
+    "medidas": "80 × 120 cm",
+    "link": "https://www.singulart.com/en/artworks/eluart-barajas-cool-meditations-2350002",
+    "ano": [
+      "2023"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "imagen": "original",
+    "serie": "A little bit Sally"
+  },
+  {
+    "id": "230613",
+    "titulo": "Jogger",
+    "serie": "Suspended Animation",
+    "carpeta": "obra/230613_Jogger",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2023"
+    ],
+    "color": [
+      "green",
+      "blue",
+      "pink"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "figure",
+      "landscape"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "imagen generada con IA",
+    "tecnica_en": "AI-generated image",
+    "tecnica_fr": "image générée par IA",
+    "medidas": "2500 × 3750 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/6"
   }
 ]

@@ -375,6 +375,9 @@
     ],
     "exhibicion": [
       "C'est à côté, MAC VAL, 2006"
+    ],
+    "animo": [
+      "calm"
     ]
   },
   {
@@ -405,7 +408,11 @@
       "pintado"
     ],
     "rescate": "2026",
-    "imagen": "rescatada"
+    "imagen": "rescatada",
+    "medidas": "60 × 45 cm",
+    "destino": [
+      "prestado"
+    ]
   },
   {
     "id": "100819",
@@ -671,7 +678,10 @@
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile",
     "imagen": "original",
-    "serie": "A little bit Sally"
+    "serie": "A little bit Sally",
+    "animo": [
+      "happy"
+    ]
   },
   {
     "id": "230608b",
@@ -756,6 +766,9 @@
     "medidas": "2500 × 3750 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/6"
+    "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/6",
+    "animo": [
+      "happy"
+    ]
   }
 ]

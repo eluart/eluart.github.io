@@ -1,19 +1,143 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>—</title>
-  <style>
-    body { margin: 0; overflow: hidden; background: black; }
-    #stage { position: relative; width: 100vw; height: 100vh; }
-    .obra { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
-    .obra img { display: block; width: 100%; height: 100%; user-select: none; pointer-events: none; }
-    .filtro { position: absolute; opacity: 0; background-repeat: no-repeat; pointer-events: none; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eluart</title>
+<style>
+  body { margin: 16px 20px; }
+  #idiomas { font-size: 11px; margin-bottom: 24px; }
+  #idiomas a { color: #0000ee; }
+  #idiomas a.activo { color: #000; text-decoration: none; }
+  #menus select { margin: 0 6px 8px 0; }
+  #cruce { margin-top: 32px; }
+</style>
 </head>
 <body>
-  <div id="stage"></div>
-  <script src="src/system-v2.js"></script>
+
+<div id="idiomas">
+  <a href="#" data-l="en">EN</a> / <a href="#" data-l="fr">FR</a> / <a href="#" data-l="es">ES</a>
+</div>
+
+<div id="menus"></div>
+
+<div id="cruce"></div>
+
+<script>
+// Cada categoría: clave en la dirección, nombre en 3 idiomas, valores.
+// Cada valor: [clave, es, en, fr]. La clave es el nombre que tiene en Figma.
+const CATEGORIAS = [
+  { k: 'color', n: { es: 'color', en: 'color', fr: 'couleur' }, v: [
+    ['green','green','green','vert'], ['pink','pink','pink','rose'], ['blush','blush','blush','rose chair'],
+    ['orange','orange','orange','orange'], ['red','red','red','rouge'], ['yellow','yellow','yellow','jaune'],
+    ['lemon-lime','lemon-lime','lemon-lime','citron vert'], ['cyan','cyan','cyan','cyan'], ['blue','blue','blue','bleu'],
+    ['gray','gray','gray','gris'], ['black','black','black','noir'], ['white','white','white','blanc'],
+    ['magenta','magenta','magenta','magenta'] ] },
+  { k: 'cualidad', n: { es: 'cualidad', en: 'quality', fr: 'qualité' }, v: [
+    ['bright','bright','bright','vif'], ['pale','pale','pale','pâle'], ['dark','dark','dark','sombre'],
+    ['muted','muted','muted','sourd'], ['glossy','glossy','glossy','brillant'], ['matte','matte','matte','mat'],
+    ['rough','rough','rough','rugueux'], ['smooth','smooth','smooth','lisse'] ] },
+  { k: 'animo', n: { es: 'ánimo', en: 'mood', fr: 'humeur' }, v: [
+    ['happy','happy','happy','heureux'], ['sad','sad','sad','triste'], ['calm','calm','calm','calme'],
+    ['nervous','nervous','nervous','nerveux'], ['bored','bored','bored','ennuyé'],
+    ['nostalgic','nostalgic','nostalgic','nostalgique'] ] },
+  { k: 'motivo', n: { es: 'motivo', en: 'motif', fr: 'motif' }, v: [
+    ['landscape','landscape','landscape','paysage'], ['panorama','panorama','panorama','panorama'],
+    ['figure','figure','figure','figure'], ['portrait','portrait','portrait','portrait'],
+    ['still life','still life','still life','nature morte'], ['interior','interior','interior','intérieur'],
+    ['architecture','architecture','architecture','architecture'], ['animal','animal','animal','animal'],
+    ['abstract','abstract','abstract','abstrait'] ] },
+  { k: 'formato', n: { es: 'formato', en: 'format', fr: 'format' }, v: [
+    ['vertical','vertical','vertical','vertical'], ['horizontal','horizontal','horizontal','horizontal'],
+    ['square','square','square','carré'], ['panoramic','panoramic','panoramic','panoramique'],
+    ['irregular','irregular','irregular','irrégulier'] ] },
+  { k: 'ano', n: { es: 'año', en: 'year', fr: 'année' }, v: [] },
+  { k: 'procedimiento', n: { es: 'procedimiento', en: 'process', fr: 'procédé' }, v: [
+    ['pintado','pintado','painted','peint'], ['dibujado','dibujado','drawn','dessiné'],
+    ['fotografiado','fotografiado','photographed','photographié'],
+    ['recortado o pegado','recortado o pegado','cut or pasted','découpé ou collé'],
+    ['construido','construido','built','construit'], ['programado','programado','programmed','programmé'],
+    ['encontrado','encontrado','found','trouvé'], ['transferido','transferido','transferred','transféré'],
+    ['filmado','filmado','filmed','filmé'], ['animado','animado','animated','animé'],
+    ['sonorizado','sonorizado','with sound','sonorisé'], ['glitched','glitched','glitched','glitché'],
+    ['generado','generado','generated','généré'] ] },
+  { k: 'destino', n: { es: 'destino', en: 'fate', fr: 'destin' }, v: [
+    ['sin destino','sin destino','no fate yet','sans destin'], ['vendido','vendido','sold','vendu'],
+    ['regalado','regalado','given away','offert'], ['perdido','perdido','lost','perdu'],
+    ['destruido','destruido','destroyed','détruit'], ['desconocido','desconocido','unknown','inconnu'],
+    ['exhibido','exhibido','exhibited','exposé'], ['publicado','publicado','published','publié'] ] },
+];
+
+// Años: 2003–2010 y 2019–2026. El hueco 2011–2018 es a propósito.
+const anos = CATEGORIAS.find(c => c.k === 'ano');
+for (let a = 2003; a <= 2026; a++) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]);
+
+const TEXTOS = {
+  es: { inicio: '', nada: 'todavía sin imágenes' },
+  en: { inicio: '', nada: 'no images yet' },
+  fr: { inicio: '', nada: 'pas encore d’images' },
+};
+const COL = { es: 1, en: 2, fr: 3 };
+
+let lang = 'es';
+const estado = {};
+
+function leerDireccion() {
+  const p = new URLSearchParams(location.search);
+  if (COL[p.get('lang')]) lang = p.get('lang');
+  for (const c of CATEGORIAS) {
+    const v = p.get(c.k);
+    if (v && c.v.some(x => x[0] === v)) estado[c.k] = v;
+  }
+}
+
+function escribirDireccion() {
+  const p = new URLSearchParams();
+  if (lang !== 'es') p.set('lang', lang);
+  for (const c of CATEGORIAS) if (estado[c.k]) p.set(c.k, estado[c.k]);
+  const q = p.toString();
+  history.replaceState(null, '', q ? '?' + q : location.pathname);
+}
+
+function dibujar() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('#idiomas a').forEach(a => a.classList.toggle('activo', a.dataset.l === lang));
+
+  const menus = document.getElementById('menus');
+  menus.innerHTML = '';
+  for (const c of CATEGORIAS) {
+    const s = document.createElement('select');
+    s.name = c.k;
+    const primera = new Option(c.n[lang], '');
+    s.add(primera);
+    for (const x of c.v) s.add(new Option(x[COL[lang]], x[0]));
+    s.value = estado[c.k] || '';
+    s.addEventListener('change', () => {
+      if (s.value) estado[c.k] = s.value; else delete estado[c.k];
+      escribirDireccion();
+      mostrarCruce();
+    });
+    menus.appendChild(s);
+  }
+  mostrarCruce();
+}
+
+function mostrarCruce() {
+  const partes = CATEGORIAS.filter(c => estado[c.k]).map(c => c.v.find(x => x[0] === estado[c.k])[COL[lang]]);
+  const div = document.getElementById('cruce');
+  if (!partes.length) { div.innerHTML = ''; return; }
+  div.innerHTML = '<p>' + partes.join(' · ') + '</p><p><small>' + TEXTOS[lang].nada + '</small></p>';
+}
+
+document.querySelectorAll('#idiomas a').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  lang = a.dataset.l;
+  escribirDireccion();
+  dibujar();
+}));
+
+leerDireccion();
+dibujar();
+</script>
 </body>
 </html>

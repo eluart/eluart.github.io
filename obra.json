@@ -125,5 +125,45 @@
     "tecnica_fr": "gravure sur canettes de Coca-Cola",
     "documento": "05_texto.pdf",
     "documento_idioma": "fr"
+  },
+  {
+    "id": "070708e",
+    "titulo": "Malibu",
+    "carpeta": "obra/070708e_Malibu",
+    "imagenes": [
+      "01_malibu.jpg"
+    ],
+    "ano": [
+      "2007"
+    ],
+    "color": [
+      "red",
+      "black"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "horizontal",
+      "panoramic"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "exhibido"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "25 × 100 cm",
+    "imagen": "original"
   }
 ]

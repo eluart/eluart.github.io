@@ -211,6 +211,9 @@
     "tecnica_en": "acrylic on canvas",
     "tecnica_fr": "acrylique sur toile",
     "medidas": "40 × 30 cm",
-    "imagen": "original"
+    "imagen": "original",
+    "destino": [
+      "perdido"
+    ]
   }
 ]

@@ -77,7 +77,7 @@ const CATEGORIAS = [
     ['generado','generado','generated','généré'] ] },
   { k: 'destino', n: { es: 'destino', en: 'fate', fr: 'destin' }, v: [
     ['sin destino','sin destino','no fate yet','sans destin'], ['vendido','vendido','sold','vendu'],
-    ['regalado','regalado','given away','offert'], ['perdido','perdido','lost','perdu'],
+    ['regalado','regalado','given away','offert'], ['prestado','prestado','on loan','prêté'], ['perdido','perdido','lost','perdu'],
     ['destruido','destruido','destroyed','détruit'], ['desconocido','desconocido','unknown','inconnu'],
     ['exhibido','exhibido','exhibited','exposé'], ['publicado','publicado','published','publié'] ] },
 ];
@@ -89,7 +89,7 @@ const ORDEN_VALORES = {
   cualidad: ['bright','dark','pale','muted','glossy','matte','rough','smooth'],                                       // pares opuestos
   formato: ['horizontal','vertical','square','panoramic','irregular'],                                                // de lo común a lo raro
   procedimiento: ['dibujado','pintado','recortado o pegado','construido','transferido','fotografiado','filmado','animado','sonorizado','programado','glitched','generado','encontrado'], // de la mano a la máquina
-  destino: ['sin destino','exhibido','publicado','vendido','regalado','perdido','destruido','desconocido'],           // la vida de una obra
+  destino: ['sin destino','exhibido','publicado','vendido','regalado','prestado','perdido','destruido','desconocido'],           // la vida de una obra
 };
 const ALFABETICAS = ['animo', 'motivo']; // sin orden natural: alfabético en cada idioma
 CATEGORIAS.sort((a, b) => ORDEN_CATEGORIAS.indexOf(a.k) - ORDEN_CATEGORIAS.indexOf(b.k));

@@ -79,7 +79,7 @@
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile",
-    "medidas": "60 × 40 cm",
+    "medidas": "40 × 60 cm",
     "imagen": "original"
   },
   {
@@ -263,5 +263,46 @@
     "medidas": "1473 × 882 px",
     "imagen": "original",
     "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/8"
+  },
+  {
+    "id": "090001",
+    "titulo": "Tlacoquemecatl",
+    "serie": "Jóvenes Creadores 2009–2010",
+    "carpeta": "obra/090001_Tlacoquemecatl",
+    "imagenes": [
+      "01_tlacoquemecatl.jpg"
+    ],
+    "ano": [
+      "2009"
+    ],
+    "color": [
+      "gray",
+      "white",
+      "red"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "prestado"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "138 × 159 cm",
+    "imagen": "original"
   }
 ]

@@ -419,7 +419,10 @@
     ],
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
-    "tecnica_fr": "huile sur toile"
+    "tecnica_fr": "huile sur toile",
+    "animo": [
+      "nostalgic"
+    ]
   },
   {
     "id": "100819",
@@ -488,6 +491,9 @@
     "imagen": "original",
     "destino": [
       "sin destino"
+    ],
+    "animo": [
+      "calm"
     ]
   },
   {
@@ -524,6 +530,9 @@
     "imagen": "original",
     "destino": [
       "publicado"
+    ],
+    "animo": [
+      "happy"
     ]
   },
   {
@@ -600,7 +609,10 @@
     "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/1",
     "serie": "GIFs_fORMATOs_vARIABLEs",
     "edicion": "3",
-    "medidas": "2286 × 1604 px"
+    "medidas": "2286 × 1604 px",
+    "animo": [
+      "nervous"
+    ]
   },
   {
     "id": "220106a",

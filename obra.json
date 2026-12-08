@@ -40,7 +40,8 @@
     "tecnica_fr": "peinture numérique à la souris",
     "medidas": "2000 × 2000 px",
     "imagen": "original",
-    "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/13"
+    "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/13",
+    "edicion": "1"
   },
   {
     "id": "190220",
@@ -578,7 +579,10 @@
     "destino": [
       "publicado"
     ],
-    "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/1"
+    "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/1",
+    "serie": "GIFs_fORMATOs_vARIABLEs",
+    "edicion": "3",
+    "medidas": "2286 × 1604 px"
   },
   {
     "id": "220106a",
@@ -619,11 +623,13 @@
     "tecnica": "pintura digital animada",
     "tecnica_en": "animated digital painting",
     "tecnica_fr": "peinture numérique animée",
-    "medidas": "720 × 600 px",
+    "medidas": "900 × 750 px",
     "imagen": "original",
     "animo": [
       "happy"
     ],
-    "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/0"
+    "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/0",
+    "serie": "Proof of Work",
+    "edicion": "6"
   }
 ]

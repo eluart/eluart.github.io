@@ -100,9 +100,9 @@ const anos = CATEGORIAS.find(c => c.k === 'ano');
 for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
 
 const TEXTOS = {
-  es: { rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', proc: 'proceso', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
-  en: { rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', proc: 'process', expo: 'exhibited at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', proc: 'processus', expo: 'exposée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  es: { rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? 'pieza única' : 'edición de ' + n, proc: 'proceso', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', ed: n => n === '1' ? 'unique piece' : 'edition of ' + n, proc: 'process', expo: 'exhibited at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? 'pièce unique' : 'édition de ' + n, proc: 'processus', expo: 'exposée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -208,7 +208,7 @@ function mostrarObras() {
     f.appendChild(l1);
     const pal = w => (lang !== 'es' && PALABRAS[w] && PALABRAS[w][lang]) || w;
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;
-    const datos = [tec, o.medidas && T.medidas + ' ' + pal(o.medidas), o.imagen && T.imagen + ' ' + pal(o.imagen)].filter(Boolean);
+    const datos = [tec, o.medidas && T.medidas + ' ' + pal(o.medidas), o.imagen && T.imagen + ' ' + pal(o.imagen), o.edicion && T.ed(o.edicion)].filter(Boolean);
     if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
     if (o.exhibicion && o.exhibicion.length) {
       const lx = document.createElement('p');

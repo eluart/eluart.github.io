@@ -9,8 +9,10 @@
   #idiomas { font-size: 11px; margin-bottom: 24px; }
   #idiomas a { color: #0000ee; }
   #idiomas a.activo { color: #000; text-decoration: none; }
+  #linea { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  #cruce:empty { display: none; }
   #menus select { margin: 0 6px 8px 0; }
-  #cruce { margin-top: 32px; }
+  body.oscuro, body.oscuro #idiomas a { color: #fff; }
 </style>
 </head>
 <body>
@@ -19,9 +21,10 @@
   <a href="#" data-l="en">EN</a> / <a href="#" data-l="fr">FR</a> / <a href="#" data-l="es">ES</a>
 </div>
 
-<div id="menus"></div>
-
-<div id="cruce"></div>
+<div id="linea">
+  <span id="cruce"></span>
+  <span id="menus"></span>
+</div>
 
 <script>
 // Cada categoría: clave en la dirección, nombre en 3 idiomas, valores.
@@ -79,6 +82,11 @@ const TEXTOS = {
 };
 const COL = { es: 1, en: 2, fr: 3 };
 
+// Fondos: los mismos colores de los cajones en Figma.
+const FONDOS = { green:'#33cc33', pink:'#ff99cc', blush:'#f2d1c4', orange:'#ff6600', red:'#ff0000', yellow:'#ffff00',
+  'lemon-lime':'#ccf226', cyan:'#00ffff', blue:'#3333ff', gray:'#999999', black:'#000000', white:'#ffffff', magenta:'#e500b2' };
+const OSCUROS = ['black', 'blue'];
+
 let lang = 'es';
 const estado = {};
 
@@ -125,8 +133,10 @@ function dibujar() {
 function mostrarCruce() {
   const partes = CATEGORIAS.filter(c => estado[c.k]).map(c => c.v.find(x => x[0] === estado[c.k])[COL[lang]]);
   const div = document.getElementById('cruce');
-  if (!partes.length) { div.innerHTML = ''; return; }
-  div.innerHTML = '<p>' + partes.join(' · ') + '</p><p><small>' + TEXTOS[lang].nada + '</small></p>';
+  div.textContent = partes.join(' · ');
+  const c = estado.color;
+  document.body.style.background = c ? FONDOS[c] : '';
+  document.body.classList.toggle('oscuro', OSCUROS.includes(c));
 }
 
 document.querySelectorAll('#idiomas a').forEach(a => a.addEventListener('click', e => {

@@ -335,7 +335,10 @@
     "tecnica": "letraset sobre tarjeta postal",
     "tecnica_en": "letraset on a postcard",
     "tecnica_fr": "letraset sur carte postale",
-    "imagen": "rescatada"
+    "imagen": "rescatada",
+    "destino": [
+      "desconocido"
+    ]
   },
   {
     "id": "060001a",
@@ -500,7 +503,10 @@
     "tecnica": "pintura digital",
     "tecnica_en": "digital painting",
     "tecnica_fr": "peinture numérique",
-    "imagen": "original"
+    "imagen": "original",
+    "destino": [
+      "publicado"
+    ]
   },
   {
     "id": "230010",
@@ -531,7 +537,11 @@
       "pintado"
     ],
     "rescate": "2026",
-    "imagen": "original"
+    "imagen": "original",
+    "medidas": "150 × 100 cm",
+    "destino": [
+      "publicado"
+    ]
   },
   {
     "id": "250520",
@@ -559,7 +569,11 @@
       "animado"
     ],
     "rescate": "2026",
-    "imagen": "original"
+    "imagen": "original",
+    "destino": [
+      "publicado"
+    ],
+    "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/1"
   },
   {
     "id": "220106a",

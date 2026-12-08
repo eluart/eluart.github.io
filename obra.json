@@ -338,8 +338,8 @@
     "imagen": "rescatada"
   },
   {
-    "id": "060001",
-    "titulo": "Paris Dakar",
+    "id": "060001a",
+    "titulo": "Sin título",
     "carpeta": "obra/060001_ParisDakar",
     "imagenes": [
       "01.jpg"
@@ -364,7 +364,8 @@
       "pintado"
     ],
     "rescate": "2026",
-    "imagen": "rescatada"
+    "imagen": "rescatada",
+    "serie": "Paris Dakar"
   },
   {
     "id": "080001",
@@ -426,9 +427,9 @@
       "publicado"
     ],
     "rescate": "2026",
-    "tecnica": "dibujo para la portada de la revista Shandy",
-    "tecnica_en": "drawing for the cover of Shandy magazine",
-    "tecnica_fr": "dessin pour la couverture de la revue Shandy",
+    "tecnica": "ilustración por encargo para la portada de la revista Shandy",
+    "tecnica_en": "commissioned illustration for the cover of Shandy magazine",
+    "tecnica_fr": "illustration de commande pour la couverture de la revue Shandy",
     "imagen": "original"
   },
   {

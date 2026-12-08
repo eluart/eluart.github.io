@@ -17,7 +17,8 @@
   .obra { margin-bottom: 32px; }
   .obra img { height: 160px; margin: 0 8px 8px 0; vertical-align: top; }
   .ficha { font-size: 13px; max-width: 640px; }
-  .proceso img { height: 48px; margin: 4px 4px 0 0; }
+  .proceso { color: #888; margin-top: 8px; }
+  .proceso img { height: 48px; margin: 4px 4px 0 0; vertical-align: middle; opacity: .7; }
   .ficha p { margin: 4px 0; }
   body.oscuro, body.oscuro #idiomas a { color: #fff; }
 </style>
@@ -86,9 +87,9 @@ const anos = CATEGORIAS.find(c => c.k === 'ano');
 for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
 
 const TEXTOS = {
-  es: { rescate: 'catalogada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en objkt', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
-  en: { rescate: 'catalogued in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on objkt', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { rescate: 'cataloguée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur objkt', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  es: { rescate: 'catalogada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en objkt', proc: 'proceso', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { rescate: 'catalogued in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on objkt', proc: 'process', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { rescate: 'cataloguée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur objkt', proc: 'processus', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -215,6 +216,7 @@ function mostrarObras() {
     if (o.proceso && o.proceso.length) {
       const pr = document.createElement('div');
       pr.className = 'proceso';
+      pr.append(T.proc + ' ');
       for (const im of o.proceso) {
         const i = document.createElement('img');
         i.src = o.carpeta + '/' + im; i.alt = ''; i.loading = 'lazy';

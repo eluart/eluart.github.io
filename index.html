@@ -85,9 +85,9 @@ const anos = CATEGORIAS.find(c => c.k === 'ano');
 for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
 
 const TEXTOS = {
-  es: { rescate: 'rescatada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
-  en: { rescate: 'rescued in', medidas: 'size', imagen: 'image', doc: 'presentation text', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { rescate: 'sauvée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  es: { rescate: 'catalogada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { rescate: 'catalogued in', medidas: 'size', imagen: 'image', doc: 'presentation text', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { rescate: 'cataloguée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {

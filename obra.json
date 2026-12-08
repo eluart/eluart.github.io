@@ -215,5 +215,53 @@
     "destino": [
       "perdido"
     ]
+  },
+  {
+    "id": "240328b",
+    "titulo": "Failed",
+    "serie": "Failed",
+    "carpeta": "obra/240328b_Failed",
+    "imagenes": [
+      "01_failed.jpg"
+    ],
+    "ano": [
+      "2024"
+    ],
+    "color": [
+      "blue",
+      "white",
+      "pink"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "sad",
+      "calm",
+      "nervous",
+      "bored"
+    ],
+    "motivo": [
+      "figure"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "dibujado",
+      "recortado o pegado",
+      "encontrado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "dibujo digital sobre fotografía encontrada",
+    "tecnica_en": "digital drawing on a found photograph",
+    "tecnica_fr": "dessin numérique sur photographie trouvée",
+    "medidas": "1473 × 882 px",
+    "imagen": "original",
+    "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/8"
   }
 ]

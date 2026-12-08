@@ -116,7 +116,7 @@ function dibujar() {
     etiqueta.append(c.n[lang] + ' ');
     const s = document.createElement('select');
     s.name = c.k;
-    s.add(new Option('—', ''));
+    s.add(new Option('', ''));
     for (const x of c.v) s.add(new Option(x[COL[lang]], x[0]));
     s.value = estado[c.k] || '';
     s.addEventListener('change', () => {
@@ -133,7 +133,7 @@ function dibujar() {
 function mostrarCruce() {
   const partes = CATEGORIAS.filter(c => estado[c.k]).map(c => c.v.find(x => x[0] === estado[c.k])[COL[lang]]);
   const div = document.getElementById('cruce');
-  div.innerHTML = partes.length ? '<p>' + partes.join(' · ') + '</p><p><small>' + TEXTOS[lang].nada + '</small></p>' : '';
+  div.textContent = partes.join(' · ');
   const c = estado.color;
   document.body.style.background = c ? FONDOS[c] : '';
   document.body.classList.toggle('oscuro', OSCUROS.includes(c));

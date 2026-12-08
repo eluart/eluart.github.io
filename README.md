@@ -4,3 +4,36 @@ Catálogo de obra. Portada: menús que se cruzan.
 
 El sitio anterior quedó guardado en la rama `archivo-sitio-anterior`.
 
+## Cómo está hecho (tres piezas)
+
+- `index.html`: la página, con los menús y los idiomas. Casi nunca hay que tocarla.
+- `obra/`: una carpeta por obra, con sus imágenes. Ejemplo: `obra/030001_MexiCo/`.
+- `obra.json`: la lista de obras. Cada obra dice su carpeta, sus imágenes y en qué cajones va.
+
+## Cómo agregar una obra, sin ayuda
+
+1. **Sube las imágenes.** En github.com/eluart/eluart.github.io → `Add file` → `Upload files`. Arrastra las imágenes y, en el nombre, escribe la carpeta delante, por ejemplo `obra/040001_Cigar/01_master.jpg`. GitHub crea la carpeta solo. Abajo pulsa `Commit changes`.
+   - Usa nombres sin espacios ni acentos: `01_vista.jpg`, `02_detalle.jpg`.
+   - Para la web basta con imágenes de 1500 px de lado o menos.
+2. **Edita `obra.json`.** Ábrelo → lápiz (editar). Copia un bloque `{ ... }` completo, pégalo después de una coma y cambia los datos:
+
+```
+  {
+    "id": "040001",
+    "titulo": "Cigar",
+    "carpeta": "obra/040001_Cigar",
+    "imagenes": ["01_master.jpg"],
+    "ano": ["2004"],
+    "color": ["orange"],
+    "procedimiento": ["pintado"]
+  }
+```
+
+   - Entre obra y obra va una coma: `}, {`. Después de la última obra no lleva coma.
+   - Los valores se escriben **como se llaman en Figma**: `green`, `pale`, `happy`, `landscape`, `square`, `pintado`, `perdido`…
+   - Categorías posibles: `color`, `cualidad`, `animo`, `motivo`, `formato`, `ano`, `procedimiento`, `destino`.
+   - Una obra puede tener varios valores: `"color": ["red", "white"]`.
+   - Una categoría que no sabes, simplemente no la pongas.
+3. Pulsa `Commit changes`. En uno o dos minutos aparece en eluart.github.io.
+
+Si después de guardar la página sale vacía, casi siempre es una coma de más o de menos en `obra.json`. GitHub marca el error en rojo al abrir el archivo.

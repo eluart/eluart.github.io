@@ -11,7 +11,9 @@
   #idiomas a.activo { color: #000; text-decoration: none; }
   #menus label { display: inline-block; margin: 0 18px 8px 0; }
   #cruce { margin-top: 32px; }
-  #obras { margin-top: 24px; }
+  #obras { margin-top: 24px; margin-bottom: 48px; }
+  #firma { position: fixed; right: 20px; bottom: 12px; font-size: 11px; }
+  body.oscuro #firma a { color: #fff; }
   .obra { margin-bottom: 32px; }
   .obra img { height: 160px; margin: 0 8px 8px 0; vertical-align: top; }
   body.oscuro, body.oscuro #idiomas a { color: #fff; }
@@ -28,6 +30,8 @@
 <div id="cruce"></div>
 
 <div id="obras"></div>
+
+<div id="firma">Eluart · <a href="mailto:eluart@gmail.com">eluart@gmail.com</a></div>
 
 <script>
 // Cada categoría: clave en la dirección, nombre en 3 idiomas, valores.

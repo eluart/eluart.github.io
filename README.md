@@ -35,7 +35,8 @@ El sitio anterior quedó guardado en la rama `archivo-sitio-anterior`.
    - Una obra puede tener varios valores: `"color": ["red", "white"]`.
    - Una categoría que no sabes, simplemente no la pongas.
    - Datos de la ficha (opcionales), en la misma obra: `"rescate": "2026"`, `"tecnica": "óleo sobre tela"`, `"medidas": "50 x 70 cm"`, `"imagen": "original"` (o `rescatada`, `provisional`).
-   - Texto largo (opcional): un archivo `texto.txt` dentro de la carpeta de la obra. Aparece solo debajo de la ficha.
+   - Texto largo (opcional): `texto.es.txt`, `texto.en.txt`, `texto.fr.txt` dentro de la carpeta de la obra (o un solo `texto.txt` para todos los idiomas).
+   - Técnica en otros idiomas: `"tecnica_en"`, `"tecnica_fr"`.
 3. Pulsa `Commit changes`. En uno o dos minutos aparece en eluart.github.io.
 
 Si después de guardar la página sale vacía, casi siempre es una coma de más o de menos en `obra.json`. GitHub marca el error en rojo al abrir el archivo.

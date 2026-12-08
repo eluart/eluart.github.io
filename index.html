@@ -89,6 +89,13 @@ const TEXTOS = {
   en: { rescate: 'rescued in', medidas: 'size', imagen: 'image' },
   fr: { rescate: 'sauvée en', medidas: 'dimensions', imagen: 'image' },
 };
+// Palabras de la ficha que se repiten: se traducen solas
+const PALABRAS = {
+  'desconocidas': { en: 'unknown', fr: 'inconnues' },
+  'original': { en: 'original', fr: 'originale' },
+  'rescatada': { en: 'rescued', fr: 'sauvée' },
+  'provisional': { en: 'provisional', fr: 'provisoire' },
+};
 const COL = { es: 1, en: 2, fr: 3 };
 
 // Fondos: los mismos colores de los cajones en Figma.
@@ -183,11 +190,14 @@ function mostrarObras() {
     const l1 = document.createElement('p');
     l1.textContent = o.titulo + ', ' + (o.ano || []).join(', ') + (o.rescate ? ' · ' + T.rescate + ' ' + o.rescate : '');
     f.appendChild(l1);
-    const datos = [o.tecnica, o.medidas && T.medidas + ' ' + o.medidas, o.imagen && T.imagen + ' ' + o.imagen].filter(Boolean);
+    const pal = w => (lang !== 'es' && PALABRAS[w] && PALABRAS[w][lang]) || w;
+    const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;
+    const datos = [tec, o.medidas && T.medidas + ' ' + pal(o.medidas), o.imagen && T.imagen + ' ' + pal(o.imagen)].filter(Boolean);
     if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
     const l3 = document.createElement('p');
     f.appendChild(l3);
-    fetch(o.carpeta + '/texto.txt').then(r => r.ok ? r.text() : '').then(t => { l3.textContent = t.trim(); });
+    // texto en el idioma elegido (texto.es.txt / texto.en.txt / texto.fr.txt); si no existe, texto.txt
+    fetch(o.carpeta + '/texto.' + lang + '.txt').then(r => r.ok ? r.text() : fetch(o.carpeta + '/texto.txt').then(r2 => r2.ok ? r2.text() : '')).then(t => { l3.textContent = t.trim(); });
     d.appendChild(f);
     caja.appendChild(d);
   }

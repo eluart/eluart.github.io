@@ -365,7 +365,13 @@
     ],
     "rescate": "2026",
     "imagen": "rescatada",
-    "serie": "Paris Dakar"
+    "serie": "Paris Dakar",
+    "destino": [
+      "exhibido"
+    ],
+    "exhibicion": [
+      "C'est à côté, MAC VAL, 2006"
+    ]
   },
   {
     "id": "080001",

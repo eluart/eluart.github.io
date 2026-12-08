@@ -12,7 +12,7 @@
     ],
     "color": [
       "black",
-      "white"
+      "gray"
     ],
     "cualidad": [
       "dark",
@@ -54,8 +54,9 @@
       "2019"
     ],
     "color": [
-      "green",
-      "orange"
+      "gray",
+      "yellow",
+      "lemon-lime"
     ],
     "cualidad": [
       "muted"
@@ -97,7 +98,8 @@
       "2003"
     ],
     "color": [
-      "red"
+      "gray",
+      "white"
     ],
     "cualidad": [
       "bright"
@@ -142,9 +144,8 @@
       "2007"
     ],
     "color": [
-      "red",
-      "orange",
-      "black"
+      "black",
+      "red"
     ],
     "cualidad": [
       "dark"
@@ -187,10 +188,8 @@
       "2004"
     ],
     "color": [
-      "black",
-      "white",
       "gray",
-      "blush"
+      "black"
     ],
     "cualidad": [
       "rough"
@@ -230,8 +229,7 @@
     ],
     "color": [
       "blue",
-      "white",
-      "pink"
+      "gray"
     ],
     "cualidad": [
       "bright"
@@ -277,8 +275,7 @@
     ],
     "color": [
       "gray",
-      "white",
-      "red"
+      "white"
     ],
     "cualidad": [
       "pale"
@@ -316,8 +313,9 @@
       "2005"
     ],
     "color": [
-      "blue",
-      "yellow"
+      "yellow",
+      "white",
+      "orange"
     ],
     "cualidad": [
       "bright"
@@ -355,8 +353,7 @@
       "2006"
     ],
     "color": [
-      "yellow",
-      "green"
+      "yellow"
     ],
     "cualidad": [
       "muted"
@@ -400,8 +397,7 @@
     ],
     "color": [
       "gray",
-      "black",
-      "white"
+      "black"
     ],
     "cualidad": [
       "muted"
@@ -440,6 +436,7 @@
     ],
     "color": [
       "white",
+      "gray",
       "black"
     ],
     "cualidad": [
@@ -477,9 +474,9 @@
       "2020"
     ],
     "color": [
+      "gray",
       "black",
-      "white",
-      "gray"
+      "blue"
     ],
     "cualidad": [
       "muted"
@@ -517,9 +514,8 @@
       "2021"
     ],
     "color": [
-      "pink",
       "cyan",
-      "green"
+      "blush"
     ],
     "cualidad": [
       "bright"
@@ -556,9 +552,9 @@
       "2023"
     ],
     "color": [
-      "blue",
       "gray",
-      "yellow"
+      "blue",
+      "orange"
     ],
     "cualidad": [
       "bright"
@@ -600,7 +596,7 @@
       "2025"
     ],
     "color": [
-      "pink"
+      "magenta"
     ],
     "cualidad": [
       "bright"
@@ -638,13 +634,8 @@
       "2022"
     ],
     "color": [
-      "red",
-      "yellow",
-      "green",
       "blue",
-      "pink",
-      "cyan",
-      "black"
+      "cyan"
     ],
     "cualidad": [
       "bright"
@@ -683,9 +674,9 @@
       "01.jpg"
     ],
     "color": [
-      "red",
-      "blue",
-      "gray"
+      "gray",
+      "orange",
+      "yellow"
     ],
     "motivo": [
       "figure",
@@ -726,9 +717,9 @@
       "01.jpg"
     ],
     "color": [
-      "yellow",
       "blue",
-      "pink"
+      "gray",
+      "blush"
     ],
     "animo": [
       "calm"
@@ -773,9 +764,9 @@
       "2023"
     ],
     "color": [
-      "green",
       "blue",
-      "pink"
+      "black",
+      "gray"
     ],
     "cualidad": [
       "bright"
@@ -818,10 +809,9 @@
       "2026"
     ],
     "color": [
-      "pink",
-      "yellow",
-      "green",
-      "gray"
+      "gray",
+      "red",
+      "orange"
     ],
     "cualidad": [
       "bright"

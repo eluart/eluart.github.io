@@ -188,7 +188,7 @@ function mostrarObras() {
     const f = document.createElement('div');
     f.className = 'ficha';
     const l1 = document.createElement('p');
-    l1.textContent = o.titulo + (o.serie ? ' (' + o.serie + ')' : '') + ', ' + (o.ano || []).join(', ') + (o.rescate && !(o.ano || []).includes(o.rescate) ? ' · ' + T.rescate + ' ' + o.rescate : '');
+    l1.textContent = o.titulo + (o.serie ? ' (' + o.serie + ')' : '') + ', ' + (o.ano || []).join(', ') + (o.rescate ? ' · ' + T.rescate + ' ' + o.rescate : '');
     f.appendChild(l1);
     const pal = w => (lang !== 'es' && PALABRAS[w] && PALABRAS[w][lang]) || w;
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;

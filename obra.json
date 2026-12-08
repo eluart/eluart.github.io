@@ -339,6 +339,9 @@
     "imagen": "rescatada",
     "destino": [
       "desconocido"
+    ],
+    "animo": [
+      "bored"
     ]
   },
   {
@@ -457,7 +460,10 @@
     "tecnica": "ilustración por encargo para la portada de la revista Shandy",
     "tecnica_en": "commissioned illustration for the cover of Shandy magazine",
     "tecnica_fr": "illustration de commande pour la couverture de la revue Shandy",
-    "imagen": "original"
+    "imagen": "original",
+    "animo": [
+      "nervous"
+    ]
   },
   {
     "id": "200129",
@@ -494,7 +500,10 @@
     ],
     "animo": [
       "calm"
-    ]
+    ],
+    "tecnica": "acrílico sobre tela",
+    "tecnica_en": "acrylic on canvas",
+    "tecnica_fr": "acrylique sur toile"
   },
   {
     "id": "211019",
@@ -574,7 +583,10 @@
     "tecnica_en": "oil and charcoal on canvas",
     "tecnica_fr": "huile et fusain sur toile",
     "link": "https://www.singulart.com/en/artworks/eluart-barajas-paris-est-une-f%C3%AAte-2350043",
-    "serie": "A little bit Sally"
+    "serie": "A little bit Sally",
+    "animo": [
+      "nostalgic"
+    ]
   },
   {
     "id": "250520",

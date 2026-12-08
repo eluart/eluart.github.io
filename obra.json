@@ -115,7 +115,8 @@
       "encontrado"
     ],
     "destino": [
-      "perdido"
+      "perdido",
+      "exhibido"
     ],
     "rescate": "2026",
     "tecnica": "grabado sobre latas de Coca-Cola",
@@ -124,7 +125,10 @@
     "tecnica_en": "engraving on Coca-Cola cans",
     "tecnica_fr": "gravure sur canettes de Coca-Cola",
     "documento": "05_texto.pdf",
-    "documento_idioma": "fr"
+    "documento_idioma": "fr",
+    "exhibicion": [
+      "École d'Arts de Rueil-Malmaison, 2003"
+    ]
   },
   {
     "id": "070708e",
@@ -166,6 +170,9 @@
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile",
     "medidas": "25 × 100 cm",
-    "imagen": "original"
+    "imagen": "original",
+    "exhibicion": [
+      "Diploma ENSBA, París, 2007"
+    ]
   }
 ]

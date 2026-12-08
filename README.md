@@ -37,6 +37,7 @@ El sitio anterior quedó guardado en la rama `archivo-sitio-anterior`.
    - Datos de la ficha (opcionales), en la misma obra: `"rescate": "2026"` (año en que se reformateó: aparece como "reformateada en"), `"tecnica": "óleo sobre tela"`, `"medidas": "50 x 70 cm"`, `"imagen": "original"` (o `rescatada`, `provisional`).
    - Texto largo (opcional): `texto.es.txt`, `texto.en.txt`, `texto.fr.txt` dentro de la carpeta de la obra (o un solo `texto.txt` para todos los idiomas).
    - Técnica en otros idiomas: `"tecnica_en"`, `"tecnica_fr"`.
+   - Dónde se exhibió: `"exhibicion": ["Diploma ENSBA, París, 2007"]` (aparece como "exhibida en …").
    - Serie: `"serie": "Mouse Paintings Vol. 1"`. Link a objkt: `"link": "https://objkt.com/tokens/..."`.
    - Documento que acompañaba la obra (PDF, etc.): súbelo a la carpeta y agrega `"documento": "05_texto.pdf"` y, si quieres, su idioma: `"documento_idioma": "fr"`.
 3. Pulsa `Commit changes`. En uno o dos minutos aparece en eluart.github.io.

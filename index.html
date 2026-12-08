@@ -87,9 +87,9 @@ const anos = CATEGORIAS.find(c => c.k === 'ano');
 for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
 
 const TEXTOS = {
-  es: { rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en objkt', proc: 'proceso', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
-  en: { rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on objkt', proc: 'process', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur objkt', proc: 'processus', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  es: { rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en objkt', proc: 'proceso', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on objkt', proc: 'process', expo: 'exhibited at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur objkt', proc: 'processus', expo: 'exposée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -196,6 +196,11 @@ function mostrarObras() {
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;
     const datos = [tec, o.medidas && T.medidas + ' ' + pal(o.medidas), o.imagen && T.imagen + ' ' + pal(o.imagen)].filter(Boolean);
     if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
+    if (o.exhibicion && o.exhibicion.length) {
+      const lx = document.createElement('p');
+      lx.textContent = T.expo + ' ' + o.exhibicion.join(' · ');
+      f.appendChild(lx);
+    }
     if (o.documento) {
       const l4 = document.createElement('p');
       const a = document.createElement('a');

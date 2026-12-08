@@ -76,7 +76,7 @@ const CATEGORIAS = [
 
 // Años: 2003–2010 y 2019–2026. El hueco 2011–2018 es a propósito.
 const anos = CATEGORIAS.find(c => c.k === 'ano');
-for (let a = 2003; a <= 2026; a++) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]);
+for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
 
 const TEXTOS = {
   es: { inicio: '', nada: 'todavía sin imágenes' },

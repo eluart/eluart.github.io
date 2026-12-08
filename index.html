@@ -158,6 +158,7 @@ let OBRAS = [];
 function mostrarObras() {
   const caja = document.getElementById('obras');
   caja.innerHTML = '';
+  if (!CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús
   const elegidas = OBRAS.filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
   for (const o of elegidas) {
     const d = document.createElement('div');

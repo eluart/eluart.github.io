@@ -371,14 +371,18 @@
     "imagen": "rescatada",
     "serie": "Paris Dakar",
     "destino": [
-      "exhibido"
+      "exhibido",
+      "perdido"
     ],
     "exhibicion": [
       "C'est à côté, MAC VAL, 2006"
     ],
     "animo": [
       "calm"
-    ]
+    ],
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
   },
   {
     "id": "080001",
@@ -412,7 +416,10 @@
     "medidas": "60 × 45 cm",
     "destino": [
       "prestado"
-    ]
+    ],
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
   },
   {
     "id": "100819",
@@ -478,7 +485,10 @@
     ],
     "rescate": "2026",
     "medidas": "100 × 150 cm",
-    "imagen": "original"
+    "imagen": "original",
+    "destino": [
+      "sin destino"
+    ]
   },
   {
     "id": "211019",

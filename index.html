@@ -100,9 +100,9 @@ const anos = CATEGORIAS.find(c => c.k === 'ano');
 for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
 
 const TEXTOS = {
-  es: { rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en objkt', proc: 'proceso', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
-  en: { rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on objkt', proc: 'process', expo: 'exhibited at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur objkt', proc: 'processus', expo: 'exposée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  es: { rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', proc: 'proceso', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', proc: 'process', expo: 'exhibited at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', proc: 'processus', expo: 'exposée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -228,7 +228,8 @@ function mostrarObras() {
       const l5 = document.createElement('p');
       const a = document.createElement('a');
       a.href = o.link; a.target = '_blank';
-      a.textContent = T.link;
+      const sitio = o.link.includes('singulart') ? 'Singulart' : o.link.includes('objkt') ? 'objkt' : new URL(o.link).hostname.replace('www.', '');
+      a.textContent = T.link + ' ' + sitio;
       l5.appendChild(a);
       f.appendChild(l5);
     }

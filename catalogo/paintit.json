@@ -1,0 +1,5283 @@
+{
+ "nota": "Generado por tools/construir_paintit.py desde los INDICE de E:\\OBRA. Color y adjetivos salen de los píxeles; \"invisible\" = sin imagen todavía.",
+ "piezas": [
+  {
+   "id": "030001",
+   "titulo": "MexiCo",
+   "anio": 2003,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía",
+    "instalación",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "030002",
+   "titulo": "Mesa redonda",
+   "anio": 2003,
+   "tipo": "pieza",
+   "tecnica": [
+    "dibujo",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "030003",
+   "titulo": "3D 2003",
+   "anio": 2003,
+   "tipo": "pieza",
+   "tecnica": [
+    "3D",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "040001",
+   "titulo": "Cigar variaciones",
+   "anio": 2004,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "040002",
+   "titulo": "The good the bad and the ugly",
+   "anio": 2004,
+   "tipo": "serie",
+   "tecnica": [
+    "fotografía",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "050001",
+   "titulo": "2005",
+   "anio": 2005,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "050002",
+   "titulo": "Calendarios",
+   "anio": 2005,
+   "tipo": "pieza",
+   "tecnica": [
+    "dibujo"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "050003",
+   "titulo": "Collages 2005",
+   "anio": 2005,
+   "tipo": "serie",
+   "tecnica": [
+    "collage",
+    "fotografía",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "050004",
+   "titulo": "Evian",
+   "anio": 2005,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "050112",
+   "titulo": "In search of the miraculous",
+   "anio": 2005,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "050220",
+   "titulo": "Un deux",
+   "anio": 2005,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "050527",
+   "titulo": "Tostada",
+   "anio": 2005,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "051222",
+   "titulo": "Paint it",
+   "anio": 2005,
+   "tipo": "pieza",
+   "tecnica": [
+    "sonido",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060001",
+   "titulo": "Paris Dakar",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060002",
+   "titulo": "Roma",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "fotografía"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060003",
+   "titulo": "Gris",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060004",
+   "titulo": "ERM",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060005",
+   "titulo": "Sin título (amarillo)",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060006",
+   "titulo": "Sin título (onions)",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060007",
+   "titulo": "Sin título (dunas y rocas)",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060008",
+   "titulo": "Zones",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060009",
+   "titulo": "Rain-bow",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060010",
+   "titulo": "Sin título (superficie)",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060011",
+   "titulo": "Turbulence",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060012",
+   "titulo": "Sin título (horizontes y hojas de palma)",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060013",
+   "titulo": "Hojas de palma",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "060921",
+   "titulo": "Rock n roll",
+   "anio": 2006,
+   "tipo": "pieza",
+   "tecnica": [
+    "acción",
+    "dibujo"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070001",
+   "titulo": "Cicero",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070002",
+   "titulo": "Fleur",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070003",
+   "titulo": "Horizontal",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070004",
+   "titulo": "Inferno",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070005",
+   "titulo": "Rossolis",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070006",
+   "titulo": "Untitled first",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070007",
+   "titulo": "Twinpeaks",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070008",
+   "titulo": "Sin título (fractal)",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070213a",
+   "titulo": "Mobile Eye",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070213b",
+   "titulo": "Girl's dream",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "video"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070312",
+   "titulo": "Diploma",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070703",
+   "titulo": "Dolores",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070705a",
+   "titulo": "2Negative",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070705b",
+   "titulo": "Climax or Negative",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708a",
+   "titulo": "Amazonas",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708b",
+   "titulo": "Café naranja",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708c",
+   "titulo": "Cascades d'eau bleu",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708d",
+   "titulo": "Fin de peinture",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708e",
+   "titulo": "Malibu",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708f",
+   "titulo": "Mambo",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708g",
+   "titulo": "Morado",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708h",
+   "titulo": "Paysage isolée",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708i",
+   "titulo": "Rumba",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708j",
+   "titulo": "Samba",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708k",
+   "titulo": "Serpiente",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708l",
+   "titulo": "Venus Sunrise",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070708m",
+   "titulo": "Venus Sunrise 2",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070709a",
+   "titulo": "Atmosphere",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070709b",
+   "titulo": "Azul",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070709c",
+   "titulo": "Braun Sugar",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070709d",
+   "titulo": "Cancún",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070709e",
+   "titulo": "Crimson King",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070709f",
+   "titulo": "Púrpura",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070713a",
+   "titulo": "Eden",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070713b",
+   "titulo": "Valparaíso",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070715a",
+   "titulo": "Gospel",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070715b",
+   "titulo": "Jaunâtre",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070715c",
+   "titulo": "Lost",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070715d",
+   "titulo": "Orange marron",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070715e",
+   "titulo": "Rastaquère",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070715f",
+   "titulo": "Salvation Army",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070715g",
+   "titulo": "Vallarta",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "070715h",
+   "titulo": "Verdâtre",
+   "anio": 2007,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "080001",
+   "titulo": "Paris sous la neige",
+   "anio": 2008,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "080002",
+   "titulo": "Sin título (Homero)",
+   "anio": 2008,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "080003",
+   "titulo": "Sin título (Dalton)",
+   "anio": 2008,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "080004",
+   "titulo": "Sens du poil",
+   "anio": 2008,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "080623",
+   "titulo": "Montaje frontal",
+   "anio": 2008,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090001",
+   "titulo": "Tlacoquemecatl",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090002",
+   "titulo": "Celosía fachada",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090003",
+   "titulo": "Tlacoquemecatl reflejo",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090004",
+   "titulo": "Celosía fachada chica",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090005",
+   "titulo": "Palmeras en sombra china",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090130",
+   "titulo": "Banana dancer",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090203",
+   "titulo": "Dibujos 2009",
+   "anio": 2009,
+   "tipo": "serie",
+   "tecnica": [
+    "dibujo"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090212",
+   "titulo": "Hombre globo",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090215",
+   "titulo": "wwm",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090216a",
+   "titulo": "Bellas Artes",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090216b",
+   "titulo": "Guibe",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090216c",
+   "titulo": "Mujer",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090216d",
+   "titulo": "Source",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "090331",
+   "titulo": "Cokecars",
+   "anio": 2009,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "100413",
+   "titulo": "Sin título (Casa Pedregal)",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "100414",
+   "titulo": "Casa sobre jardín",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "100415",
+   "titulo": "Quinta fachada",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "100503",
+   "titulo": "Patio rosa",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "100624",
+   "titulo": "Casa y jardín",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "100713",
+   "titulo": "Dibujos 2010",
+   "anio": 2010,
+   "tipo": "serie",
+   "tecnica": [
+    "dibujo",
+    "fotografía"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "100730",
+   "titulo": "León en la terraza",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "100804",
+   "titulo": "Loos",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "100805",
+   "titulo": "Árbol frente a edificio",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "100819",
+   "titulo": "Shandy",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "101008",
+   "titulo": "Estudio para coladera",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "dibujo"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "101014",
+   "titulo": "Geometrías negativas",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "101110",
+   "titulo": "En curso",
+   "anio": 2010,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía",
+    "instalación"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "111003",
+   "titulo": "Drawings 2011",
+   "anio": 2011,
+   "tipo": "serie",
+   "tecnica": [
+    "dibujo"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "120001",
+   "titulo": "Mural",
+   "anio": 2012,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "160320",
+   "titulo": "Moviendo a México",
+   "anio": 2016,
+   "tipo": "serie",
+   "tecnica": [
+    "digital",
+    "fotografía"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190112",
+   "titulo": "Calavera con flores",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190115",
+   "titulo": "Picture Compositions 2019",
+   "anio": 2019,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190116",
+   "titulo": "Composición con cuerda y maceta",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190203",
+   "titulo": "Composición con maceta",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190220",
+   "titulo": "Guston in Equilibrium",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190224",
+   "titulo": "Alegoría",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190312",
+   "titulo": "Strange Magritte",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190320",
+   "titulo": "Drawings 2019",
+   "anio": 2019,
+   "tipo": "serie",
+   "tecnica": [
+    "dibujo"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190323a",
+   "titulo": "Ensayo para Pancho",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190323b",
+   "titulo": "Sequía",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190420",
+   "titulo": "Man Seated on the Grass Smoking",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190507",
+   "titulo": "Pancho",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190510",
+   "titulo": "Photos 2019",
+   "anio": 2019,
+   "tipo": "serie",
+   "tecnica": [
+    "fotografía"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190706",
+   "titulo": "Digital 2019",
+   "anio": 2019,
+   "tipo": "serie",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190717a",
+   "titulo": "Pirate Landscape",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190717b",
+   "titulo": "Toxic Swamp",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190730",
+   "titulo": "Light and Shadows",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190815",
+   "titulo": "Jardín Interior",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190819",
+   "titulo": "Paradise",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "190823",
+   "titulo": "Mall",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "191029",
+   "titulo": "Frankenstein",
+   "anio": 2019,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200001",
+   "titulo": "Not Label",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200002",
+   "titulo": "Aftermath",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía",
+    "pintura",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200003",
+   "titulo": "Left axis",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "dibujo",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200108",
+   "titulo": "Conquistador",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200111",
+   "titulo": "No Name",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200118",
+   "titulo": "No Name 2",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200121",
+   "titulo": "Drawings 2020",
+   "anio": 2020,
+   "tipo": "serie",
+   "tecnica": [
+    "dibujo"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200123",
+   "titulo": "Slot",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200129",
+   "titulo": "Wise Sorrow",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200130",
+   "titulo": "Digital 2020",
+   "anio": 2020,
+   "tipo": "serie",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200216",
+   "titulo": "No Name 3",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200318",
+   "titulo": "Hidden Holes",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200420",
+   "titulo": "Venice Bungalow",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200430",
+   "titulo": "Modern Thoughts",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200505",
+   "titulo": "Falling Landscape",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "dibujo",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200527",
+   "titulo": "Studies 2020",
+   "anio": 2020,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200601a",
+   "titulo": "Heavied",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200601b",
+   "titulo": "Societe des femmes perdues",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200603",
+   "titulo": "Red Eyes",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "200623",
+   "titulo": "Ataraxia",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "201018",
+   "titulo": "The Other and The Order",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "fotografía",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "201210",
+   "titulo": "Demotion",
+   "anio": 2020,
+   "tipo": "pieza",
+   "tecnica": [
+    "código",
+    "dibujo",
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "210104",
+   "titulo": "Paintings 2021",
+   "anio": 2021,
+   "tipo": "serie",
+   "tecnica": [
+    "fotografía",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "210105a",
+   "titulo": "Drawings 2021",
+   "anio": 2021,
+   "tipo": "serie",
+   "tecnica": [
+    "dibujo",
+    "fotografía"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "210105b",
+   "titulo": "Studies 2021",
+   "anio": 2021,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "210520",
+   "titulo": "Digital Fix",
+   "anio": 2021,
+   "tipo": "serie",
+   "tecnica": [
+    "digital",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "211019",
+   "titulo": "BARROQUE",
+   "anio": 2021,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "211029",
+   "titulo": "Digital Movement",
+   "anio": 2021,
+   "tipo": "serie",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "211103",
+   "titulo": "Digital Fix Part 2",
+   "anio": 2021,
+   "tipo": "serie",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "211122",
+   "titulo": "Digital Fix Part 3",
+   "anio": 2021,
+   "tipo": "serie",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220001",
+   "titulo": "black ball",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220002",
+   "titulo": "David",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220003",
+   "titulo": "Led screen with plants",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220004",
+   "titulo": "soft",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220005",
+   "titulo": "the nothing yet",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220106a",
+   "titulo": "Addicted to Theory",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "dibujo",
+    "digital"
+   ],
+   "imagen": "assets/obra/220106a_addicted-to-theory.gif",
+   "color": "333399",
+   "adjetivos": [
+    "grey-ish",
+    "cold",
+    "loud",
+    "nervous",
+    "half-full",
+    "vertical",
+    "electric",
+    "moving"
+   ]
+  },
+  {
+   "id": "220106b",
+   "titulo": "SDF",
+   "anio": 2022,
+   "tipo": "serie",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220112a",
+   "titulo": "loop",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220112b",
+   "titulo": "the game",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220118a",
+   "titulo": "Confusion of Tongues After Dore",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220118b",
+   "titulo": "MINT YOUR MIND",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220124a",
+   "titulo": "cohete",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220124b",
+   "titulo": "Mid Urban Haiku",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": "assets/obra/220124b_mid-urban-haiku.jpg",
+   "color": "996666",
+   "adjetivos": [
+    "grey-ish",
+    "warm",
+    "quiet",
+    "breathing",
+    "empty",
+    "square-ish"
+   ]
+  },
+  {
+   "id": "220129",
+   "titulo": "Cassandra Complex",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": "assets/obra/220129_cassandra-complex.jpg",
+   "color": "663333",
+   "adjetivos": [
+    "grey-ish",
+    "cold",
+    "loud",
+    "breathing",
+    "half-full",
+    "square-ish",
+    "electric"
+   ]
+  },
+  {
+   "id": "220130",
+   "titulo": "Gober",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220203",
+   "titulo": "Aping Apes",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220204a",
+   "titulo": "Quantum Leap",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220204b",
+   "titulo": "under tezos",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220208",
+   "titulo": "ongoing",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220210a",
+   "titulo": "Impossible Mission",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220210b",
+   "titulo": "pool",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220212",
+   "titulo": "Carbon Footprints Hut Hunt",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": "assets/obra/220212_carbon-footprints-hut-hunt.gif",
+   "color": "996633",
+   "adjetivos": [
+    "grey-ish",
+    "warm",
+    "loud",
+    "breathing",
+    "half-full",
+    "square-ish",
+    "hungry",
+    "moving"
+   ]
+  },
+  {
+   "id": "220215a",
+   "titulo": "Rain Machine at Zen Temple",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220215b",
+   "titulo": "traps",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220215c",
+   "titulo": "tv on the table",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220218",
+   "titulo": "horse in the city",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": "assets/obra/220218_horse-in-the-city.jpg",
+   "color": "FFFFFF",
+   "adjetivos": [
+    "bright",
+    "cold",
+    "humming",
+    "breathing",
+    "crowded",
+    "square-ish"
+   ]
+  },
+  {
+   "id": "220222a",
+   "titulo": "Communist Party",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220222b",
+   "titulo": "two solutions",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220224",
+   "titulo": "Tools",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220301",
+   "titulo": "Malvinas",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": "assets/obra/220301_malvinas.jpg",
+   "color": "663333",
+   "adjetivos": [
+    "grey-ish",
+    "warm",
+    "loud",
+    "breathing",
+    "half-full",
+    "square-ish",
+    "hungry"
+   ]
+  },
+  {
+   "id": "220303",
+   "titulo": "Parachute",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220305",
+   "titulo": "untitled house",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220308",
+   "titulo": "clip city",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220319a",
+   "titulo": "Heart of Stone",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220319b",
+   "titulo": "universal rythm",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220405a",
+   "titulo": "skeleton letters",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220405b",
+   "titulo": "things dont touch",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220406",
+   "titulo": "abril 2022 BW Digital Paintings",
+   "anio": 2022,
+   "tipo": "serie",
+   "tecnica": [
+    "digital",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "220406-door",
+   "titulo": "door in E minor",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/220406_door-in-e-minor.jpg",
+   "color": "333333",
+   "adjetivos": [
+    "grey-ish",
+    "cold",
+    "quiet",
+    "nervous",
+    "half-full",
+    "square-ish"
+   ]
+  },
+  {
+   "id": "220406-fools",
+   "titulo": "fools",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/220406_fools.jpg",
+   "color": "333333",
+   "adjetivos": [
+    "grey-ish",
+    "cold",
+    "quiet",
+    "nervous",
+    "half-full",
+    "square-ish"
+   ]
+  },
+  {
+   "id": "220825",
+   "titulo": "so oil",
+   "anio": 2022,
+   "tipo": "pieza",
+   "tecnica": [
+    "3D",
+    "digital",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230001",
+   "titulo": "Autocinema",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230003",
+   "titulo": "Bill_s Gate",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230004",
+   "titulo": "couple watching the waves",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230005",
+   "titulo": "LAGARDE BIRD FERRERO",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230006",
+   "titulo": "man woman",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230007",
+   "titulo": "Memories in AI 01",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230008",
+   "titulo": "memories no 1",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230009",
+   "titulo": "Memories No 2",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230010",
+   "titulo": "Paris est une fete",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230011",
+   "titulo": "reposo",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230012",
+   "titulo": "test cezanne",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230013",
+   "titulo": "tropical",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230014",
+   "titulo": "Xi Jing Cups",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "230608a",
+   "titulo": "Body and Soul",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/230608a_body-and-soul.jpg",
+   "color": "FFFFFF",
+   "adjetivos": [
+    "bright",
+    "warm",
+    "quiet",
+    "breathing",
+    "half-full",
+    "vertical",
+    "smells like paper"
+   ]
+  },
+  {
+   "id": "230608b",
+   "titulo": "Cool Meditations",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/230608b_cool-meditations.jpg",
+   "color": "FFFFFF",
+   "adjetivos": [
+    "bright",
+    "cold",
+    "quiet",
+    "nervous",
+    "half-full",
+    "square-ish",
+    "smells like paper"
+   ]
+  },
+  {
+   "id": "230613",
+   "titulo": "jogger",
+   "anio": 2023,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240104",
+   "titulo": "Paleta",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240112",
+   "titulo": "Wet_paintings_Fresh_Paint",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240115",
+   "titulo": "Caveman",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240119a",
+   "titulo": "Epifanía",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240119b",
+   "titulo": "Ligia y JJ",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240124",
+   "titulo": "Very Bart",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240126",
+   "titulo": "Painter with frog",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240129",
+   "titulo": "Eyeball Pepe",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240214",
+   "titulo": "calavera pintando",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240217",
+   "titulo": "Pintura_3D",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240218a",
+   "titulo": "Into The Void",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240218b",
+   "titulo": "Skull with Paint",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240221a",
+   "titulo": "Anxiety",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240221b",
+   "titulo": "Painter and Model",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240225",
+   "titulo": "paint 98",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240226a",
+   "titulo": "Explanation",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240226b",
+   "titulo": "Holbein",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240226c",
+   "titulo": "Terminator",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240227",
+   "titulo": "Activision",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240303a",
+   "titulo": "Fait divers",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240303b",
+   "titulo": "GAMMA",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240303c",
+   "titulo": "I want Bitcoin",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240304a",
+   "titulo": "Dancing skulls",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240304b",
+   "titulo": "Rhythm and Bones",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240304c",
+   "titulo": "Stage Lights",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240305",
+   "titulo": "Symmetrical and Radial",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240306",
+   "titulo": "In and Out",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240307",
+   "titulo": "Time Is On Your Side",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240308a",
+   "titulo": "Robot",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240308b",
+   "titulo": "Tevelisa Presenta",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240309",
+   "titulo": "GM",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240310a",
+   "titulo": "Erased",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240310b",
+   "titulo": "lets talk",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240312",
+   "titulo": "Hand Rigging",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240313",
+   "titulo": "Dosis",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240314a",
+   "titulo": "3DDOSIS",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240314b",
+   "titulo": "Performing Two Actions in One Scene",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240315a",
+   "titulo": "Cowboys and Aliens",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240315b",
+   "titulo": "Hidden Faces On Landscapes",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240317",
+   "titulo": "Scenes from the Moon",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240318",
+   "titulo": "The Head and the Wall",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240319",
+   "titulo": "A world without Guns",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240320a",
+   "titulo": "Abstract Test_Horror Show",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240320b",
+   "titulo": "Bravo",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240321a",
+   "titulo": "Ahh Rose",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240321b",
+   "titulo": "Can't Take You Out of My Eye",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240321c",
+   "titulo": "Expression of Terror",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240321d",
+   "titulo": "Study of Head Hitler",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240322",
+   "titulo": "Siquieros W Automatic Hand",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240323",
+   "titulo": "Jose Luis Cuevas",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240324",
+   "titulo": "The tragic story of the man with the two mice instead of hands",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240326",
+   "titulo": "TOC",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240327",
+   "titulo": "PROCEDURAL CUTE",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240328",
+   "titulo": "Bubble Gummers",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240329",
+   "titulo": "Meshy",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240401a",
+   "titulo": "Bored Gods",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240401b",
+   "titulo": "NOT DEFINED",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240401c",
+   "titulo": "squeeze release",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240402",
+   "titulo": "sin titulo",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240404a",
+   "titulo": "3D Digital Sculptures No Motion",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "3D",
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240404b",
+   "titulo": "Tech objects",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240405",
+   "titulo": "sin titulo",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240407",
+   "titulo": "AI",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240408",
+   "titulo": "CARITA",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240409",
+   "titulo": "CUBE",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240410",
+   "titulo": "SHOW3D",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240411",
+   "titulo": "SHOW",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240412",
+   "titulo": "SNOOPY_FRESH",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240413",
+   "titulo": "STRANGE FRUIT",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240415",
+   "titulo": "GROUNDED",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240416",
+   "titulo": "WIRES_AND_FLOWERS",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240417a",
+   "titulo": "PAINTINGS_PILLOW",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240417b",
+   "titulo": "The dreamer",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240420",
+   "titulo": "BRAINBELLY",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240422",
+   "titulo": "JFK",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240423",
+   "titulo": "NODREAMSFORJOE",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240425",
+   "titulo": "JOE HOUSE",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240430",
+   "titulo": "JOE AND NETFLIX",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240501",
+   "titulo": "PIXEL BOX GREEN",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240502",
+   "titulo": "PIXEL BOX",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240503",
+   "titulo": "JOE",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "240507",
+   "titulo": "ISOMETRICOS",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250105",
+   "titulo": "My Brain on my Belly",
+   "anio": 2024,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "2025-chocamos",
+   "titulo": "Chocamos",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/2025_chocamos.jpg",
+   "color": "FFFFFF",
+   "adjetivos": [
+    "bright",
+    "cold",
+    "quiet",
+    "nervous",
+    "crowded",
+    "square-ish",
+    "smells like paper",
+    "too much coffee"
+   ]
+  },
+  {
+   "id": "2025-entretenimiento",
+   "titulo": "Entretenimiento",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/2025_entretenimiento.jpg",
+   "color": "333333",
+   "adjetivos": [
+    "grey-ish",
+    "warm",
+    "humming",
+    "nervous",
+    "crowded",
+    "square-ish",
+    "too much coffee"
+   ]
+  },
+  {
+   "id": "2025-grb",
+   "titulo": "GRB",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/2025_grb.jpg",
+   "color": "333333",
+   "adjetivos": [
+    "grey-ish",
+    "warm",
+    "humming",
+    "nervous",
+    "crowded",
+    "square-ish",
+    "too much coffee"
+   ]
+  },
+  {
+   "id": "2025-letssee",
+   "titulo": "Let's see",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/2025_lets-see.jpg",
+   "color": "336666",
+   "adjetivos": [
+    "grey-ish",
+    "cold",
+    "humming",
+    "nervous",
+    "crowded",
+    "square-ish",
+    "too much coffee"
+   ]
+  },
+  {
+   "id": "2025-nometoques",
+   "titulo": "No me toques",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/2025_no-me-toques.jpg",
+   "color": "666666",
+   "adjetivos": [
+    "bright",
+    "warm",
+    "humming",
+    "breathing",
+    "half-full",
+    "square-ish"
+   ]
+  },
+  {
+   "id": "2025-undavid",
+   "titulo": "Un David",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/2025_un-david.jpg",
+   "color": "999999",
+   "adjetivos": [
+    "bright",
+    "cold",
+    "quiet",
+    "breathing",
+    "half-full",
+    "square-ish",
+    "smells like paper"
+   ]
+  },
+  {
+   "id": "250103a",
+   "titulo": "Arquitorturas",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250103b",
+   "titulo": "Invasiones",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250103c",
+   "titulo": "Isometric Piping",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250105",
+   "titulo": "Las Bellas Artes",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250106",
+   "titulo": "Museo",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250107",
+   "titulo": "Rodeo",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250112",
+   "titulo": "Crying Robots",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250114",
+   "titulo": "Maquinizaciones",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250117a",
+   "titulo": "Demotion",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250117b",
+   "titulo": "Ruido Influencia",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "sonido"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250119",
+   "titulo": "ONE POINT PERSPECTIVE",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250121",
+   "titulo": "TODO SUCEDE ADENTRO",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": "assets/obra/250121_todo-sucede-adentro.jpg",
+   "color": "666666",
+   "adjetivos": [
+    "grey-ish",
+    "warm",
+    "humming",
+    "breathing",
+    "crowded",
+    "square-ish"
+   ]
+  },
+  {
+   "id": "250125a",
+   "titulo": "FLAT PIXEL",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250125b",
+   "titulo": "Strange Rocks",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250129",
+   "titulo": "Neurosis",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250131",
+   "titulo": "Fast and Cheap",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250209",
+   "titulo": "Robot Wants to Be Human_AI",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250213a",
+   "titulo": "Ansiedad o Angustia Nose",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250213b",
+   "titulo": "SpacesBetween",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250214",
+   "titulo": "Dissolved",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250221a",
+   "titulo": "I might be a rat",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250221b",
+   "titulo": "very simple skulls",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250222a",
+   "titulo": "Cinema Golden Choice",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250222b",
+   "titulo": "Intro",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250222c",
+   "titulo": "It was hard to have fun before the internet",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250223a",
+   "titulo": "SiestaReconstructiva",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250223b",
+   "titulo": "TryingToTurnOff",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250225",
+   "titulo": "BandTheCommunists",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250311",
+   "titulo": "Intermezzo",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "sonido"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250314",
+   "titulo": "veilsofreality",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250318a",
+   "titulo": "Ivbeentrying",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250318b",
+   "titulo": "trying to glitch with all my heart",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "digital",
+    "web"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250323",
+   "titulo": "Remix",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250402",
+   "titulo": "war",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250403",
+   "titulo": "Born Again",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250412",
+   "titulo": "Blender Films",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "3D"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250414",
+   "titulo": "FrictionFiction",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "3D"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250415a",
+   "titulo": "Robos",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250415b",
+   "titulo": "UAR workflow",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250416",
+   "titulo": "Polaroids",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250419a",
+   "titulo": "QuemandoRecuerdos",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250419b",
+   "titulo": "untitleduntiltled",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250424",
+   "titulo": "DrawEx",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250428",
+   "titulo": "lamanoinvisible",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250507",
+   "titulo": "LetsDraw",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250509",
+   "titulo": "Entrevista",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "video"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250511",
+   "titulo": "cords",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250513",
+   "titulo": "OOO",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250520",
+   "titulo": "formato variable",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250530",
+   "titulo": "Imagenes que hablan",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250602",
+   "titulo": "Horses",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250606",
+   "titulo": "Drawings",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "dibujo"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250608",
+   "titulo": "hyperobjects",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250611",
+   "titulo": "Curtain",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250614",
+   "titulo": "LRT",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250618",
+   "titulo": "Architecture",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250622",
+   "titulo": "Grok Conversation",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250626",
+   "titulo": "Blender Fictional Installations",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "3D"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250628",
+   "titulo": "The Host",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250629a",
+   "titulo": "dinamicas de intregracion",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "250629b",
+   "titulo": "versus",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "251206",
+   "titulo": "Midjourney Era",
+   "anio": 2025,
+   "tipo": "pieza",
+   "tecnica": [
+    "desconocida"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "251212",
+   "titulo": "PURE PHOTOSHOP",
+   "anio": 2025,
+   "tipo": "serie",
+   "tecnica": [
+    "fotografía"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  },
+  {
+   "id": "251231",
+   "titulo": "DIGITAL MOUSE PAINTINGS",
+   "anio": 2026,
+   "tipo": "serie",
+   "tecnica": [
+    "3D",
+    "digital",
+    "pintura"
+   ],
+   "imagen": null,
+   "color": null,
+   "adjetivos": [
+    "invisible"
+   ]
+  }
+ ]
+}

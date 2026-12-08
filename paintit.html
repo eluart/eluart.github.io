@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>paint it</title>
+<style>
+html,body{margin:0;min-height:100%;font-family:Arial,Helvetica,sans-serif}
+body{padding:40px 16px 80px}
+#menus{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 26px;align-items:flex-start}
+.col{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.col label{font-size:12px}
+select{font-family:Arial,Helvetica,sans-serif;font-size:13px}
+#nombre{font-size:20px;align-self:center}
+#lista{display:flex;flex-direction:column;align-items:center;gap:22px;margin-top:46px}
+.obra{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;text-align:center}
+.obra img{max-width:min(420px,90vw);display:block}
+.obra small{font-size:11px;opacity:.75}
+#cuenta{font-size:11px;text-align:center;margin-top:24px;min-height:1em}
+a{color:inherit}
+</style>
+</head>
+<body>
+<div id="menus">
+  <div id="nombre">paint it</div>
+</div>
+<div id="cuenta"></div>
+<div id="lista"></div>
+
+<script>
+// Eluart. Un archivo que se recorre como "Paint it" (2005): menús, no páginas.
+// Cada menú filtra; se pueden combinar. Si eliges un color, la página se pinta de ese color.
+const DIAS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+const WEB=[];for(const r of['00','33','66','99','CC','FF'])for(const g of['00','33','66','99','CC','FF'])for(const b of['00','33','66','99','CC','FF'])WEB.push(r+g+b);
+const menus=[
+  {k:'anio',   t:'años',        v:p=>p.anio?[String(p.anio)]:[]},
+  {k:'color',  t:'color',       v:p=>p.color?[p.color]:[], todos:WEB},
+  {k:'adj',    t:'cómo se ve',  v:p=>p.adjetivos||[]},
+  {k:'tec',    t:'técnica',     v:p=>p.tecnica||[]},
+  {k:'tipo',   t:'pieza o serie',v:p=>[p.tipo]},
+  {k:'dia',    t:'qué día nació',v:p=>{const m=/^(\d{2})(\d{2})(\d{2})/.exec(p.id||'');if(!m||m[2]==='00'||m[3]==='00')return['no se sabe'];const d=new Date(2000+ +m[1],+m[2]-1,+m[3]);return isNaN(d)?['no se sabe']:[DIAS[d.getDay()]]}},
+  {k:'letra',  t:'empieza con', v:p=>[(p.titulo||'?').trim()[0].toUpperCase()]},
+  {k:'largo',  t:'cuántas letras',v:p=>{const n=(p.titulo||'').replace(/\s/g,'').length;return[n<6?'pocas':n<14?'algunas':'demasiadas']}},
+];
+const sel={};let P=[];
+function lum(c){const r=parseInt(c.slice(0,2),16),g=parseInt(c.slice(2,4),16),b=parseInt(c.slice(4),16);return .299*r+.587*g+.114*b}
+function pinta(c){document.body.style.background='#'+c;document.body.style.color=lum(c)<110?'#fff':'#000'}
+function arma(){
+  const box=document.getElementById('menus');
+  for(const m of menus){
+    const cnt={};for(const p of P)for(const v of m.v(p))cnt[v]=(cnt[v]||0)+1;
+    let vals=m.todos?m.todos:Object.keys(cnt);
+    if(!m.todos)vals.sort((a,b)=>isNaN(a)||isNaN(b)?a.localeCompare(b,'es'):a-b);
+    const c=document.createElement('div');c.className='col';
+    const l=document.createElement('label');l.textContent=m.t;
+    const s=document.createElement('select');s.innerHTML='<option value="">—</option>';
+    for(const v of vals){const o=document.createElement('option');o.value=v;o.textContent=(m.k==='color'?'#':'')+v+(cnt[v]?'  ('+cnt[v]+')':'');s.appendChild(o)}
+    s.onchange=()=>{sel[m.k]=s.value;if(m.k==='color'&&s.value)pinta(s.value);muestra();guarda()};
+    m.s=s;c.append(l,s);box.appendChild(c);
+  }
+}
+function muestra(){
+  const activos=menus.filter(m=>sel[m.k]);
+  const lista=document.getElementById('lista'),cuenta=document.getElementById('cuenta');lista.innerHTML='';
+  if(!activos.length){cuenta.textContent='';return}
+  const r=P.filter(p=>activos.every(m=>m.v(p).includes(sel[m.k])));
+  cuenta.textContent=r.length?r.length+(r.length===1?' obra':' obras'):'nada. silencio.';
+  for(const p of r){
+    const d=document.createElement('div');d.className='obra';
+    if(p.imagen){const i=document.createElement('img');i.src=p.imagen;i.alt=p.titulo;i.loading='lazy';d.appendChild(i)}
+    const t=document.createElement('div');t.textContent=p.titulo;d.appendChild(t);
+    const s=document.createElement('small');s.textContent=[p.anio,(p.tecnica||[]).join(', ')].filter(Boolean).join(' · ');d.appendChild(s);
+    lista.appendChild(d);
+  }
+}
+function guarda(){const q=menus.filter(m=>sel[m.k]).map(m=>m.k+'='+encodeURIComponent(sel[m.k])).join('&');try{history.replaceState(null,'','#'+q)}catch(e){}}
+function lee(){for(const kv of location.hash.slice(1).split('&')){const[k,v]=kv.split('=');const m=menus.find(x=>x.k===k);if(m&&v){sel[k]=decodeURIComponent(v);m.s.value=sel[k];if(k==='color')pinta(sel[k])}}}
+fetch('catalogo/paintit.json').then(r=>r.json()).then(d=>{
+  P=d.piezas;arma();
+  pinta(WEB[Math.floor(Math.random()*WEB.length)]);
+  lee();muestra();
+  addEventListener('hashchange',()=>{for(const m of menus){sel[m.k]='';m.s.value=''}lee();muestra()});
+});
+</script>
+</body>
+</html>

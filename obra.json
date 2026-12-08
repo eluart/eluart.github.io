@@ -48,7 +48,9 @@
     "titulo": "Guston in Equilibrium",
     "carpeta": "obra/190220_GustonInEquilibrium",
     "imagenes": [
-      "01_final.jpg",
+      "01_final.jpg"
+    ],
+    "proceso": [
       "02_modelo.jpg",
       "03_proceso.jpg",
       "04_proceso.jpg",

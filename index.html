@@ -17,6 +17,7 @@
   .obra { margin-bottom: 32px; }
   .obra img { height: 160px; margin: 0 8px 8px 0; vertical-align: top; }
   .ficha { font-size: 13px; max-width: 640px; }
+  .proceso img { height: 48px; margin: 4px 4px 0 0; }
   .ficha p { margin: 4px 0; }
   body.oscuro, body.oscuro #idiomas a { color: #fff; }
 </style>
@@ -210,6 +211,16 @@ function mostrarObras() {
       a.textContent = T.link;
       l5.appendChild(a);
       f.appendChild(l5);
+    }
+    if (o.proceso && o.proceso.length) {
+      const pr = document.createElement('div');
+      pr.className = 'proceso';
+      for (const im of o.proceso) {
+        const i = document.createElement('img');
+        i.src = o.carpeta + '/' + im; i.alt = ''; i.loading = 'lazy';
+        pr.appendChild(i);
+      }
+      f.appendChild(pr);
     }
     const l3 = document.createElement('p');
     f.appendChild(l3);

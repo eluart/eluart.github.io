@@ -174,5 +174,43 @@
     "exhibicion": [
       "Diploma ENSBA, París, 2007"
     ]
+  },
+  {
+    "id": "040001",
+    "titulo": "Cigar",
+    "carpeta": "obra/040001_Cigar",
+    "imagenes": [
+      "01_cigar.jpg"
+    ],
+    "ano": [
+      "2004"
+    ],
+    "color": [
+      "black",
+      "white",
+      "gray",
+      "blush"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "tecnica": "acrílico sobre tela",
+    "tecnica_en": "acrylic on canvas",
+    "tecnica_fr": "acrylique sur toile",
+    "medidas": "40 × 30 cm",
+    "imagen": "original"
   }
 ]

@@ -303,5 +303,255 @@
     "tecnica_fr": "huile sur toile",
     "medidas": "138 × 159 cm",
     "imagen": "original"
+  },
+  {
+    "id": "050003",
+    "titulo": "Obsession",
+    "carpeta": "obra/050003_Obsession",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2005"
+    ],
+    "color": [
+      "blue",
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "figure"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "transferido",
+      "encontrado"
+    ],
+    "rescate": "2026",
+    "tecnica": "letraset sobre tarjeta postal",
+    "tecnica_en": "letraset on a postcard",
+    "tecnica_fr": "letraset sur carte postale",
+    "imagen": "rescatada"
+  },
+  {
+    "id": "060001",
+    "titulo": "Paris Dakar",
+    "carpeta": "obra/060001_ParisDakar",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "yellow",
+      "green"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "motivo": [
+      "landscape"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "imagen": "rescatada"
+  },
+  {
+    "id": "080001",
+    "titulo": "Paris sous la neige",
+    "carpeta": "obra/080001_Parissouslaneige",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2008"
+    ],
+    "color": [
+      "gray",
+      "black",
+      "white"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "imagen": "rescatada"
+  },
+  {
+    "id": "100819",
+    "titulo": "Shandy",
+    "carpeta": "obra/100819_Shandy",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2010"
+    ],
+    "color": [
+      "white",
+      "black"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "dibujado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "dibujo para la portada de la revista Shandy",
+    "tecnica_en": "drawing for the cover of Shandy magazine",
+    "tecnica_fr": "dessin pour la couverture de la revue Shandy",
+    "imagen": "original"
+  },
+  {
+    "id": "200129",
+    "titulo": "Wise Sorrow",
+    "carpeta": "obra/200129_WiseSorrow",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2020"
+    ],
+    "color": [
+      "black",
+      "white",
+      "gray"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "medidas": "100 × 150 cm",
+    "imagen": "original"
+  },
+  {
+    "id": "211019",
+    "titulo": "BARROQUE",
+    "carpeta": "obra/211019_BARROQUE",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "pink",
+      "cyan",
+      "green"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "imagen": "original"
+  },
+  {
+    "id": "230010",
+    "titulo": "Paris est une fête",
+    "carpeta": "obra/230010_Parisestunefête",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2023"
+    ],
+    "color": [
+      "blue",
+      "gray",
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "figure",
+      "still life"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "imagen": "original"
+  },
+  {
+    "id": "250520",
+    "titulo": "Todos queremos ver",
+    "carpeta": "obra/250520_Todosqueremosver",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "pink"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "animado"
+    ],
+    "rescate": "2026",
+    "imagen": "original"
   }
 ]

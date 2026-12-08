@@ -3,11 +3,35 @@
     "id": "030001",
     "titulo": "Mexi.Co (Portrait sentimental)",
     "carpeta": "obra/030001_MexiCo",
-    "imagenes": ["01_instalacion.jpg", "02_lata.jpg", "03_detalle.jpg", "04_espectador.jpg"],
-    "ano": ["2003"],
-    "color": ["red"],
-    "motivo": ["portrait"],
-    "formato": ["horizontal"],
-    "procedimiento": ["encontrado"]
+    "imagenes": [
+      "01_instalacion.jpg",
+      "02_lata.jpg",
+      "03_detalle.jpg",
+      "04_espectador.jpg"
+    ],
+    "ano": [
+      "2003"
+    ],
+    "color": [
+      "red"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "encontrado"
+    ],
+    "destino": [
+      "perdido"
+    ]
   }
 ]

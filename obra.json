@@ -1,5 +1,49 @@
 [
   {
+    "id": "260113",
+    "titulo": "Spoon or Fork",
+    "serie": "Mouse Paintings Vol. 1",
+    "carpeta": "obra/260113_SpoonOrFork",
+    "imagenes": [
+      "01_spoonorfork.jpg"
+    ],
+    "ano": [
+      "2026"
+    ],
+    "color": [
+      "black",
+      "white"
+    ],
+    "cualidad": [
+      "dark",
+      "rough"
+    ],
+    "animo": [
+      "bored"
+    ],
+    "motivo": [
+      "figure",
+      "still life"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "sin destino"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital con mouse",
+    "tecnica_en": "digital painting with a mouse",
+    "tecnica_fr": "peinture numérique à la souris",
+    "medidas": "2000 × 2000 px",
+    "imagen": "original",
+    "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/13"
+  },
+  {
     "id": "030001",
     "titulo": "Mexi Co. (Portrait sentimental)",
     "carpeta": "obra/030001_MexiCo",

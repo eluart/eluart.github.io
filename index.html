@@ -85,9 +85,9 @@ const anos = CATEGORIAS.find(c => c.k === 'ano');
 for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
 
 const TEXTOS = {
-  es: { rescate: 'catalogada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
-  en: { rescate: 'catalogued in', medidas: 'size', imagen: 'image', doc: 'presentation text', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { rescate: 'cataloguée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  es: { rescate: 'catalogada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en objkt', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { rescate: 'catalogued in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on objkt', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { rescate: 'cataloguée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur objkt', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -188,7 +188,7 @@ function mostrarObras() {
     const f = document.createElement('div');
     f.className = 'ficha';
     const l1 = document.createElement('p');
-    l1.textContent = o.titulo + ', ' + (o.ano || []).join(', ') + (o.rescate ? ' · ' + T.rescate + ' ' + o.rescate : '');
+    l1.textContent = o.titulo + (o.serie ? ' (' + o.serie + ')' : '') + ', ' + (o.ano || []).join(', ') + (o.rescate ? ' · ' + T.rescate + ' ' + o.rescate : '');
     f.appendChild(l1);
     const pal = w => (lang !== 'es' && PALABRAS[w] && PALABRAS[w][lang]) || w;
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;
@@ -202,6 +202,14 @@ function mostrarObras() {
       a.textContent = T.doc + (o.documento_idioma && o.documento_idioma !== lang ? ' (' + T.idioma[o.documento_idioma] + ')' : '');
       l4.appendChild(a);
       f.appendChild(l4);
+    }
+    if (o.link) {
+      const l5 = document.createElement('p');
+      const a = document.createElement('a');
+      a.href = o.link; a.target = '_blank';
+      a.textContent = T.link;
+      l5.appendChild(a);
+      f.appendChild(l5);
     }
     const l3 = document.createElement('p');
     f.appendChild(l3);

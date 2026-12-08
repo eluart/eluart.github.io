@@ -16,6 +16,8 @@
   body.oscuro #firma a { color: #fff; }
   .obra { margin-bottom: 32px; }
   .obra img { height: 160px; margin: 0 8px 8px 0; vertical-align: top; }
+  .ficha { font-size: 13px; max-width: 640px; }
+  .ficha p { margin: 4px 0; }
   body.oscuro, body.oscuro #idiomas a { color: #fff; }
 </style>
 </head>
@@ -83,9 +85,9 @@ const anos = CATEGORIAS.find(c => c.k === 'ano');
 for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
 
 const TEXTOS = {
-  es: { inicio: '', nada: 'todavía sin imágenes' },
-  en: { inicio: '', nada: 'no images yet' },
-  fr: { inicio: '', nada: 'pas encore d’images' },
+  es: { rescate: 'rescatada en', medidas: 'medidas', imagen: 'imagen' },
+  en: { rescate: 'rescued in', medidas: 'size', imagen: 'image' },
+  fr: { rescate: 'sauvée en', medidas: 'dimensions', imagen: 'image' },
 };
 const COL = { es: 1, en: 2, fr: 3 };
 
@@ -168,18 +170,25 @@ function mostrarObras() {
     const d = document.createElement('div');
     d.className = 'obra';
     for (const im of o.imagenes) {
-      const a = document.createElement('a');
-      a.href = o.carpeta + '/' + im;
       const i = document.createElement('img');
       i.src = o.carpeta + '/' + im;
       i.alt = o.titulo;
       i.loading = 'lazy';
-      a.appendChild(i);
-      d.appendChild(a);
+      d.appendChild(i);
     }
-    const t = document.createElement('div');
-    t.textContent = o.titulo + ', ' + (o.ano || []).join(', ');
-    d.appendChild(t);
+    // Ficha: título y año; debajo técnica, medidas, imagen; debajo el texto (texto.txt en la carpeta, si existe)
+    const T = TEXTOS[lang];
+    const f = document.createElement('div');
+    f.className = 'ficha';
+    const l1 = document.createElement('p');
+    l1.textContent = o.titulo + ', ' + (o.ano || []).join(', ') + (o.rescate ? ' · ' + T.rescate + ' ' + o.rescate : '');
+    f.appendChild(l1);
+    const datos = [o.tecnica, o.medidas && T.medidas + ' ' + o.medidas, o.imagen && T.imagen + ' ' + o.imagen].filter(Boolean);
+    if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
+    const l3 = document.createElement('p');
+    f.appendChild(l3);
+    fetch(o.carpeta + '/texto.txt').then(r => r.ok ? r.text() : '').then(t => { l3.textContent = t.trim(); });
+    d.appendChild(f);
     caja.appendChild(d);
   }
 }

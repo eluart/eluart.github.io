@@ -9,9 +9,8 @@
   #idiomas { font-size: 11px; margin-bottom: 24px; }
   #idiomas a { color: #0000ee; }
   #idiomas a.activo { color: #000; text-decoration: none; }
-  #linea { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
-  #cruce:empty { display: none; }
-  #menus select { margin: 0 6px 8px 0; }
+  #menus label { display: inline-block; margin: 0 18px 8px 0; }
+  #cruce { margin-top: 32px; }
   body.oscuro, body.oscuro #idiomas a { color: #fff; }
 </style>
 </head>
@@ -21,10 +20,9 @@
   <a href="#" data-l="en">EN</a> / <a href="#" data-l="fr">FR</a> / <a href="#" data-l="es">ES</a>
 </div>
 
-<div id="linea">
-  <span id="cruce"></span>
-  <span id="menus"></span>
-</div>
+<div id="menus"></div>
+
+<div id="cruce"></div>
 
 <script>
 // Cada categoría: clave en la dirección, nombre en 3 idiomas, valores.
@@ -114,10 +112,11 @@ function dibujar() {
   const menus = document.getElementById('menus');
   menus.innerHTML = '';
   for (const c of CATEGORIAS) {
+    const etiqueta = document.createElement('label');
+    etiqueta.append(c.n[lang] + ' ');
     const s = document.createElement('select');
     s.name = c.k;
-    const primera = new Option(c.n[lang], '');
-    s.add(primera);
+    s.add(new Option('—', ''));
     for (const x of c.v) s.add(new Option(x[COL[lang]], x[0]));
     s.value = estado[c.k] || '';
     s.addEventListener('change', () => {
@@ -125,7 +124,8 @@ function dibujar() {
       escribirDireccion();
       mostrarCruce();
     });
-    menus.appendChild(s);
+    etiqueta.appendChild(s);
+    menus.appendChild(etiqueta);
   }
   mostrarCruce();
 }
@@ -133,7 +133,7 @@ function dibujar() {
 function mostrarCruce() {
   const partes = CATEGORIAS.filter(c => estado[c.k]).map(c => c.v.find(x => x[0] === estado[c.k])[COL[lang]]);
   const div = document.getElementById('cruce');
-  div.textContent = partes.join(' · ');
+  div.innerHTML = partes.length ? '<p>' + partes.join(' · ') + '</p><p><small>' + TEXTOS[lang].nada + '</small></p>' : '';
   const c = estado.color;
   document.body.style.background = c ? FONDOS[c] : '';
   document.body.classList.toggle('oscuro', OSCUROS.includes(c));

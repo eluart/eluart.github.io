@@ -560,5 +560,46 @@
     ],
     "rescate": "2026",
     "imagen": "original"
+  },
+  {
+    "id": "220106a",
+    "titulo": "Addicted to Theory",
+    "carpeta": "obra/220106a_AddictedtoTheory",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "red",
+      "yellow",
+      "green",
+      "blue",
+      "pink",
+      "cyan",
+      "black"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "landscape"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1200 × 1000 px",
+    "imagen": "original"
   }
 ]

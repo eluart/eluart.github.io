@@ -39,6 +39,8 @@
     "medidas": "desconocidas",
     "imagen": "rescatada",
     "tecnica_en": "engraving on Coca-Cola cans",
-    "tecnica_fr": "gravure sur canettes de Coca-Cola"
+    "tecnica_fr": "gravure sur canettes de Coca-Cola",
+    "documento": "05_texto.pdf",
+    "documento_idioma": "fr"
   }
 ]

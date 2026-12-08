@@ -85,9 +85,9 @@ const anos = CATEGORIAS.find(c => c.k === 'ano');
 for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
 
 const TEXTOS = {
-  es: { rescate: 'rescatada en', medidas: 'medidas', imagen: 'imagen' },
-  en: { rescate: 'rescued in', medidas: 'size', imagen: 'image' },
-  fr: { rescate: 'sauvée en', medidas: 'dimensions', imagen: 'image' },
+  es: { rescate: 'rescatada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto que acompañaba la obra', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { rescate: 'rescued in', medidas: 'size', imagen: 'image', doc: 'text that accompanied the work', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { rescate: 'sauvée en', medidas: 'dimensions', imagen: 'image', doc: 'texte qui accompagnait l’œuvre', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -194,6 +194,15 @@ function mostrarObras() {
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;
     const datos = [tec, o.medidas && T.medidas + ' ' + pal(o.medidas), o.imagen && T.imagen + ' ' + pal(o.imagen)].filter(Boolean);
     if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
+    if (o.documento) {
+      const l4 = document.createElement('p');
+      const a = document.createElement('a');
+      a.href = o.carpeta + '/' + o.documento;
+      a.target = '_blank';
+      a.textContent = T.doc + (o.documento_idioma && o.documento_idioma !== lang ? ' (' + T.idioma[o.documento_idioma] + ')' : '');
+      l4.appendChild(a);
+      f.appendChild(l4);
+    }
     const l3 = document.createElement('p');
     f.appendChild(l3);
     // texto en el idioma elegido (texto.es.txt / texto.en.txt / texto.fr.txt); si no existe, texto.txt

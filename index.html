@@ -82,6 +82,19 @@ const CATEGORIAS = [
     ['exhibido','exhibido','exhibited','exposé'], ['publicado','publicado','published','publié'] ] },
 ];
 
+// Orden de cada categoría según su naturaleza
+const ORDEN_CATEGORIAS = ['color', 'ano', 'cualidad', 'animo', 'motivo', 'formato', 'procedimiento', 'destino'];
+const ORDEN_VALORES = {
+  color: ['red','orange','yellow','lemon-lime','green','cyan','blue','magenta','pink','blush','white','gray','black'], // espectro y neutros
+  cualidad: ['bright','dark','pale','muted','glossy','matte','rough','smooth'],                                       // pares opuestos
+  formato: ['horizontal','vertical','square','panoramic','irregular'],                                                // de lo común a lo raro
+  procedimiento: ['dibujado','pintado','recortado o pegado','construido','transferido','fotografiado','filmado','animado','sonorizado','programado','glitched','generado','encontrado'], // de la mano a la máquina
+  destino: ['sin destino','exhibido','publicado','vendido','regalado','perdido','destruido','desconocido'],           // la vida de una obra
+};
+const ALFABETICAS = ['animo', 'motivo']; // sin orden natural: alfabético en cada idioma
+CATEGORIAS.sort((a, b) => ORDEN_CATEGORIAS.indexOf(a.k) - ORDEN_CATEGORIAS.indexOf(b.k));
+for (const c of CATEGORIAS) if (ORDEN_VALORES[c.k]) c.v.sort((a, b) => ORDEN_VALORES[c.k].indexOf(a[0]) - ORDEN_VALORES[c.k].indexOf(b[0]));
+
 // Años: 2003–2010 y 2019–2026. El hueco 2011–2018 es a propósito.
 const anos = CATEGORIAS.find(c => c.k === 'ano');
 for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
@@ -137,7 +150,8 @@ function dibujar() {
     const s = document.createElement('select');
     s.name = c.k;
     s.add(new Option('', ''));
-    for (const x of c.v) s.add(new Option(x[COL[lang]], x[0]));
+    const vals = ALFABETICAS.includes(c.k) ? [...c.v].sort((a, b) => a[COL[lang]].localeCompare(b[COL[lang]], lang)) : c.v;
+    for (const x of vals) s.add(new Option(x[COL[lang]], x[0]));
     s.value = estado[c.k] || '';
     s.addEventListener('change', () => {
       if (s.value) estado[c.k] = s.value; else delete estado[c.k];

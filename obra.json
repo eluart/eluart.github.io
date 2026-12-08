@@ -385,7 +385,8 @@
     ],
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
-    "tecnica_fr": "huile sur toile"
+    "tecnica_fr": "huile sur toile",
+    "medidas": "27 × 35 cm"
   },
   {
     "id": "080001",
@@ -804,5 +805,50 @@
     "animo": [
       "happy"
     ]
+  },
+  {
+    "id": "260322",
+    "titulo": "Ganó la institución",
+    "serie": "Mouse Paintings Vol. 2",
+    "carpeta": "obra/260322_Ganolainstitucion",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2026"
+    ],
+    "color": [
+      "pink",
+      "yellow",
+      "green",
+      "gray"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "figure",
+      "interior"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital hecha con mouse",
+    "tecnica_en": "digital mouse painting",
+    "tecnica_fr": "peinture numérique à la souris",
+    "medidas": "3000 × 4800 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/4"
   }
 ]

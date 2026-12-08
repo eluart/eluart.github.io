@@ -566,7 +566,7 @@
     "titulo": "Addicted to Theory",
     "carpeta": "obra/220106a_AddictedtoTheory",
     "imagenes": [
-      "01.jpg"
+      "01.gif"
     ],
     "ano": [
       "2022"
@@ -590,16 +590,21 @@
       "vertical"
     ],
     "procedimiento": [
-      "pintado"
+      "pintado",
+      "animado"
     ],
     "destino": [
       "publicado"
     ],
     "rescate": "2026",
-    "tecnica": "pintura digital",
-    "tecnica_en": "digital painting",
-    "tecnica_fr": "peinture numérique",
-    "medidas": "1200 × 1000 px",
-    "imagen": "original"
+    "tecnica": "pintura digital animada",
+    "tecnica_en": "animated digital painting",
+    "tecnica_fr": "peinture numérique animée",
+    "medidas": "720 × 600 px",
+    "imagen": "original",
+    "animo": [
+      "happy"
+    ],
+    "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/0"
   }
 ]

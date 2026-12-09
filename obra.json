@@ -1529,7 +1529,7 @@
   {
     "id": "211029",
     "titulo": "Eclipse, Eclipse",
-    "serie": "Mythologies",
+    "serie": "Popular Mechanics",
     "carpeta": "obra/211029_EclipseEclipse",
     "imagenes": [
       "01.gif"
@@ -1559,16 +1559,16 @@
     ],
     "destino": [
       "publicado",
-      "destruido"
+      "vendido"
     ],
     "rescate": "2026",
-    "tecnica": "GIF, pintura digital en Paint 3D",
-    "tecnica_en": "GIF, digital painting in Paint 3D",
-    "tecnica_fr": "GIF, peinture numérique sur Paint 3D",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
     "medidas": "1000 × 1000 px",
     "imagen": "original",
-    "edicion": "17",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/0"
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/0"
   },
   {
     "id": "211122a",

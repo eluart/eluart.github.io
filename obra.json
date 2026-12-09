@@ -1525,5 +1525,738 @@
     "imagen": "original",
     "edicion": "2",
     "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/11"
+  },
+  {
+    "id": "211029",
+    "titulo": "Eclipse, Eclipse",
+    "serie": "Mythologies",
+    "carpeta": "obra/211029_EclipseEclipse",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "yellow",
+      "orange"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "17",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/0"
+  },
+  {
+    "id": "211122a",
+    "titulo": "Boring_Examples",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122a_BoringExamples",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "red",
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "bored"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/1"
+  },
+  {
+    "id": "211122b",
+    "titulo": "Jammed",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122b_Jammed",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "red",
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/3"
+  },
+  {
+    "id": "211122c",
+    "titulo": "Lady_Land",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122c_LadyLand",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "orange",
+      "red",
+      "pink"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/4"
+  },
+  {
+    "id": "211122d",
+    "titulo": "Noonenose",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122d_Noonenose",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "blue",
+      "red"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/5"
+  },
+  {
+    "id": "211122e",
+    "titulo": "Pandemic",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122e_Pandemic",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "green"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/6"
+  },
+  {
+    "id": "211122f",
+    "titulo": "Persistent Trend",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122f_PersistentTrend",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "orange",
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/7"
+  },
+  {
+    "id": "211122g",
+    "titulo": "Pirates",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122g_Pirates",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "red"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/8"
+  },
+  {
+    "id": "211122h",
+    "titulo": "Signs _of_Rebellion",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122h_SignsofRebellion",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "blue",
+      "green"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/9"
+  },
+  {
+    "id": "211122i",
+    "titulo": "Sneaker Peaker",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122i_SneakerPeaker",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "blue"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/10"
+  },
+  {
+    "id": "211122j",
+    "titulo": "T_bone",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122j_Tbone",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "lemon-lime"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/11"
+  },
+  {
+    "id": "211122k",
+    "titulo": "Treboland",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122k_Treboland",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "green",
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/12"
+  },
+  {
+    "id": "220129",
+    "titulo": "Cassandra Complex",
+    "serie": "Mythologies",
+    "carpeta": "obra/220129_CassandraComplex",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "cyan",
+      "orange",
+      "red"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/14"
+  },
+  {
+    "id": "220218",
+    "titulo": "Horse in the City",
+    "serie": "Mythologies",
+    "carpeta": "obra/220218_HorseintheCity",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "animal",
+      "architecture"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "100",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/15"
+  },
+  {
+    "id": "220308",
+    "titulo": "Clip City",
+    "serie": "Mythologies",
+    "carpeta": "obra/220308_ClipCity",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "cyan",
+      "magenta"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "18",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/16"
+  },
+  {
+    "id": "220406a",
+    "titulo": "Draw and Repeat",
+    "serie": "Mythologies",
+    "carpeta": "obra/220406a_DrawandRepeat",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "gray",
+      "black",
+      "white"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/17"
+  },
+  {
+    "id": "220406b",
+    "titulo": "Door in E minor",
+    "serie": "Mythologies",
+    "carpeta": "obra/220406b_DoorinEminor",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "gray",
+      "black"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "motivo": [
+      "architecture",
+      "interior"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/18"
   }
 ]

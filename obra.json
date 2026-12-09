@@ -997,5 +997,45 @@
     "tecnica": "dibujo programado en Processing",
     "tecnica_en": "drawing coded in Processing",
     "tecnica_fr": "dessin programmé avec Processing"
+  },
+  {
+    "id": "100415",
+    "titulo": "Quinta fachada",
+    "carpeta": "obra/100415_Quintafachada",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2010"
+    ],
+    "color": [
+      "gray",
+      "yellow"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "exhibido"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "209 × 170 cm",
+    "imagen": "original",
+    "exhibicion": "Creación en Movimiento, Tercer Encuentro de Jóvenes Creadores, Casa de la Cultura de Morelia, 2010"
   }
 ]

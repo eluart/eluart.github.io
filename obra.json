@@ -881,5 +881,121 @@
     "tecnica_fr": "huile sur toile",
     "medidas": "120 × 140 cm",
     "imagen": "original"
+  },
+  {
+    "id": "200130a",
+    "titulo": "A place to be",
+    "carpeta": "obra/200130a_Aplacetobe",
+    "imagenes": [
+      "01.png"
+    ],
+    "ano": [
+      "2020"
+    ],
+    "color": [
+      "cyan",
+      "black"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "programado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "medidas": "1080 × 1080 px",
+    "imagen": "original",
+    "motivo": [
+      "abstract"
+    ],
+    "tecnica": "dibujo programado en Processing",
+    "tecnica_en": "drawing coded in Processing",
+    "tecnica_fr": "dessin programmé avec Processing"
+  },
+  {
+    "id": "200130b",
+    "titulo": "Growing square until then",
+    "carpeta": "obra/200130b_Growingsquareuntilthen",
+    "imagenes": [
+      "01.png"
+    ],
+    "ano": [
+      "2020"
+    ],
+    "color": [
+      "white",
+      "black"
+    ],
+    "cualidad": [
+      "smooth"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "programado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "medidas": "1080 × 1080 px",
+    "imagen": "original",
+    "motivo": [
+      "abstract"
+    ],
+    "tecnica": "dibujo programado en Processing",
+    "tecnica_en": "drawing coded in Processing",
+    "tecnica_fr": "dessin programmé avec Processing"
+  },
+  {
+    "id": "201210",
+    "titulo": "Demotion",
+    "carpeta": "obra/201210_Demotion",
+    "imagenes": [
+      "01.png"
+    ],
+    "ano": [
+      "2020"
+    ],
+    "color": [
+      "white"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "programado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "medidas": "1080 × 1080 px",
+    "imagen": "original",
+    "motivo": [
+      "abstract"
+    ],
+    "tecnica": "dibujo programado en Processing",
+    "tecnica_en": "drawing coded in Processing",
+    "tecnica_fr": "dessin programmé avec Processing"
   }
 ]

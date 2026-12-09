@@ -208,7 +208,7 @@ function mostrarObras() {
     f.appendChild(l1);
     const pal = w => (lang !== 'es' && PALABRAS[w] && PALABRAS[w][lang]) || w;
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;
-    const datos = [tec, o.medidas && T.medidas + ' ' + pal(o.medidas), o.imagen && T.imagen + ' ' + pal(o.imagen), o.edicion && T.ed(o.edicion)].filter(Boolean);
+    const datos = [tec, o.medidas && pal(o.medidas), o.imagen && T.imagen + ' ' + pal(o.imagen), o.edicion && T.ed(o.edicion)].filter(Boolean);
     if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
     if (o.exhibicion && o.exhibicion.length) {
       const lx = document.createElement('p');

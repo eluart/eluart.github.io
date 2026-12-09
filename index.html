@@ -186,13 +186,13 @@ document.querySelectorAll('#idiomas a').forEach(a => a.addEventListener('click',
 }));
 
 // Las obras viven en obra.json: cada una dice su carpeta, sus imágenes y sus valores por categoría.
-let OBRAS = [];
+let OBRAS = null; // null hasta que llega obra.json
 
 function mostrarObras() {
   const caja = document.getElementById('obras');
   const conteo = document.getElementById('conteo');
   caja.innerHTML = ''; conteo.textContent = '';
-  if (!CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús
+  if (!OBRAS || !CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús (o catálogo aún sin llegar)
   const elegidas = OBRAS.filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
   const PAL_OBRA = { es: ['obra', 'obras'], en: ['work', 'works'], fr: ['œuvre', 'œuvres'] }[lang];
   conteo.textContent = elegidas.length + ' ' + PAL_OBRA[elegidas.length === 1 ? 0 : 1];

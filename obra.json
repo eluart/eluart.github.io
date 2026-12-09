@@ -453,9 +453,9 @@
       "publicado"
     ],
     "rescate": "2026",
-    "tecnica": "dibujo digitalizado",
-    "tecnica_en": "digitized drawing",
-    "tecnica_fr": "dessin numérisé",
+    "tecnica": "dibujo escaneado",
+    "tecnica_en": "scanned drawing",
+    "tecnica_fr": "dessin scanné",
     "imagen": "original",
     "animo": [
       "nervous"

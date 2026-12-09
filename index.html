@@ -11,7 +11,6 @@
   #idiomas a.activo { color: #000; text-decoration: none; }
   #menus label { display: inline-block; margin: 0 18px 8px 0; }
   #cruce { margin-top: 32px; }
-  #conteo { margin-top: 12px; font-size: 13px; }
   #obras { margin-top: 16px; margin-bottom: 48px; display: flex; flex-wrap: wrap; gap: 32px 28px; align-items: flex-start; }
   #firma { position: fixed; right: 20px; bottom: 12px; font-size: 11px; }
   body.oscuro #firma a { color: #fff; }
@@ -34,8 +33,6 @@
 <div id="menus"></div>
 
 <div id="cruce"></div>
-
-<div id="conteo"></div>
 
 <div id="obras"></div>
 
@@ -190,12 +187,9 @@ let OBRAS = null; // null hasta que llega obra.json
 
 function mostrarObras() {
   const caja = document.getElementById('obras');
-  const conteo = document.getElementById('conteo');
-  caja.innerHTML = ''; conteo.textContent = '';
+  caja.innerHTML = '';
   if (!OBRAS || !CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús (o catálogo aún sin llegar)
   const elegidas = OBRAS.filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
-  const PAL_OBRA = { es: ['obra', 'obras'], en: ['work', 'works'], fr: ['œuvre', 'œuvres'] }[lang];
-  conteo.textContent = elegidas.length + ' ' + PAL_OBRA[elegidas.length === 1 ? 0 : 1];
   for (const o of elegidas) {
     const d = document.createElement('div');
     d.className = 'obra';

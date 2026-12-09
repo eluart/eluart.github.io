@@ -255,7 +255,7 @@ function mostrarObras() {
 
 leerDireccion();
 dibujar();
-fetch('obra.json').then(r => r.json()).then(j => { OBRAS = j; mostrarObras(); });
+fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; mostrarObras(); });
 </script>
 </body>
 </html>

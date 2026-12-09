@@ -11,12 +11,14 @@
   #idiomas a.activo { color: #000; text-decoration: none; }
   #menus label { display: inline-block; margin: 0 18px 8px 0; }
   #cruce { margin-top: 32px; }
-  #obras { margin-top: 24px; margin-bottom: 48px; }
+  #conteo { margin-top: 12px; font-size: 13px; }
+  #obras { margin-top: 16px; margin-bottom: 48px; display: flex; flex-wrap: wrap; gap: 32px 28px; align-items: flex-start; }
   #firma { position: fixed; right: 20px; bottom: 12px; font-size: 11px; }
   body.oscuro #firma a { color: #fff; }
-  .obra { margin-bottom: 32px; }
-  .obra img { height: 160px; margin: 0 8px 8px 0; vertical-align: top; }
-  .ficha { font-size: 13px; max-width: 640px; }
+  .obra { width: 240px; }
+  .obra img { display: block; max-width: 240px; max-height: 240px; margin: 0 0 8px 0; }
+  .ficha { font-size: 13px; }
+  @media (max-width: 600px) { .obra { width: 100%; } .obra img { max-width: 100%; max-height: none; } }
   .proceso { color: #888; margin-top: 8px; }
   .proceso img { height: 48px; margin: 4px 4px 0 0; vertical-align: middle; opacity: .7; }
   .ficha p { margin: 4px 0; }
@@ -32,6 +34,8 @@
 <div id="menus"></div>
 
 <div id="cruce"></div>
+
+<div id="conteo"></div>
 
 <div id="obras"></div>
 
@@ -186,9 +190,12 @@ let OBRAS = [];
 
 function mostrarObras() {
   const caja = document.getElementById('obras');
-  caja.innerHTML = '';
+  const conteo = document.getElementById('conteo');
+  caja.innerHTML = ''; conteo.textContent = '';
   if (!CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús
   const elegidas = OBRAS.filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
+  const PAL_OBRA = { es: ['obra', 'obras'], en: ['work', 'works'], fr: ['œuvre', 'œuvres'] }[lang];
+  conteo.textContent = elegidas.length + ' ' + PAL_OBRA[elegidas.length === 1 ? 0 : 1];
   for (const o of elegidas) {
     const d = document.createElement('div');
     d.className = 'obra';

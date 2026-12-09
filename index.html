@@ -212,7 +212,7 @@ function mostrarObras() {
     if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
     if (o.exhibicion && o.exhibicion.length) {
       const lx = document.createElement('p');
-      lx.textContent = T.expo + ' ' + o.exhibicion.join(' · ');
+      lx.textContent = T.expo + ' ' + [].concat(o.exhibicion).join(' · ');
       f.appendChild(lx);
     }
     if (o.documento) {

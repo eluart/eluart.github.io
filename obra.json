@@ -1036,6 +1036,8 @@
     "tecnica_fr": "huile sur toile",
     "medidas": "209 × 170 cm",
     "imagen": "original",
-    "exhibicion": "Creación en Movimiento, Tercer Encuentro de Jóvenes Creadores, Casa de la Cultura de Morelia, 2010"
+    "exhibicion": [
+      "Creación en Movimiento, Tercer Encuentro de Jóvenes Creadores, Casa de la Cultura de Morelia, 2010"
+    ]
   }
 ]

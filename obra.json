@@ -712,6 +712,54 @@
     ]
   },
   {
+    "id": "250213c",
+    "titulo": "tetequipleure (from YouKnowWho)",
+    "serie": "Las Bellas Artes",
+    "carpeta": "obra/250213c_Tetequipleure",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "yellow",
+      "cyan",
+      "magenta"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "estilo": [
+      "picassiano"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "3",
+    "link": "https://objkt.com/tokens/KT1DGDKJAjqR6e32RKzVNzaEVnVnCTZJ1Bvh/2"
+  },
+  {
     "id": "250520",
     "titulo": "Todos queremos ver",
     "carpeta": "obra/250520_Todosqueremosver",
@@ -935,9 +983,7 @@
     "animo": [
       "happy"
     ],
-    "estilo": [
-      "pop"
-    ]
+    "estilo": []
   },
   {
     "id": "260322",

@@ -319,7 +319,9 @@
     "tecnica_fr": "huile sur toile",
     "medidas": "138 × 159 cm",
     "imagen": "original",
-    "estilo": []
+    "estilo": [
+      "expresionista"
+    ]
   },
   {
     "id": "050001",
@@ -445,7 +447,9 @@
     "tecnica": "tríptico, acrílico sobre tela",
     "tecnica_en": "triptych, acrylic on canvas",
     "tecnica_fr": "triptyque, acrylique sur toile",
-    "estilo": []
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "060001a",
@@ -573,7 +577,9 @@
     "animo": [
       "nervous"
     ],
-    "estilo": []
+    "estilo": [
+      "expresionista"
+    ]
   },
   {
     "id": "200129",
@@ -882,7 +888,9 @@
     "animo": [
       "happy"
     ],
-    "estilo": []
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "230608b",
@@ -1017,7 +1025,9 @@
     "imagen": "original",
     "edicion": "1",
     "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/4",
-    "estilo": []
+    "estilo": [
+      "expresionista"
+    ]
   },
   {
     "id": "260219",
@@ -1323,7 +1333,9 @@
     "imagen": "original",
     "edicion": "18",
     "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/1",
-    "estilo": []
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "250419b02",
@@ -3345,7 +3357,9 @@
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile",
-    "estilo": []
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "060014",
@@ -3387,6 +3401,8 @@
     "tecnica": "arena y técnica mixta sobre masonite",
     "tecnica_en": "sand and mixed media on masonite",
     "tecnica_fr": "sable et technique mixte sur masonite",
-    "estilo": []
+    "estilo": [
+      "expresionista"
+    ]
   }
 ]

@@ -218,47 +218,6 @@
     ]
   },
   {
-    "id": "040002",
-    "titulo": "The Good, the Bad and the Ugly",
-    "carpeta": "obra/040002_Thegoodthebadandtheugly",
-    "imagenes": [
-      "01.jpg"
-    ],
-    "ano": [
-      "2004"
-    ],
-    "color": [
-      "red",
-      "orange",
-      "yellow"
-    ],
-    "cualidad": [
-      "bright"
-    ],
-    "animo": [
-      "nostalgic"
-    ],
-    "motivo": [
-      "portrait",
-      "figure"
-    ],
-    "formato": [
-      "horizontal"
-    ],
-    "procedimiento": [
-      "pintado"
-    ],
-    "destino": [
-      "desconocido"
-    ],
-    "rescate": "2026",
-    "medidas": "100 × 81 cm c/u",
-    "imagen": "original",
-    "tecnica": "tríptico, acrílico sobre tela",
-    "tecnica_en": "triptych, acrylic on canvas",
-    "tecnica_fr": "triptyque, acrylique sur toile"
-  },
-  {
     "id": "240328b",
     "titulo": "Failed",
     "serie": "Failed",
@@ -381,6 +340,47 @@
     "animo": [
       "bored"
     ]
+  },
+  {
+    "id": "050005",
+    "titulo": "The Good, the Bad and the Ugly",
+    "carpeta": "obra/050005_Thegoodthebadandtheugly",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2005"
+    ],
+    "color": [
+      "red",
+      "orange",
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "motivo": [
+      "portrait",
+      "figure"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "100 × 81 cm c/u",
+    "imagen": "original",
+    "tecnica": "tríptico, acrílico sobre tela",
+    "tecnica_en": "triptych, acrylic on canvas",
+    "tecnica_fr": "triptyque, acrylique sur toile"
   },
   {
     "id": "060001a",

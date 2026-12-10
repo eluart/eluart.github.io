@@ -3150,6 +3150,379 @@
     ]
   },
   {
+    "id": "250728a",
+    "titulo": "Pretty Nice",
+    "serie": "Interiores",
+    "carpeta": "obra/250728a_PrettyNice",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "yellow",
+      "blue"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [
+      "popesque"
+    ],
+    "motivo": [
+      "interior",
+      "figure"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "5",
+    "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/0"
+  },
+  {
+    "id": "250728b",
+    "titulo": "Puff",
+    "serie": "Interiores",
+    "carpeta": "obra/250728b_Puff",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue",
+      "orange"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [
+      "popesque"
+    ],
+    "motivo": [
+      "interior"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "5",
+    "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/1"
+  },
+  {
+    "id": "250728c",
+    "titulo": "Room with demon",
+    "serie": "Interiores",
+    "carpeta": "obra/250728c_Roomwithdemon",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "pink",
+      "blue",
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "estilo": [],
+    "motivo": [
+      "interior",
+      "figure"
+    ],
+    "animo": [
+      "bored"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "2000 × 2000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/2"
+  },
+  {
+    "id": "250729",
+    "titulo": "Beautiful Sad Nostalgia Pianola",
+    "serie": "Interiores",
+    "carpeta": "obra/250729_BeautifulSadNostalgiaPianola",
+    "imagenes": [
+      "01.mp4"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue",
+      "magenta"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "estilo": [],
+    "motivo": [
+      "interior"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado",
+      "sonorizado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "video con sonido generado con IA, pintura digital",
+    "tecnica_en": "video with AI-generated sound, digital painting",
+    "tecnica_fr": "vidéo avec son généré par IA, peinture numérique",
+    "medidas": "1000 × 1000 px, 7 s",
+    "imagen": "original",
+    "edicion": "5",
+    "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/3"
+  },
+  {
+    "id": "250731a",
+    "titulo": "Action Distracion",
+    "serie": "Interiores",
+    "carpeta": "obra/250731a_ActionDistracion",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "yellow",
+      "magenta",
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "interior",
+      "portrait"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "2000 × 2000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/4"
+  },
+  {
+    "id": "250731b",
+    "titulo": "Collection Accident",
+    "serie": "Interiores",
+    "carpeta": "obra/250731b_CollectionAccident",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "pink"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "estilo": [],
+    "motivo": [
+      "interior",
+      "still life"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "2000 × 2000 px",
+    "imagen": "original",
+    "edicion": "5",
+    "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/5"
+  },
+  {
+    "id": "250804",
+    "titulo": "El Cráneo Dormido",
+    "serie": "Interiores",
+    "carpeta": "obra/250804_ElCraneoDormido",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "black",
+      "gray"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "estilo": [],
+    "motivo": [
+      "still life",
+      "interior"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
+    "medidas": "2000 × 2000 px",
+    "imagen": "provisional",
+    "edicion": "5",
+    "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/6"
+  },
+  {
+    "id": "250806",
+    "titulo": "Coke Punk Bot",
+    "serie": "Interiores",
+    "carpeta": "obra/250806_CokePunkBot",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "yellow",
+      "cyan",
+      "orange"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [
+      "cartoonesque"
+    ],
+    "motivo": [
+      "figure",
+      "interior"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
+    "medidas": "1050 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/7"
+  },
+  {
     "serie": "Exteriores",
     "ano": [
       "2025"

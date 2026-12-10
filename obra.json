@@ -2804,6 +2804,7 @@
       "pintado"
     ],
     "destino": [
+      "exhibido",
       "desconocido"
     ],
     "rescate": "2026",
@@ -2811,7 +2812,10 @@
     "imagen": "rescatada",
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
-    "tecnica_fr": "huile sur toile"
+    "tecnica_fr": "huile sur toile",
+    "exhibicion": [
+      "Concurso de pintura de Montrouge (Francia)"
+    ]
   },
   {
     "id": "060005",

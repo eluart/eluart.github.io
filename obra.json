@@ -2433,5 +2433,47 @@
     "exhibicion": [
       "Mobileye, clausura de workshop, Uzice (Serbia), 2007"
     ]
+  },
+  {
+    "id": "211220",
+    "titulo": "Universal Method",
+    "carpeta": "obra/211220_UniversalMethod",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "cyan"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/hicetnunc/604363"
   }
 ]

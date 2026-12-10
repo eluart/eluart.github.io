@@ -41,7 +41,10 @@
     "medidas": "2000 × 2000 px",
     "imagen": "original",
     "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/13",
-    "edicion": "1"
+    "edicion": "1",
+    "estilo": [
+      "magrittiano"
+    ]
   },
   {
     "id": "190220",
@@ -82,7 +85,10 @@
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile",
     "medidas": "40 × 60 cm",
-    "imagen": "original"
+    "imagen": "original",
+    "estilo": [
+      "gustoniano"
+    ]
   },
   {
     "id": "030001",
@@ -131,6 +137,9 @@
     "documento_idioma": "fr",
     "exhibicion": [
       "École d'Arts de Rueil-Malmaison, 2003"
+    ],
+    "estilo": [
+      "pop"
     ]
   },
   {
@@ -175,6 +184,9 @@
     "imagen": "original",
     "exhibicion": [
       "Diploma ENSBA, París, 2007"
+    ],
+    "estilo": [
+      "richteriano"
     ]
   },
   {
@@ -215,6 +227,9 @@
     "imagen": "original",
     "destino": [
       "perdido"
+    ],
+    "estilo": [
+      "expresionista"
     ]
   },
   {
@@ -261,7 +276,10 @@
     "tecnica_fr": "dessin numérique sur photographie trouvée",
     "medidas": "1473 × 882 px",
     "imagen": "original",
-    "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/8"
+    "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/8",
+    "estilo": [
+      "paint"
+    ]
   },
   {
     "id": "090001",
@@ -300,7 +318,10 @@
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile",
     "medidas": "138 × 159 cm",
-    "imagen": "original"
+    "imagen": "original",
+    "estilo": [
+      "expresionista"
+    ]
   },
   {
     "id": "050001",
@@ -338,7 +359,10 @@
     "imagen": "original",
     "tecnica": "lápiz sobre papel cuadriculado",
     "tecnica_en": "pencil on graph paper",
-    "tecnica_fr": "crayon sur papier quadrillé"
+    "tecnica_fr": "crayon sur papier quadrillé",
+    "estilo": [
+      "minimal"
+    ]
   },
   {
     "id": "050003",
@@ -377,6 +401,10 @@
     ],
     "animo": [
       "bored"
+    ],
+    "estilo": [
+      "gauguiniano",
+      "pop"
     ]
   },
   {
@@ -418,7 +446,10 @@
     "imagen": "original",
     "tecnica": "tríptico, acrílico sobre tela",
     "tecnica_en": "triptych, acrylic on canvas",
-    "tecnica_fr": "triptyque, acrylique sur toile"
+    "tecnica_fr": "triptyque, acrylique sur toile",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "060001a",
@@ -461,7 +492,10 @@
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile",
-    "medidas": "27 × 35 cm"
+    "medidas": "27 × 35 cm",
+    "estilo": [
+      "richteriano"
+    ]
   },
   {
     "id": "080001",
@@ -500,6 +534,9 @@
     "tecnica_fr": "huile sur toile",
     "animo": [
       "nostalgic"
+    ],
+    "estilo": [
+      "expresionista"
     ]
   },
   {
@@ -539,6 +576,9 @@
     "imagen": "original",
     "animo": [
       "nervous"
+    ],
+    "estilo": [
+      "expresionista"
     ]
   },
   {
@@ -578,7 +618,10 @@
     ],
     "tecnica": "acrílico sobre tela",
     "tecnica_en": "acrylic on canvas",
-    "tecnica_fr": "acrylique sur toile"
+    "tecnica_fr": "acrylique sur toile",
+    "estilo": [
+      "op"
+    ]
   },
   {
     "id": "211019",
@@ -616,6 +659,9 @@
     ],
     "animo": [
       "happy"
+    ],
+    "estilo": [
+      "pop"
     ]
   },
   {
@@ -660,6 +706,9 @@
     "serie": "A little bit Sally",
     "animo": [
       "nostalgic"
+    ],
+    "estilo": [
+      "expresionista"
     ]
   },
   {
@@ -701,7 +750,10 @@
     ],
     "tecnica": "GIF",
     "tecnica_en": "GIF",
-    "tecnica_fr": "GIF"
+    "tecnica_fr": "GIF",
+    "estilo": [
+      "glitcheado"
+    ]
   },
   {
     "id": "220106a",
@@ -744,7 +796,10 @@
     ],
     "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/0",
     "serie": "Proof of Work",
-    "edicion": "6"
+    "edicion": "6",
+    "estilo": [
+      "cripto"
+    ]
   },
   {
     "id": "230608a",
@@ -786,6 +841,9 @@
     "serie": "A little bit Sally",
     "animo": [
       "happy"
+    ],
+    "estilo": [
+      "pop"
     ]
   },
   {
@@ -829,7 +887,10 @@
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile",
     "imagen": "original",
-    "serie": "A little bit Sally"
+    "serie": "A little bit Sally",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "230613",
@@ -873,6 +934,9 @@
     "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/6",
     "animo": [
       "happy"
+    ],
+    "estilo": [
+      "pop"
     ]
   },
   {
@@ -916,7 +980,10 @@
     "medidas": "3000 × 4800 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/4"
+    "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/4",
+    "estilo": [
+      "expresionista"
+    ]
   },
   {
     "id": "260219",
@@ -961,7 +1028,10 @@
     "medidas": "4000 × 2800 px",
     "imagen": "original",
     "edicion": "3",
-    "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/1"
+    "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/1",
+    "estilo": [
+      "davidiano"
+    ]
   },
   {
     "id": "190507",
@@ -1001,7 +1071,10 @@
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile",
     "medidas": "120 × 140 cm",
-    "imagen": "original"
+    "imagen": "original",
+    "estilo": [
+      "gustoniano"
+    ]
   },
   {
     "id": "200130a",
@@ -1039,7 +1112,10 @@
     ],
     "tecnica": "dibujo programado en Processing",
     "tecnica_en": "drawing coded in Processing",
-    "tecnica_fr": "dessin programmé avec Processing"
+    "tecnica_fr": "dessin programmé avec Processing",
+    "estilo": [
+      "minimal"
+    ]
   },
   {
     "id": "200130b",
@@ -1078,7 +1154,10 @@
     ],
     "tecnica": "dibujo programado en Processing",
     "tecnica_en": "drawing coded in Processing",
-    "tecnica_fr": "dessin programmé avec Processing"
+    "tecnica_fr": "dessin programmé avec Processing",
+    "estilo": [
+      "minimal"
+    ]
   },
   {
     "id": "201210",
@@ -1116,7 +1195,10 @@
     ],
     "tecnica": "dibujo programado en Processing",
     "tecnica_en": "drawing coded in Processing",
-    "tecnica_fr": "dessin programmé avec Processing"
+    "tecnica_fr": "dessin programmé avec Processing",
+    "estilo": [
+      "minimal"
+    ]
   },
   {
     "id": "100415",
@@ -1158,6 +1240,9 @@
     "imagen": "original",
     "exhibicion": [
       "Creación en Movimiento, Tercer Encuentro de Jóvenes Creadores, Casa de la Cultura de Morelia, 2010"
+    ],
+    "estilo": [
+      "richteriano"
     ]
   },
   {
@@ -1203,7 +1288,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "18",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/1"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/1",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "250419b02",
@@ -1249,7 +1337,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/2"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/2",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "250419b03",
@@ -1295,7 +1386,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "10",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/3"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/3",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "250419b04",
@@ -1341,7 +1435,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "3",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/4"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/4",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "250419b05",
@@ -1386,7 +1483,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/5"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/5",
+    "estilo": [
+      "glitcheado"
+    ]
   },
   {
     "id": "250419b06",
@@ -1431,7 +1531,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "10",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/6"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/6",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "250419b07",
@@ -1475,7 +1578,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "13",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/7"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/7",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "250419b08",
@@ -1519,7 +1625,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "7",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/8"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/8",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "250419b09",
@@ -1562,7 +1671,10 @@
     "medidas": "500 × 500 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/9"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/9",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "250419b10",
@@ -1605,7 +1717,10 @@
     "medidas": "500 × 500 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/10"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/10",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "250419b11",
@@ -1649,7 +1764,10 @@
     "medidas": "500 × 500 px",
     "imagen": "original",
     "edicion": "2",
-    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/11"
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/11",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "211029",
@@ -1693,7 +1811,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/0"
+    "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/0",
+    "estilo": [
+      "cripto"
+    ]
   },
   {
     "id": "211122a",
@@ -1736,7 +1857,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/1"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/1",
+    "estilo": [
+      "op",
+      "paint"
+    ]
   },
   {
     "id": "211122b",
@@ -1779,7 +1904,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/3"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/3",
+    "estilo": [
+      "pixeleado",
+      "paint"
+    ]
   },
   {
     "id": "211122c",
@@ -1823,7 +1952,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/4"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/4",
+    "estilo": [
+      "matissiano",
+      "paint"
+    ]
   },
   {
     "id": "211122d",
@@ -1866,7 +1999,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/5"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/5",
+    "estilo": [
+      "matissiano",
+      "paint"
+    ]
   },
   {
     "id": "211122e",
@@ -1908,7 +2045,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/6"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/6",
+    "estilo": [
+      "matissiano",
+      "paint"
+    ]
   },
   {
     "id": "211122f",
@@ -1951,7 +2092,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/7"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/7",
+    "estilo": [
+      "matissiano",
+      "paint"
+    ]
   },
   {
     "id": "211122g",
@@ -1993,7 +2138,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/8"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/8",
+    "estilo": [
+      "pixeleado",
+      "paint"
+    ]
   },
   {
     "id": "211122h",
@@ -2036,7 +2185,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/9"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/9",
+    "estilo": [
+      "matissiano",
+      "paint"
+    ]
   },
   {
     "id": "211122i",
@@ -2078,7 +2231,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/10"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/10",
+    "estilo": [
+      "pixeleado",
+      "paint"
+    ]
   },
   {
     "id": "211122j",
@@ -2120,7 +2277,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/11"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/11",
+    "estilo": [
+      "matissiano",
+      "paint"
+    ]
   },
   {
     "id": "211122k",
@@ -2163,7 +2324,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/12"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/12",
+    "estilo": [
+      "matissiano",
+      "paint"
+    ]
   },
   {
     "id": "220129",
@@ -2207,7 +2372,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/14"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/14",
+    "estilo": [
+      "cripto"
+    ]
   },
   {
     "id": "220218",
@@ -2250,7 +2418,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "100",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/15"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/15",
+    "estilo": [
+      "cripto"
+    ]
   },
   {
     "id": "220308",
@@ -2294,7 +2465,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "18",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/16"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/16",
+    "estilo": [
+      "glitcheado",
+      "cripto"
+    ]
   },
   {
     "id": "220406a",
@@ -2338,7 +2513,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/17"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/17",
+    "estilo": [
+      "cripto"
+    ]
   },
   {
     "id": "220406b",
@@ -2382,7 +2560,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/18"
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/18",
+    "estilo": [
+      "cripto"
+    ]
   },
   {
     "id": "220215a",
@@ -2428,7 +2609,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "2",
-    "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/1"
+    "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/1",
+    "estilo": [
+      "cripto"
+    ]
   },
   {
     "id": "220224",
@@ -2471,7 +2655,10 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "5",
-    "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/2"
+    "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/2",
+    "estilo": [
+      "cripto"
+    ]
   },
   {
     "id": "070007",
@@ -2511,7 +2698,10 @@
     "tecnica_en": "diptych, oil on canvas",
     "tecnica_fr": "diptyque, huile sur toile",
     "medidas": "46 × 122 cm",
-    "imagen": "rescatada"
+    "imagen": "rescatada",
+    "estilo": [
+      "richteriano"
+    ]
   },
   {
     "id": "070213a5",
@@ -2556,6 +2746,9 @@
     "imagen": "original",
     "exhibicion": [
       "Mobileye, Uzice (Serbia), 2007"
+    ],
+    "estilo": [
+      "glitcheado"
     ]
   },
   {
@@ -2598,7 +2791,11 @@
     "medidas": "1000 × 1000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/hicetnunc/604363"
+    "link": "https://objkt.com/tokens/hicetnunc/604363",
+    "estilo": [
+      "glitcheado",
+      "pixeleado"
+    ]
   },
   {
     "id": "250708a",
@@ -2644,7 +2841,10 @@
     "medidas": "5000 × 10000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/3"
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/3",
+    "estilo": [
+      "glitcheado"
+    ]
   },
   {
     "id": "250708b",
@@ -2687,7 +2887,10 @@
     "medidas": "5000 × 10000 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/4"
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/4",
+    "estilo": [
+      "glitcheado"
+    ]
   },
   {
     "id": "250709",
@@ -2731,7 +2934,10 @@
     "medidas": "891 × 753 px",
     "imagen": "original",
     "edicion": "4",
-    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/5"
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/5",
+    "estilo": [
+      "glitcheado"
+    ]
   },
   {
     "id": "250719",
@@ -2773,7 +2979,10 @@
     "medidas": "1556 × 2048 px",
     "imagen": "original",
     "edicion": "10",
-    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/6"
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/6",
+    "estilo": [
+      "glitcheado"
+    ]
   },
   {
     "id": "251229",
@@ -2816,7 +3025,10 @@
     "medidas": "2000 × 2000 px",
     "imagen": "original",
     "edicion": "5",
-    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/7"
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/7",
+    "estilo": [
+      "cripto"
+    ]
   },
   {
     "id": "250704",
@@ -2859,7 +3071,10 @@
     "medidas": "818 × 1640 px",
     "imagen": "original",
     "edicion": "1",
-    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/1"
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/1",
+    "estilo": [
+      "glitcheado"
+    ]
   },
   {
     "id": "060003",
@@ -2897,7 +3112,10 @@
     "tecnica": "óleo sobre tela, marco encontrado",
     "tecnica_en": "oil on canvas, found frame",
     "tecnica_fr": "huile sur toile, cadre trouvé",
-    "medidas": "27 × 35 cm"
+    "medidas": "27 × 35 cm",
+    "estilo": [
+      "richteriano"
+    ]
   },
   {
     "id": "060004",
@@ -2939,6 +3157,9 @@
     "tecnica_fr": "huile sur toile",
     "exhibicion": [
       "Concurso de pintura de Montrouge (Francia)"
+    ],
+    "estilo": [
+      "richteriano"
     ]
   },
   {
@@ -2978,7 +3199,10 @@
     "imagen": "rescatada",
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
-    "tecnica_fr": "huile sur toile"
+    "tecnica_fr": "huile sur toile",
+    "estilo": [
+      "richteriano"
+    ]
   },
   {
     "id": "060007",
@@ -3017,7 +3241,10 @@
     "imagen": "original",
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
-    "tecnica_fr": "huile sur toile"
+    "tecnica_fr": "huile sur toile",
+    "estilo": [
+      "richteriano"
+    ]
   },
   {
     "id": "060008",
@@ -3058,7 +3285,10 @@
     "imagen": "original",
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
-    "tecnica_fr": "huile sur toile"
+    "tecnica_fr": "huile sur toile",
+    "estilo": [
+      "richteriano"
+    ]
   },
   {
     "id": "060012",
@@ -3097,7 +3327,10 @@
     "imagen": "original",
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
-    "tecnica_fr": "huile sur toile"
+    "tecnica_fr": "huile sur toile",
+    "estilo": [
+      "pop"
+    ]
   },
   {
     "id": "060014",
@@ -3138,6 +3371,9 @@
     "imagen": "rescatada",
     "tecnica": "arena y técnica mixta sobre masonite",
     "tecnica_en": "sand and mixed media on masonite",
-    "tecnica_fr": "sable et technique mixte sur masonite"
+    "tecnica_fr": "sable et technique mixte sur masonite",
+    "estilo": [
+      "expresionista"
+    ]
   }
 ]

@@ -74,8 +74,15 @@ const CATEGORIAS = [
     ['construido','construido','built','construit'], ['programado','programado','programmed','programmé'],
     ['encontrado','encontrado','found','trouvé'], ['transferido','transferido','transferred','transféré'],
     ['filmado','filmado','filmed','filmé'], ['animado','animado','animated','animé'],
-    ['sonorizado','sonorizado','with sound','sonorisé'], ['glitched','glitched','glitched','glitché'],
+    ['sonorizado','sonorizado','with sound','sonorisé'],
     ['generado','generado','generated','généré'] ] },
+  { k: 'estilo', n: { es: 'estilo', en: 'style', fr: 'style' }, v: [
+    ['davidiano','davidiano','Davidian','davidien'], ['gauguiniano','gauguiniano','Gauguinesque','gauguinien'],
+    ['matissiano','matissiano','Matissean','matissien'], ['magrittiano','magrittiano','Magrittean','magrittien'],
+    ['gustoniano','gustoniano','Gustonian','gustonien'], ['richteriano','richteriano','Richterian','richtérien'],
+    ['expresionista','expresionista','expressionist','expressionniste'], ['pop','pop','pop','pop'], ['op','op','op','op'],
+    ['minimal','minimal','minimal','minimal'], ['paint','paint','paint','paint'], ['pixeleado','pixeleado','pixelated','pixélisé'],
+    ['glitcheado','glitcheado','glitched','glitché'], ['cripto','cripto','crypto','crypto'] ] },
   { k: 'destino', n: { es: 'destino', en: 'fate', fr: 'destin' }, v: [
     ['sin destino','sin destino','no fate yet','sans destin'], ['vendido','vendido','sold','vendu'],
     ['regalado','regalado','given away','offert'], ['prestado','prestado','on loan','prêté'], ['perdido','perdido','lost','perdu'],
@@ -84,12 +91,13 @@ const CATEGORIAS = [
 ];
 
 // Orden de cada categoría según su naturaleza
-const ORDEN_CATEGORIAS = ['color', 'ano', 'procedimiento', 'formato', 'cualidad', 'animo', 'motivo', 'destino'];
+const ORDEN_CATEGORIAS = ['color', 'ano', 'procedimiento', 'formato', 'cualidad', 'estilo', 'animo', 'motivo', 'destino'];
 const ORDEN_VALORES = {
   color: ['red','orange','yellow','lemon-lime','green','cyan','blue','magenta','pink','blush','white','gray','black'], // espectro y neutros
   cualidad: ['bright','dark','pale','muted','glossy','matte','rough','smooth'],                                       // pares opuestos
   formato: ['horizontal','vertical','square','panoramic','irregular'],                                                // de lo común a lo raro
-  procedimiento: ['dibujado','pintado','recortado o pegado','construido','transferido','fotografiado','filmado','animado','sonorizado','programado','glitched','generado','encontrado'], // de la mano a la máquina
+  procedimiento: ['dibujado','pintado','recortado o pegado','construido','transferido','fotografiado','filmado','animado','sonorizado','programado','generado','encontrado'], // de la mano a la máquina
+  estilo: ['davidiano','gauguiniano','matissiano','magrittiano','gustoniano','richteriano','expresionista','pop','op','minimal','paint','pixeleado','glitcheado','cripto'], // de alguien (por nacimiento) a algo
   destino: ['sin destino','exhibido','publicado','vendido','regalado','prestado','perdido','destruido','desconocido'],           // la vida de una obra
 };
 const ALFABETICAS = ['animo', 'motivo']; // sin orden natural: alfabético en cada idioma

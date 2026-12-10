@@ -36,7 +36,7 @@
 
 <div id="obras"></div>
 
-<div id="firma">Eluart · <a href="mailto:eluart@gmail.com">eluart@gmail.com</a></div>
+<div id="firma">Eluart · <a id="reformat" href="https://objkt.com/profile/tz1cdyYpsF7ukWPKNPWBJrBQMEuPNX7qdHRA/created" target="_blank" rel="noopener">reformateando desde 2026</a> · <a href="mailto:eluart@gmail.com">eluart@gmail.com</a></div>
 
 <script>
 // Cada categoría: clave en la dirección, nombre en 3 idiomas, valores.
@@ -101,9 +101,9 @@ const anos = CATEGORIAS.find(c => c.k === 'ano');
 for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
 
 const TEXTOS = {
-  es: { rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? 'pieza única' : 'edición de ' + n, proc: 'proceso', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
-  en: { rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', ed: n => n === '1' ? 'unique piece' : 'edition of ' + n, proc: 'process', expo: 'exhibited at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? 'pièce unique' : 'édition de ' + n, proc: 'processus', expo: 'exposée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  es: { firma: 'reformateando desde 2026', rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? 'pieza única' : 'edición de ' + n, proc: 'proceso', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { firma: 'reformatting since 2026', rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', ed: n => n === '1' ? 'unique piece' : 'edition of ' + n, proc: 'process', expo: 'exhibited at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { firma: 'reformatage depuis 2026', rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? 'pièce unique' : 'édition de ' + n, proc: 'processus', expo: 'exposée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -141,6 +141,7 @@ function escribirDireccion() {
 
 function dibujar() {
   document.documentElement.lang = lang;
+  document.getElementById('reformat').textContent = TEXTOS[lang].firma;
   document.querySelectorAll('#idiomas a').forEach(a => a.classList.toggle('activo', a.dataset.l === lang));
 
   const menus = document.getElementById('menus');
@@ -205,7 +206,7 @@ function mostrarObras() {
     const f = document.createElement('div');
     f.className = 'ficha';
     const l1 = document.createElement('p');
-    l1.textContent = o.titulo + (o.serie ? ' (' + o.serie + ')' : '') + ', ' + (o.ano || []).join(', ') + (o.rescate ? ' · ' + T.rescate + ' ' + o.rescate : '');
+    l1.textContent = o.titulo + (o.serie ? ' (' + o.serie + ')' : '') + ', ' + (o.ano || []).join(', ') + (o.rescate && o.rescate !== '2026' ? ' · ' + T.rescate + ' ' + o.rescate : '');
     f.appendChild(l1);
     const pal = w => (lang !== 'es' && PALABRAS[w] && PALABRAS[w][lang]) || w;
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;

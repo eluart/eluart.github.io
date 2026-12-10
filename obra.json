@@ -4387,6 +4387,49 @@
     "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/9"
   },
   {
+    "id": "250613",
+    "titulo": "Euronation",
+    "serie": "16:9",
+    "carpeta": "obra/250613_Euronation",
+    "imagenes": [
+      "01.mp4"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "estilo": [],
+    "motivo": [
+      "interior"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "generado",
+      "sonorizado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "video generado con IA y editado, con sonido",
+    "tecnica_en": "AI-generated and edited video, with sound",
+    "tecnica_fr": "vidéo générée par IA et montée, avec son",
+    "medidas": "720 × 1280 px, 23 s",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1UmAYeswX5QM5y95csUKZXrbHSMZEWtQAv/1"
+  },
+  {
     "id": "250704",
     "titulo": "happy accident_01",
     "serie": "Productos Derivados",

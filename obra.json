@@ -3150,6 +3150,237 @@
     ]
   },
   {
+    "id": "250712",
+    "titulo": "Staged representation of Cain and Abel",
+    "serie": "Museo",
+    "carpeta": "obra/250712_StagedCainandAbel",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "red",
+      "orange",
+      "blue"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "estilo": [],
+    "motivo": [
+      "figure"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "recortado o pegado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "imágenes escaneadas, fotografía y pintura digital",
+    "tecnica_en": "scanned images, photography and digital painting",
+    "tecnica_fr": "images scannées, photographie et peinture numérique",
+    "medidas": "2858 × 3500 px",
+    "imagen": "original",
+    "edicion": "10",
+    "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/0"
+  },
+  {
+    "id": "250713",
+    "titulo": "Beggar",
+    "serie": "Museo",
+    "carpeta": "obra/250713_Beggar",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green",
+      "lemon-lime",
+      "yellow"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "estilo": [],
+    "motivo": [
+      "figure"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "recortado o pegado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "imágenes escaneadas, fotografía y pintura digital",
+    "tecnica_en": "scanned images, photography and digital painting",
+    "tecnica_fr": "images scannées, photographie et peinture numérique",
+    "medidas": "4000 × 3500 px",
+    "imagen": "original",
+    "edicion": "10",
+    "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/1"
+  },
+  {
+    "id": "250730a",
+    "titulo": "I am You",
+    "serie": "Museo",
+    "carpeta": "obra/250730a_IamYou",
+    "imagenes": [
+      "01.mp4"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "orange",
+      "blue"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "estilo": [],
+    "motivo": [
+      "portrait"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "animado",
+      "generado",
+      "sonorizado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "video, 3D generado con IA a partir de una ilustración, sonido generado con IA",
+    "tecnica_en": "video, AI-generated 3D from an illustration, AI-generated sound",
+    "tecnica_fr": "vidéo, 3D générée par IA à partir d’une illustration, son généré par IA",
+    "medidas": "754 × 1094 px, 2 s",
+    "imagen": "original",
+    "edicion": "10",
+    "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/2"
+  },
+  {
+    "id": "250730b",
+    "titulo": "Action Man",
+    "serie": "Museo",
+    "carpeta": "obra/250730b_ActionMan",
+    "imagenes": [
+      "01.mp4"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green",
+      "orange"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "figure",
+      "interior"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "animado",
+      "sonorizado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "video, 3D sobre imagen de museo, sonido generado con IA",
+    "tecnica_en": "video, 3D over a museum image, AI-generated sound",
+    "tecnica_fr": "vidéo, 3D sur une image de musée, son généré par IA",
+    "medidas": "742 × 1630 px, 10 s",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/3"
+  },
+  {
+    "id": "250731c",
+    "titulo": "Is this a joke?",
+    "serie": "Museo",
+    "carpeta": "obra/250731c_Isthisajoke",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "white",
+      "gray"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "estilo": [],
+    "motivo": [
+      "portrait",
+      "still life"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "generado",
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "imagen digital con IA",
+    "tecnica_en": "digital image with AI",
+    "tecnica_fr": "image numérique avec IA",
+    "medidas": "2000 × 2000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/4"
+  },
+  {
     "id": "250728a",
     "titulo": "Pretty Nice",
     "serie": "Interiores",

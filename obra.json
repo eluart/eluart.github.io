@@ -4430,6 +4430,145 @@
     "link": "https://objkt.com/tokens/KT1UmAYeswX5QM5y95csUKZXrbHSMZEWtQAv/1"
   },
   {
+    "id": "250604a",
+    "titulo": "Rounded Ambiguous Wasted",
+    "serie": "Polaroids",
+    "carpeta": "obra/250604a_RoundedAmbiguousWasted",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "black",
+      "white"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "estilo": [],
+    "motivo": [
+      "still life"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "animado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, polaroid escaneada y animada con IA y After Effects",
+    "tecnica_en": "GIF, scanned polaroid animated with AI and After Effects",
+    "tecnica_fr": "GIF, polaroïd scanné et animé avec IA et After Effects",
+    "medidas": "630 × 520 px",
+    "imagen": "original",
+    "edicion": "10",
+    "link": "https://objkt.com/tokens/KT1UGcSGsKhPRQK2zVxFsQUDHz8WNpqVWB4Z/1"
+  },
+  {
+    "id": "250604b",
+    "titulo": "Suspended Neural Objective Memories",
+    "serie": "Polaroids",
+    "carpeta": "obra/250604b_SuspendedNeuralObjectiveMemories",
+    "imagenes": [
+      "01.mp4"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "estilo": [],
+    "motivo": [
+      "figure",
+      "landscape"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "animado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, polaroid escaneada y animada con IA y After Effects",
+    "tecnica_en": "GIF, scanned polaroid animated with AI and After Effects",
+    "tecnica_fr": "GIF, polaroïd scanné et animé avec IA et After Effects",
+    "medidas": "630 × 520 px",
+    "imagen": "original",
+    "edicion": "10",
+    "link": "https://objkt.com/tokens/KT1UGcSGsKhPRQK2zVxFsQUDHz8WNpqVWB4Z/2"
+  },
+  {
+    "id": "250604c",
+    "titulo": "Unmelted Introspection",
+    "serie": "Polaroids",
+    "carpeta": "obra/250604c_UnmeltedIntrospection",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue",
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "landscape",
+      "figure"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "animado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, polaroid escaneada y animada con IA y After Effects",
+    "tecnica_en": "GIF, scanned polaroid animated with AI and After Effects",
+    "tecnica_fr": "GIF, polaroïd scanné et animé avec IA et After Effects",
+    "medidas": "630 × 520 px",
+    "imagen": "original",
+    "edicion": "10",
+    "link": "https://objkt.com/tokens/KT1UGcSGsKhPRQK2zVxFsQUDHz8WNpqVWB4Z/3"
+  },
+  {
     "id": "250704",
     "titulo": "happy accident_01",
     "serie": "Productos Derivados",

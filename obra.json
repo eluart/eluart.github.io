@@ -92,6 +92,50 @@
     ]
   },
   {
+    "id": "190312",
+    "titulo": "Strange Magritte Bad Chirico",
+    "carpeta": "obra/190312_StrangeMagritteBadChirico",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2019"
+    ],
+    "color": [
+      "yellow",
+      "orange",
+      "red"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "estilo": [
+      "dechiriquiano",
+      "magrittiano"
+    ],
+    "motivo": [
+      "still life"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "sin destino"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "100 × 80 cm",
+    "imagen": "original"
+  },
+  {
     "id": "030001",
     "titulo": "Mexi Co. (Portrait sentimental)",
     "carpeta": "obra/030001_MexiCo",

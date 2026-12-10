@@ -919,6 +919,51 @@
     "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/4"
   },
   {
+    "id": "260219",
+    "titulo": "Dato Mata Relato",
+    "serie": "Mouse Paintings Vol. 2",
+    "carpeta": "obra/260219_Datomatarelato",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2026"
+    ],
+    "color": [
+      "yellow",
+      "blue",
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "figure",
+      "portrait",
+      "interior"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital hecha con mouse",
+    "tecnica_en": "digital mouse painting",
+    "tecnica_fr": "peinture numérique à la souris",
+    "medidas": "4000 × 2800 px",
+    "imagen": "original",
+    "edicion": "3",
+    "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/1"
+  },
+  {
     "id": "190507",
     "titulo": "Pancho",
     "carpeta": "obra/190507_Pancho",

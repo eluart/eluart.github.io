@@ -1,2934 +1,2934 @@
 [
- {
-  "id": "260113",
-  "titulo": "Spoon or Fork",
-  "serie": "Mouse Paintings Vol. 1",
-  "carpeta": "obra/260113_SpoonOrFork",
-  "imagenes": [
-   "01_spoonorfork.jpg"
-  ],
-  "ano": [
-   "2026"
-  ],
-  "color": [
-   "black",
-   "gray"
-  ],
-  "cualidad": [
-   "dark",
-   "rough"
-  ],
-  "animo": [
-   "bored"
-  ],
-  "motivo": [
-   "figure",
-   "still life"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital con mouse",
-  "tecnica_en": "digital painting with a mouse",
-  "tecnica_fr": "peinture numérique à la souris",
-  "medidas": "2000 × 2000 px",
-  "imagen": "original",
-  "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/13",
-  "edicion": "1"
- },
- {
-  "id": "190220",
-  "titulo": "Guston in Equilibrium",
-  "carpeta": "obra/190220_GustonInEquilibrium",
-  "imagenes": [
-   "01_final.jpg"
-  ],
-  "ano": [
-   "2019"
-  ],
-  "color": [
-   "yellow",
-   "orange",
-   "lemon-lime"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "still life",
-   "interior"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "sin destino"
-  ],
-  "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "medidas": "40 × 60 cm",
-  "imagen": "original"
- },
- {
-  "id": "030001",
-  "titulo": "Mexi Co. (Portrait sentimental)",
-  "carpeta": "obra/030001_MexiCo",
-  "imagenes": [
-   "01_instalacion.jpg",
-   "02_lata.jpg",
-   "03_detalle.jpg",
-   "04_espectador.jpg"
-  ],
-  "ano": [
-   "2003"
-  ],
-  "color": [
-   "gray",
-   "white"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nostalgic"
-  ],
-  "motivo": [
-   "portrait"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "dibujado",
-   "encontrado"
-  ],
-  "destino": [
-   "perdido",
-   "exhibido"
-  ],
-  "rescate": "2026",
-  "tecnica": "grabado sobre latas de Coca-Cola",
-  "medidas": "desconocidas",
-  "imagen": "rescatada",
-  "tecnica_en": "engraving on Coca-Cola cans",
-  "tecnica_fr": "gravure sur canettes de Coca-Cola",
-  "documento": "05_texto.pdf",
-  "documento_idioma": "fr",
-  "exhibicion": [
-   "École d'Arts de Rueil-Malmaison, 2003"
-  ]
- },
- {
-  "id": "070708e",
-  "titulo": "Malibu",
-  "carpeta": "obra/070708e_Malibu",
-  "imagenes": [
-   "01_malibu.jpg"
-  ],
-  "ano": [
-   "2007"
-  ],
-  "color": [
-   "red"
-  ],
-  "cualidad": [
-   "dark"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "abstract",
-   "panorama"
-  ],
-  "formato": [
-   "horizontal",
-   "panoramic"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "perdido",
-   "exhibido"
-  ],
-  "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "medidas": "25 × 100 cm",
-  "imagen": "original",
-  "exhibicion": [
-   "Diploma ENSBA, París, 2007"
-  ]
- },
- {
-  "id": "040001",
-  "titulo": "Cigar",
-  "carpeta": "obra/040001_Cigar",
-  "imagenes": [
-   "01_cigar.jpg"
-  ],
-  "ano": [
-   "2004"
-  ],
-  "color": [
-   "orange",
-   "red",
-   "yellow"
-  ],
-  "cualidad": [
-   "rough"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "portrait"
-  ],
-  "formato": [
-   "vertical"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "rescate": "2026",
-  "tecnica": "acrílico sobre tela",
-  "tecnica_en": "acrylic on canvas",
-  "tecnica_fr": "acrylique sur toile",
-  "medidas": "40 × 30 cm",
-  "imagen": "original",
-  "destino": [
-   "perdido"
-  ]
- },
- {
-  "id": "240328b",
-  "titulo": "Failed",
-  "serie": "Failed",
-  "carpeta": "obra/240328b_Failed",
-  "imagenes": [
-   "01_failed.jpg"
-  ],
-  "ano": [
-   "2024"
-  ],
-  "color": [
-   "blue"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "sad",
-   "calm",
-   "nervous",
-   "bored"
-  ],
-  "motivo": [
-   "figure"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "dibujado",
-   "recortado o pegado",
-   "encontrado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "dibujo digital sobre fotografía encontrada",
-  "tecnica_en": "digital drawing on a found photograph",
-  "tecnica_fr": "dessin numérique sur photographie trouvée",
-  "medidas": "1473 × 882 px",
-  "imagen": "original",
-  "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/8"
- },
- {
-  "id": "090001",
-  "titulo": "Tlacoquemécatl",
-  "carpeta": "obra/090001_Tlacoquemecatl",
-  "imagenes": [
-   "01_tlacoquemecatl.jpg"
-  ],
-  "ano": [
-   "2009"
-  ],
-  "color": [
-   "blue",
-   "orange"
-  ],
-  "cualidad": [
-   "pale"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "architecture"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "prestado"
-  ],
-  "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "medidas": "138 × 159 cm",
-  "imagen": "original"
- },
- {
-  "id": "050003",
-  "titulo": "Obsession",
-  "carpeta": "obra/050003_Obsession",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2005"
-  ],
-  "color": [
-   "yellow",
-   "orange"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "motivo": [
-   "figure"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "transferido",
-   "encontrado"
-  ],
-  "rescate": "2026",
-  "tecnica": "letraset sobre tarjeta postal",
-  "tecnica_en": "letraset on a postcard",
-  "tecnica_fr": "letraset sur carte postale",
-  "imagen": "rescatada",
-  "destino": [
-   "desconocido"
-  ],
-  "animo": [
-   "bored"
-  ]
- },
- {
-  "id": "060001a",
-  "titulo": "Sin título",
-  "carpeta": "obra/060001_ParisDakar",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2006"
-  ],
-  "color": [
-   "yellow"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "motivo": [
-   "landscape"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "rescate": "2026",
-  "imagen": "rescatada",
-  "serie": "Paris Dakar",
-  "destino": [
-   "exhibido",
-   "perdido"
-  ],
-  "exhibicion": [
-   "C'est à côté, MAC VAL, 2006"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "medidas": "27 × 35 cm"
- },
- {
-  "id": "080001",
-  "titulo": "Paris sous la neige",
-  "carpeta": "obra/080001_Parissouslaneige",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2008"
-  ],
-  "color": [
-   "gray",
-   "black"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "motivo": [
-   "portrait"
-  ],
-  "formato": [
-   "vertical"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "rescate": "2026",
-  "imagen": "rescatada",
-  "medidas": "60 × 45 cm",
-  "destino": [
-   "prestado"
-  ],
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "animo": [
-   "nostalgic"
-  ]
- },
- {
-  "id": "100819",
-  "titulo": "Shandy",
-  "carpeta": "obra/100819_Shandy",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2010"
-  ],
-  "color": [
-   "white",
-   "gray",
-   "black"
-  ],
-  "cualidad": [
-   "pale"
-  ],
-  "motivo": [
-   "portrait"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "dibujado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "dibujo escaneado",
-  "tecnica_en": "scanned drawing",
-  "tecnica_fr": "dessin scanné",
-  "imagen": "original",
-  "animo": [
-   "nervous"
-  ]
- },
- {
-  "id": "200129",
-  "titulo": "Wise Sorrow",
-  "carpeta": "obra/200129_WiseSorrow",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2020"
-  ],
-  "color": [
-   "blue",
-   "orange"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "rescate": "2026",
-  "medidas": "100 × 150 cm",
-  "imagen": "original",
-  "destino": [
-   "sin destino"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "tecnica": "acrílico sobre tela",
-  "tecnica_en": "acrylic on canvas",
-  "tecnica_fr": "acrylique sur toile"
- },
- {
-  "id": "211019",
-  "titulo": "BARROQUE",
-  "carpeta": "obra/211019_BARROQUE",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "cyan",
-   "blush"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital",
-  "tecnica_en": "digital painting",
-  "tecnica_fr": "peinture numérique",
-  "imagen": "original",
-  "destino": [
-   "desconocido"
-  ],
-  "animo": [
-   "happy"
-  ]
- },
- {
-  "id": "230010",
-  "titulo": "Paris est une fête",
-  "carpeta": "obra/230010_Parisestunefete",
-  "imagenes": [
-   "02.jpg"
-  ],
-  "ano": [
-   "2023"
-  ],
-  "color": [
-   "blue",
-   "orange",
-   "yellow"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "motivo": [
-   "figure",
-   "still life"
-  ],
-  "formato": [
-   "vertical"
-  ],
-  "procedimiento": [
-   "pintado",
-   "dibujado"
-  ],
-  "rescate": "2026",
-  "imagen": "original",
-  "medidas": "150 × 100 cm",
-  "destino": [
-   "publicado"
-  ],
-  "tecnica": "óleo y carbón sobre tela",
-  "tecnica_en": "oil and charcoal on canvas",
-  "tecnica_fr": "huile et fusain sur toile",
-  "link": "https://www.singulart.com/en/artworks/eluart-barajas-paris-est-une-f%C3%AAte-2350043",
-  "serie": "A little bit Sally",
-  "animo": [
-   "nostalgic"
-  ]
- },
- {
-  "id": "250520",
-  "titulo": "Todos queremos ver",
-  "carpeta": "obra/250520_Todosqueremosver",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "magenta"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "motivo": [
-   "architecture"
-  ],
-  "formato": [
-   "vertical"
-  ],
-  "procedimiento": [
-   "animado"
-  ],
-  "rescate": "2026",
-  "imagen": "original",
-  "destino": [
-   "publicado"
-  ],
-  "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/1",
-  "serie": "GIFs_fORMATOs_vARIABLEs",
-  "edicion": "3",
-  "medidas": "2286 × 1604 px",
-  "animo": [
-   "nervous"
-  ],
-  "tecnica": "GIF",
-  "tecnica_en": "GIF",
-  "tecnica_fr": "GIF"
- },
- {
-  "id": "220106a",
-  "titulo": "Addicted to Theory",
-  "carpeta": "obra/220106a_AddictedtoTheory",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2022"
-  ],
-  "color": [
-   "blue",
-   "cyan"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "motivo": [
-   "landscape"
-  ],
-  "formato": [
-   "vertical"
-  ],
-  "procedimiento": [
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital",
-  "tecnica_en": "GIF, digital painting",
-  "tecnica_fr": "GIF, peinture numérique",
-  "medidas": "900 × 750 px",
-  "imagen": "original",
-  "animo": [
-   "happy"
-  ],
-  "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/0",
-  "serie": "Proof of Work",
-  "edicion": "6"
- },
- {
-  "id": "230608a",
-  "titulo": "Body and Soul",
-  "carpeta": "obra/230608a_BodyandSoul",
-  "imagenes": [
-   "02.jpg"
-  ],
-  "color": [
-   "orange",
-   "yellow"
-  ],
-  "motivo": [
-   "figure",
-   "portrait"
-  ],
-  "medidas": "116 × 150 cm",
-  "link": "https://www.singulart.com/en/artworks/eluart-barajas-body-soul-2350022",
-  "ano": [
-   "2023"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "imagen": "original",
-  "serie": "A little bit Sally",
-  "animo": [
-   "happy"
-  ]
- },
- {
-  "id": "230608b",
-  "titulo": "Cool Meditations",
-  "carpeta": "obra/230608b_CoolMeditations",
-  "imagenes": [
-   "02.jpg"
-  ],
-  "color": [
-   "blue",
-   "blush",
-   "yellow"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "architecture",
-   "portrait"
-  ],
-  "medidas": "80 × 120 cm",
-  "link": "https://www.singulart.com/en/artworks/eluart-barajas-cool-meditations-2350002",
-  "ano": [
-   "2023"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "imagen": "original",
-  "serie": "A little bit Sally"
- },
- {
-  "id": "230613",
-  "titulo": "Jogger",
-  "serie": "Suspended Animation",
-  "carpeta": "obra/230613_Jogger",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2023"
-  ],
-  "color": [
-   "green",
-   "blue"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "motivo": [
-   "figure",
-   "landscape"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "generado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "imagen generada con IA",
-  "tecnica_en": "AI-generated image",
-  "tecnica_fr": "image générée par IA",
-  "medidas": "2500 × 3750 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/6",
-  "animo": [
-   "happy"
-  ]
- },
- {
-  "id": "260322",
-  "titulo": "Ganó la institución",
-  "serie": "Mouse Paintings Vol. 2",
-  "carpeta": "obra/260322_Ganolainstitucion",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2026"
-  ],
-  "color": [
-   "orange",
-   "red"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "happy"
-  ],
-  "motivo": [
-   "figure",
-   "interior"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital hecha con mouse",
-  "tecnica_en": "digital mouse painting",
-  "tecnica_fr": "peinture numérique à la souris",
-  "medidas": "3000 × 4800 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/4"
- },
- {
-  "id": "190507",
-  "titulo": "Pancho",
-  "carpeta": "obra/190507_Pancho",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2019"
-  ],
-  "color": [
-   "orange",
-   "yellow"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "figure",
-   "landscape"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "medidas": "120 × 140 cm",
-  "imagen": "original"
- },
- {
-  "id": "200130a",
-  "titulo": "A place to be",
-  "carpeta": "obra/200130a_Aplacetobe",
-  "imagenes": [
-   "01.png"
-  ],
-  "ano": [
-   "2020"
-  ],
-  "color": [
-   "cyan"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "programado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "medidas": "1080 × 1080 px",
-  "imagen": "original",
-  "motivo": [
-   "abstract"
-  ],
-  "tecnica": "dibujo programado en Processing",
-  "tecnica_en": "drawing coded in Processing",
-  "tecnica_fr": "dessin programmé avec Processing"
- },
- {
-  "id": "200130b",
-  "titulo": "Growing square until then",
-  "carpeta": "obra/200130b_Growingsquareuntilthen",
-  "imagenes": [
-   "01.png"
-  ],
-  "ano": [
-   "2020"
-  ],
-  "color": [
-   "white",
-   "black"
-  ],
-  "cualidad": [
-   "smooth"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "programado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "medidas": "1080 × 1080 px",
-  "imagen": "original",
-  "motivo": [
-   "abstract"
-  ],
-  "tecnica": "dibujo programado en Processing",
-  "tecnica_en": "drawing coded in Processing",
-  "tecnica_fr": "dessin programmé avec Processing"
- },
- {
-  "id": "201210",
-  "titulo": "Demotion",
-  "carpeta": "obra/201210_Demotion",
-  "imagenes": [
-   "01.png"
-  ],
-  "ano": [
-   "2020"
-  ],
-  "color": [
-   "white"
-  ],
-  "cualidad": [
-   "pale"
-  ],
-  "animo": [
-   "sad"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "programado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "medidas": "1080 × 1080 px",
-  "imagen": "original",
-  "motivo": [
-   "abstract"
-  ],
-  "tecnica": "dibujo programado en Processing",
-  "tecnica_en": "drawing coded in Processing",
-  "tecnica_fr": "dessin programmé avec Processing"
- },
- {
-  "id": "100415",
-  "titulo": "Quinta fachada",
-  "carpeta": "obra/100415_Quintafachada",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2010"
-  ],
-  "color": [
-   "yellow",
-   "orange"
-  ],
-  "cualidad": [
-   "pale"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "architecture"
-  ],
-  "formato": [
-   "vertical"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "exhibido"
-  ],
-  "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "medidas": "209 × 170 cm",
-  "imagen": "original",
-  "exhibicion": [
-   "Creación en Movimiento, Tercer Encuentro de Jóvenes Creadores, Casa de la Cultura de Morelia, 2010"
-  ]
- },
- {
-  "id": "250419b01",
-  "titulo": "untitleduntitled",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b01_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "cyan",
-   "magenta"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "18",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/1"
- },
- {
-  "id": "250419b02",
-  "titulo": "untitled",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b02_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "cyan",
-   "green",
-   "orange"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/2"
- },
- {
-  "id": "250419b03",
-  "titulo": "untitledx3",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b03_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "green",
-   "orange",
-   "yellow"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "happy"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "10",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/3"
- },
- {
-  "id": "250419b04",
-  "titulo": "U|U|U|U|",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b04_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "green",
-   "magenta",
-   "orange"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "3",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/4"
- },
- {
-  "id": "250419b05",
-  "titulo": "U5",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b05_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "blue",
-   "green"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/5"
- },
- {
-  "id": "250419b06",
-  "titulo": "untitleduntitleduntitleduntitleduntitleduntitled",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b06_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "orange",
-   "yellow"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "10",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/6"
- },
- {
-  "id": "250419b07",
-  "titulo": "UX7",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b07_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "cyan"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "bored"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "13",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/7"
- },
- {
-  "id": "250419b08",
-  "titulo": "uuuuuuuu",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b08_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "yellow"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "7",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/8"
- },
- {
-  "id": "250419b09",
-  "titulo": "Untitled-9",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b09_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "orange"
-  ],
-  "cualidad": [
-   "pale"
-  ],
-  "animo": [
-   "sad"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "500 × 500 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/9"
- },
- {
-  "id": "250419b10",
-  "titulo": "Untitled-10",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b10_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "orange"
-  ],
-  "cualidad": [
-   "pale"
-  ],
-  "animo": [
-   "sad"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "500 × 500 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/10"
- },
- {
-  "id": "250419b11",
-  "titulo": ".. ..-. / -.-- --- ..- / -.. --- -. .----. - / -.- -. --- .-- / -.-- --- ..- / -.-. .- -. / .- ... -.-",
-  "serie": "untit-led(s)",
-  "carpeta": "obra/250419b11_untitleds",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "white"
-  ],
-  "cualidad": [
-   "pale"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital sobre fotografía",
-  "tecnica_en": "GIF, digital painting over a photograph",
-  "tecnica_fr": "GIF, peinture numérique sur photographie",
-  "medidas": "500 × 500 px",
-  "imagen": "original",
-  "edicion": "2",
-  "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/11"
- },
- {
-  "id": "211029",
-  "titulo": "Eclipse, Eclipse",
-  "serie": "Popular Mechanics",
-  "carpeta": "obra/211029_EclipseEclipse",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "yellow",
-   "orange"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital",
-  "tecnica_en": "GIF, digital painting",
-  "tecnica_fr": "GIF, peinture numérique",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/0"
- },
- {
-  "id": "211122a",
-  "titulo": "Boring_Examples",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122a_BoringExamples",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "red",
-   "yellow"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "bored"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/1"
- },
- {
-  "id": "211122b",
-  "titulo": "Jammed",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122b_Jammed",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "red",
-   "cyan"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/3"
- },
- {
-  "id": "211122c",
-  "titulo": "Lady_Land",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122c_LadyLand",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "orange",
-   "red",
-   "pink"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "happy"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/4"
- },
- {
-  "id": "211122d",
-  "titulo": "Noonenose",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122d_Noonenose",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "blue",
-   "red"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/5"
- },
- {
-  "id": "211122e",
-  "titulo": "Pandemic",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122e_Pandemic",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "green"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "sad"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/6"
- },
- {
-  "id": "211122f",
-  "titulo": "Persistent Trend",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122f_PersistentTrend",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "orange",
-   "cyan"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "happy"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/7"
- },
- {
-  "id": "211122g",
-  "titulo": "Pirates",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122g_Pirates",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "red"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/8"
- },
- {
-  "id": "211122h",
-  "titulo": "Signs _of_Rebellion",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122h_SignsofRebellion",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "blue",
-   "green"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "happy"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/9"
- },
- {
-  "id": "211122i",
-  "titulo": "Sneaker Peaker",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122i_SneakerPeaker",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "blue"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/10"
- },
- {
-  "id": "211122j",
-  "titulo": "T_bone",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122j_Tbone",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "lemon-lime"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "happy"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/11"
- },
- {
-  "id": "211122k",
-  "titulo": "Treboland",
-  "serie": "Mythologies",
-  "carpeta": "obra/211122k_Treboland",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "green",
-   "yellow"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "happy"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/12"
- },
- {
-  "id": "220129",
-  "titulo": "Cassandra Complex",
-  "serie": "Mythologies",
-  "carpeta": "obra/220129_CassandraComplex",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2022"
-  ],
-  "color": [
-   "cyan",
-   "orange",
-   "red"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "architecture"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital",
-  "tecnica_en": "digital painting",
-  "tecnica_fr": "peinture numérique",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/14"
- },
- {
-  "id": "220218",
-  "titulo": "Horse in the City",
-  "serie": "Mythologies",
-  "carpeta": "obra/220218_HorseintheCity",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2022"
-  ],
-  "color": [
-   "cyan"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "animal",
-   "architecture"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "100",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/15"
- },
- {
-  "id": "220308",
-  "titulo": "Clip City",
-  "serie": "Mythologies",
-  "carpeta": "obra/220308_ClipCity",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2022"
-  ],
-  "color": [
-   "cyan",
-   "magenta"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "architecture"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital en Paint 3D",
-  "tecnica_en": "GIF, digital painting in Paint 3D",
-  "tecnica_fr": "GIF, peinture numérique sur Paint 3D",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "18",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/16"
- },
- {
-  "id": "220406a",
-  "titulo": "Draw and Repeat",
-  "serie": "Mythologies",
-  "carpeta": "obra/220406a_DrawandRepeat",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2022"
-  ],
-  "color": [
-   "gray",
-   "black",
-   "white"
-  ],
-  "cualidad": [
-   "pale"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "architecture"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital",
-  "tecnica_en": "digital painting",
-  "tecnica_fr": "peinture numérique",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/17"
- },
- {
-  "id": "220406b",
-  "titulo": "Door in E minor",
-  "serie": "Mythologies",
-  "carpeta": "obra/220406b_DoorinEminor",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2022"
-  ],
-  "color": [
-   "gray",
-   "black"
-  ],
-  "cualidad": [
-   "dark"
-  ],
-  "animo": [
-   "sad"
-  ],
-  "motivo": [
-   "architecture",
-   "interior"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital",
-  "tecnica_en": "digital painting",
-  "tecnica_fr": "peinture numérique",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/18"
- },
- {
-  "id": "220215a",
-  "titulo": "Rain Machine at Zen Temple",
-  "serie": "Popular Mechanics",
-  "carpeta": "obra/220215a_RainMachineatZenTemple",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2022"
-  ],
-  "color": [
-   "orange",
-   "yellow",
-   "blue"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "architecture",
-   "interior"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital",
-  "tecnica_en": "GIF, digital painting",
-  "tecnica_fr": "GIF, peinture numérique",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "2",
-  "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/1"
- },
- {
-  "id": "220224",
-  "titulo": "Tools",
-  "serie": "Popular Mechanics",
-  "carpeta": "obra/220224_Tools",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2022"
-  ],
-  "color": [
-   "yellow",
-   "blue"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "still life"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital",
-  "tecnica_en": "digital painting",
-  "tecnica_fr": "peinture numérique",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "5",
-  "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/2"
- },
- {
-  "id": "070007",
-  "titulo": "Twinpeaks",
-  "carpeta": "obra/070007_Twinpeaks",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2007"
-  ],
-  "color": [
-   "orange"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "landscape",
-   "panorama"
-  ],
-  "formato": [
-   "horizontal",
-   "panoramic"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "díptico, óleo sobre tela",
-  "tecnica_en": "diptych, oil on canvas",
-  "tecnica_fr": "diptyque, huile sur toile",
-  "medidas": "46 × 122 cm",
-  "imagen": "rescatada"
- },
- {
-  "id": "070213a5",
-  "titulo": "Sin título (voda)",
-  "serie": "Breakpoints",
-  "carpeta": "obra/070213a5_Breakpoints",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2007"
-  ],
-  "color": [
-   "lemon-lime",
-   "yellow"
-  ],
-  "cualidad": [
-   "dark"
-  ],
-  "animo": [
-   "bored"
-  ],
-  "motivo": [
-   "architecture",
-   "panorama"
-  ],
-  "formato": [
-   "horizontal",
-   "panoramic"
-  ],
-  "procedimiento": [
-   "fotografiado"
-  ],
-  "destino": [
-   "exhibido"
-  ],
-  "rescate": "2026",
-  "tecnica": "fotografía panorámica con celular",
-  "tecnica_en": "panoramic mobile phone photograph",
-  "tecnica_fr": "photographie panoramique au téléphone portable",
-  "medidas": "432 × 1664 px",
-  "imagen": "original",
-  "exhibicion": [
-   "Mobileye, Uzice (Serbia), 2007"
-  ]
- },
- {
-  "id": "211220",
-  "titulo": "Universal Method",
-  "carpeta": "obra/211220_UniversalMethod",
-  "imagenes": [
-   "01.gif"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "cyan"
-  ],
-  "cualidad": [
-   "rough"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "GIF, pintura digital",
-  "tecnica_en": "GIF, digital painting",
-  "tecnica_fr": "GIF, peinture numérique",
-  "medidas": "1000 × 1000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/hicetnunc/604363"
- },
- {
-  "id": "250708a",
-  "titulo": "happy accident_03",
-  "serie": "Productos Derivados",
-  "carpeta": "obra/250708a_happyaccident03",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "magenta",
-   "pink",
-   "blue"
-  ],
-  "cualidad": [
-   "rough"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "architecture",
-   "figure"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado",
-   "generado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital e IA sobre imagen escaneada",
-  "tecnica_en": "digital painting and AI over a scanned image",
-  "tecnica_fr": "peinture numérique et IA sur image scannée",
-  "medidas": "5000 × 10000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/3"
- },
- {
-  "id": "250708b",
-  "titulo": "happy accident_04",
-  "serie": "Productos Derivados",
-  "carpeta": "obra/250708b_happyaccident04",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "orange",
-   "red"
-  ],
-  "cualidad": [
-   "rough"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado",
-   "generado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital e IA sobre imagen escaneada",
-  "tecnica_en": "digital painting and AI over a scanned image",
-  "tecnica_fr": "peinture numérique et IA sur image scannée",
-  "medidas": "5000 × 10000 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/4"
- },
- {
-  "id": "250709",
-  "titulo": "Merged_01",
-  "serie": "Productos Derivados",
-  "carpeta": "obra/250709_Merged01",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "blue",
-   "magenta"
-  ],
-  "cualidad": [
-   "rough"
-  ],
-  "animo": [
-   "nostalgic"
-  ],
-  "motivo": [
-   "portrait"
-  ],
-  "formato": [
-   "vertical"
-  ],
-  "procedimiento": [
-   "pintado",
-   "generado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital e IA sobre imagen escaneada",
-  "tecnica_en": "digital painting and AI over a scanned image",
-  "tecnica_fr": "peinture numérique et IA sur image scannée",
-  "medidas": "891 × 753 px",
-  "imagen": "original",
-  "edicion": "4",
-  "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/5"
- },
- {
-  "id": "250719",
-  "titulo": "Estudios de gravedad",
-  "serie": "Productos Derivados",
-  "carpeta": "obra/250719_Estudiosdegravedad",
-  "imagenes": [
-   "01.mp4"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "blue"
-  ],
-  "cualidad": [
-   "smooth"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "animado"
-  ],
-  "destino": [
-   "publicado",
-   "destruido"
-  ],
-  "rescate": "2026",
-  "tecnica": "video",
-  "tecnica_en": "video",
-  "tecnica_fr": "vidéo",
-  "medidas": "1556 × 2048 px",
-  "imagen": "original",
-  "edicion": "10",
-  "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/6"
- },
- {
-  "id": "251229",
-  "titulo": "Lust In China_unrated",
-  "serie": "Mouse Paintings Vol. 1",
-  "carpeta": "obra/251229_LustInChinaunrated",
-  "imagenes": [
-   "01.png"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "gray",
-   "black",
-   "white"
-  ],
-  "cualidad": [
-   "glossy"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "still life"
-  ],
-  "formato": [
-   "square"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital hecha con mouse",
-  "tecnica_en": "digital mouse painting",
-  "tecnica_fr": "peinture numérique à la souris",
-  "medidas": "2000 × 2000 px",
-  "imagen": "original",
-  "edicion": "5",
-  "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/7"
- },
- {
-  "id": "250704",
-  "titulo": "happy accident_01",
-  "serie": "Productos Derivados",
-  "carpeta": "obra/250704_happyaccident01",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "magenta"
-  ],
-  "cualidad": [
-   "rough"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "motivo": [
-   "architecture"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado",
-   "generado"
-  ],
-  "destino": [
-   "publicado",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "pintura digital e IA sobre imagen escaneada",
-  "tecnica_en": "digital painting and AI over a scanned image",
-  "tecnica_fr": "peinture numérique et IA sur image scannée",
-  "medidas": "818 × 1640 px",
-  "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/1"
- },
- {
-  "id": "060003",
-  "titulo": "Gris",
-  "carpeta": "obra/060003_Gris",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2006"
-  ],
-  "color": [
-   "yellow"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "landscape"
-  ],
-  "formato": [
-   "vertical"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "vendido"
-  ],
-  "rescate": "2026",
-  "imagen": "rescatada",
-  "tecnica": "óleo sobre tela, marco encontrado",
-  "tecnica_en": "oil on canvas, found frame",
-  "tecnica_fr": "huile sur toile, cadre trouvé"
- },
- {
-  "id": "060004",
-  "titulo": "ERM",
-  "carpeta": "obra/060004_ERM",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2006"
-  ],
-  "color": [
-   "orange"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "animo": [
-   "nostalgic"
-  ],
-  "motivo": [
-   "landscape"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "desconocido"
-  ],
-  "rescate": "2026",
-  "medidas": "91 × 120 cm",
-  "imagen": "rescatada",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
- },
- {
-  "id": "060005",
-  "titulo": "Sin título (amarillo)",
-  "carpeta": "obra/060005_Sintituloamarillo",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2006"
-  ],
-  "color": [
-   "yellow"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "landscape",
-   "abstract"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "desconocido"
-  ],
-  "rescate": "2026",
-  "medidas": "50 × 100 cm",
-  "imagen": "rescatada",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
- },
- {
-  "id": "060008",
-  "titulo": "Zones",
-  "carpeta": "obra/060008_Zones",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2006"
-  ],
-  "color": [
-   "yellow",
-   "orange"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "landscape",
-   "panorama"
-  ],
-  "formato": [
-   "horizontal",
-   "panoramic"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "desconocido"
-  ],
-  "rescate": "2026",
-  "medidas": "50 × 150 cm",
-  "imagen": "original",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
- },
- {
-  "id": "060012",
-  "titulo": "Sin título (horizontes y hojas de palma)",
-  "carpeta": "obra/060012_Sintitulopalmas",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2006"
-  ],
-  "color": [
-   "green",
-   "cyan"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "animo": [
-   "happy"
-  ],
-  "motivo": [
-   "landscape"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "desconocido"
-  ],
-  "rescate": "2026",
-  "medidas": "81 × 116 cm",
-  "imagen": "original",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
- }
+  {
+    "id": "260113",
+    "titulo": "Spoon or Fork",
+    "serie": "Mouse Paintings Vol. 1",
+    "carpeta": "obra/260113_SpoonOrFork",
+    "imagenes": [
+      "01_spoonorfork.jpg"
+    ],
+    "ano": [
+      "2026"
+    ],
+    "color": [
+      "black",
+      "gray"
+    ],
+    "cualidad": [
+      "dark",
+      "rough"
+    ],
+    "animo": [
+      "bored"
+    ],
+    "motivo": [
+      "figure",
+      "still life"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital con mouse",
+    "tecnica_en": "digital painting with a mouse",
+    "tecnica_fr": "peinture numérique à la souris",
+    "medidas": "2000 × 2000 px",
+    "imagen": "original",
+    "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/13",
+    "edicion": "1"
+  },
+  {
+    "id": "190220",
+    "titulo": "Guston in Equilibrium",
+    "carpeta": "obra/190220_GustonInEquilibrium",
+    "imagenes": [
+      "01_final.jpg"
+    ],
+    "ano": [
+      "2019"
+    ],
+    "color": [
+      "yellow",
+      "orange",
+      "lemon-lime"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "still life",
+      "interior"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "sin destino"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "40 × 60 cm",
+    "imagen": "original"
+  },
+  {
+    "id": "030001",
+    "titulo": "Mexi Co. (Portrait sentimental)",
+    "carpeta": "obra/030001_MexiCo",
+    "imagenes": [
+      "01_instalacion.jpg",
+      "02_lata.jpg",
+      "03_detalle.jpg",
+      "04_espectador.jpg"
+    ],
+    "ano": [
+      "2003"
+    ],
+    "color": [
+      "gray",
+      "white"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "dibujado",
+      "encontrado"
+    ],
+    "destino": [
+      "perdido",
+      "exhibido"
+    ],
+    "rescate": "2026",
+    "tecnica": "grabado sobre latas de Coca-Cola",
+    "medidas": "desconocidas",
+    "imagen": "rescatada",
+    "tecnica_en": "engraving on Coca-Cola cans",
+    "tecnica_fr": "gravure sur canettes de Coca-Cola",
+    "documento": "05_texto.pdf",
+    "documento_idioma": "fr",
+    "exhibicion": [
+      "École d'Arts de Rueil-Malmaison, 2003"
+    ]
+  },
+  {
+    "id": "070708e",
+    "titulo": "Malibu",
+    "carpeta": "obra/070708e_Malibu",
+    "imagenes": [
+      "01_malibu.jpg"
+    ],
+    "ano": [
+      "2007"
+    ],
+    "color": [
+      "red"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract",
+      "panorama"
+    ],
+    "formato": [
+      "horizontal",
+      "panoramic"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "perdido",
+      "exhibido"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "25 × 100 cm",
+    "imagen": "original",
+    "exhibicion": [
+      "Diploma ENSBA, París, 2007"
+    ]
+  },
+  {
+    "id": "040001",
+    "titulo": "Cigar",
+    "carpeta": "obra/040001_Cigar",
+    "imagenes": [
+      "01_cigar.jpg"
+    ],
+    "ano": [
+      "2004"
+    ],
+    "color": [
+      "orange",
+      "red",
+      "yellow"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "tecnica": "acrílico sobre tela",
+    "tecnica_en": "acrylic on canvas",
+    "tecnica_fr": "acrylique sur toile",
+    "medidas": "40 × 30 cm",
+    "imagen": "original",
+    "destino": [
+      "perdido"
+    ]
+  },
+  {
+    "id": "240328b",
+    "titulo": "Failed",
+    "serie": "Failed",
+    "carpeta": "obra/240328b_Failed",
+    "imagenes": [
+      "01_failed.jpg"
+    ],
+    "ano": [
+      "2024"
+    ],
+    "color": [
+      "blue"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "sad",
+      "calm",
+      "nervous",
+      "bored"
+    ],
+    "motivo": [
+      "figure"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "dibujado",
+      "recortado o pegado",
+      "encontrado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "dibujo digital sobre fotografía encontrada",
+    "tecnica_en": "digital drawing on a found photograph",
+    "tecnica_fr": "dessin numérique sur photographie trouvée",
+    "medidas": "1473 × 882 px",
+    "imagen": "original",
+    "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/8"
+  },
+  {
+    "id": "090001",
+    "titulo": "Tlacoquemécatl",
+    "carpeta": "obra/090001_Tlacoquemecatl",
+    "imagenes": [
+      "01_tlacoquemecatl.jpg"
+    ],
+    "ano": [
+      "2009"
+    ],
+    "color": [
+      "blue",
+      "orange"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "prestado"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "138 × 159 cm",
+    "imagen": "original"
+  },
+  {
+    "id": "050003",
+    "titulo": "Obsession",
+    "carpeta": "obra/050003_Obsession",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2005"
+    ],
+    "color": [
+      "yellow",
+      "orange"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "figure"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "transferido",
+      "encontrado"
+    ],
+    "rescate": "2026",
+    "tecnica": "letraset sobre tarjeta postal",
+    "tecnica_en": "letraset on a postcard",
+    "tecnica_fr": "letraset sur carte postale",
+    "imagen": "rescatada",
+    "destino": [
+      "desconocido"
+    ],
+    "animo": [
+      "bored"
+    ]
+  },
+  {
+    "id": "060001a",
+    "titulo": "Sin título",
+    "carpeta": "obra/060001_ParisDakar",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "yellow"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "motivo": [
+      "landscape"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "imagen": "rescatada",
+    "serie": "Paris Dakar",
+    "destino": [
+      "exhibido",
+      "perdido"
+    ],
+    "exhibicion": [
+      "C'est à côté, MAC VAL, 2006"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "27 × 35 cm"
+  },
+  {
+    "id": "080001",
+    "titulo": "Paris sous la neige",
+    "carpeta": "obra/080001_Parissouslaneige",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2008"
+    ],
+    "color": [
+      "gray",
+      "black"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "imagen": "rescatada",
+    "medidas": "60 × 45 cm",
+    "destino": [
+      "prestado"
+    ],
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "animo": [
+      "nostalgic"
+    ]
+  },
+  {
+    "id": "100819",
+    "titulo": "Shandy",
+    "carpeta": "obra/100819_Shandy",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2010"
+    ],
+    "color": [
+      "white",
+      "gray",
+      "black"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "dibujado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "dibujo escaneado",
+    "tecnica_en": "scanned drawing",
+    "tecnica_fr": "dessin scanné",
+    "imagen": "original",
+    "animo": [
+      "nervous"
+    ]
+  },
+  {
+    "id": "200129",
+    "titulo": "Wise Sorrow",
+    "carpeta": "obra/200129_WiseSorrow",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2020"
+    ],
+    "color": [
+      "blue",
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "medidas": "100 × 150 cm",
+    "imagen": "original",
+    "destino": [
+      "sin destino"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "tecnica": "acrílico sobre tela",
+    "tecnica_en": "acrylic on canvas",
+    "tecnica_fr": "acrylique sur toile"
+  },
+  {
+    "id": "211019",
+    "titulo": "BARROQUE",
+    "carpeta": "obra/211019_BARROQUE",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "cyan",
+      "blush"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "imagen": "original",
+    "destino": [
+      "desconocido"
+    ],
+    "animo": [
+      "happy"
+    ]
+  },
+  {
+    "id": "230010",
+    "titulo": "Paris est une fête",
+    "carpeta": "obra/230010_Parisestunefete",
+    "imagenes": [
+      "02.jpg"
+    ],
+    "ano": [
+      "2023"
+    ],
+    "color": [
+      "blue",
+      "orange",
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "figure",
+      "still life"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado",
+      "dibujado"
+    ],
+    "rescate": "2026",
+    "imagen": "original",
+    "medidas": "150 × 100 cm",
+    "destino": [
+      "publicado"
+    ],
+    "tecnica": "óleo y carbón sobre tela",
+    "tecnica_en": "oil and charcoal on canvas",
+    "tecnica_fr": "huile et fusain sur toile",
+    "link": "https://www.singulart.com/en/artworks/eluart-barajas-paris-est-une-f%C3%AAte-2350043",
+    "serie": "A little bit Sally",
+    "animo": [
+      "nostalgic"
+    ]
+  },
+  {
+    "id": "250520",
+    "titulo": "Todos queremos ver",
+    "carpeta": "obra/250520_Todosqueremosver",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "magenta"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "animado"
+    ],
+    "rescate": "2026",
+    "imagen": "original",
+    "destino": [
+      "publicado"
+    ],
+    "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/1",
+    "serie": "GIFs_fORMATOs_vARIABLEs",
+    "edicion": "3",
+    "medidas": "2286 × 1604 px",
+    "animo": [
+      "nervous"
+    ],
+    "tecnica": "GIF",
+    "tecnica_en": "GIF",
+    "tecnica_fr": "GIF"
+  },
+  {
+    "id": "220106a",
+    "titulo": "Addicted to Theory",
+    "carpeta": "obra/220106a_AddictedtoTheory",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "blue",
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "landscape"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
+    "medidas": "900 × 750 px",
+    "imagen": "original",
+    "animo": [
+      "happy"
+    ],
+    "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/0",
+    "serie": "Proof of Work",
+    "edicion": "6"
+  },
+  {
+    "id": "230608a",
+    "titulo": "Body and Soul",
+    "carpeta": "obra/230608a_BodyandSoul",
+    "imagenes": [
+      "02.jpg"
+    ],
+    "color": [
+      "orange",
+      "yellow"
+    ],
+    "motivo": [
+      "figure",
+      "portrait"
+    ],
+    "medidas": "116 × 150 cm",
+    "link": "https://www.singulart.com/en/artworks/eluart-barajas-body-soul-2350022",
+    "ano": [
+      "2023"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "imagen": "original",
+    "serie": "A little bit Sally",
+    "animo": [
+      "happy"
+    ]
+  },
+  {
+    "id": "230608b",
+    "titulo": "Cool Meditations",
+    "carpeta": "obra/230608b_CoolMeditations",
+    "imagenes": [
+      "02.jpg"
+    ],
+    "color": [
+      "blue",
+      "blush",
+      "yellow"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "architecture",
+      "portrait"
+    ],
+    "medidas": "80 × 120 cm",
+    "link": "https://www.singulart.com/en/artworks/eluart-barajas-cool-meditations-2350002",
+    "ano": [
+      "2023"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "imagen": "original",
+    "serie": "A little bit Sally"
+  },
+  {
+    "id": "230613",
+    "titulo": "Jogger",
+    "serie": "Suspended Animation",
+    "carpeta": "obra/230613_Jogger",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2023"
+    ],
+    "color": [
+      "green",
+      "blue"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "motivo": [
+      "figure",
+      "landscape"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "imagen generada con IA",
+    "tecnica_en": "AI-generated image",
+    "tecnica_fr": "image générée par IA",
+    "medidas": "2500 × 3750 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/6",
+    "animo": [
+      "happy"
+    ]
+  },
+  {
+    "id": "260322",
+    "titulo": "Ganó la institución",
+    "serie": "Mouse Paintings Vol. 2",
+    "carpeta": "obra/260322_Ganolainstitucion",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2026"
+    ],
+    "color": [
+      "orange",
+      "red"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "figure",
+      "interior"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital hecha con mouse",
+    "tecnica_en": "digital mouse painting",
+    "tecnica_fr": "peinture numérique à la souris",
+    "medidas": "3000 × 4800 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/4"
+  },
+  {
+    "id": "190507",
+    "titulo": "Pancho",
+    "carpeta": "obra/190507_Pancho",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2019"
+    ],
+    "color": [
+      "orange",
+      "yellow"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "figure",
+      "landscape"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "120 × 140 cm",
+    "imagen": "original"
+  },
+  {
+    "id": "200130a",
+    "titulo": "A place to be",
+    "carpeta": "obra/200130a_Aplacetobe",
+    "imagenes": [
+      "01.png"
+    ],
+    "ano": [
+      "2020"
+    ],
+    "color": [
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "programado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "medidas": "1080 × 1080 px",
+    "imagen": "original",
+    "motivo": [
+      "abstract"
+    ],
+    "tecnica": "dibujo programado en Processing",
+    "tecnica_en": "drawing coded in Processing",
+    "tecnica_fr": "dessin programmé avec Processing"
+  },
+  {
+    "id": "200130b",
+    "titulo": "Growing square until then",
+    "carpeta": "obra/200130b_Growingsquareuntilthen",
+    "imagenes": [
+      "01.png"
+    ],
+    "ano": [
+      "2020"
+    ],
+    "color": [
+      "white",
+      "black"
+    ],
+    "cualidad": [
+      "smooth"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "programado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "medidas": "1080 × 1080 px",
+    "imagen": "original",
+    "motivo": [
+      "abstract"
+    ],
+    "tecnica": "dibujo programado en Processing",
+    "tecnica_en": "drawing coded in Processing",
+    "tecnica_fr": "dessin programmé avec Processing"
+  },
+  {
+    "id": "201210",
+    "titulo": "Demotion",
+    "carpeta": "obra/201210_Demotion",
+    "imagenes": [
+      "01.png"
+    ],
+    "ano": [
+      "2020"
+    ],
+    "color": [
+      "white"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "programado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "medidas": "1080 × 1080 px",
+    "imagen": "original",
+    "motivo": [
+      "abstract"
+    ],
+    "tecnica": "dibujo programado en Processing",
+    "tecnica_en": "drawing coded in Processing",
+    "tecnica_fr": "dessin programmé avec Processing"
+  },
+  {
+    "id": "100415",
+    "titulo": "Quinta fachada",
+    "carpeta": "obra/100415_Quintafachada",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2010"
+    ],
+    "color": [
+      "yellow",
+      "orange"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "exhibido"
+    ],
+    "rescate": "2026",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile",
+    "medidas": "209 × 170 cm",
+    "imagen": "original",
+    "exhibicion": [
+      "Creación en Movimiento, Tercer Encuentro de Jóvenes Creadores, Casa de la Cultura de Morelia, 2010"
+    ]
+  },
+  {
+    "id": "250419b01",
+    "titulo": "untitleduntitled",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b01_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "cyan",
+      "magenta"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "18",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/1"
+  },
+  {
+    "id": "250419b02",
+    "titulo": "untitled",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b02_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "cyan",
+      "green",
+      "orange"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/2"
+  },
+  {
+    "id": "250419b03",
+    "titulo": "untitledx3",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b03_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green",
+      "orange",
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "10",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/3"
+  },
+  {
+    "id": "250419b04",
+    "titulo": "U|U|U|U|",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b04_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green",
+      "magenta",
+      "orange"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "3",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/4"
+  },
+  {
+    "id": "250419b05",
+    "titulo": "U5",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b05_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue",
+      "green"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/5"
+  },
+  {
+    "id": "250419b06",
+    "titulo": "untitleduntitleduntitleduntitleduntitleduntitled",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b06_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "orange",
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "10",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/6"
+  },
+  {
+    "id": "250419b07",
+    "titulo": "UX7",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b07_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "bored"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "13",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/7"
+  },
+  {
+    "id": "250419b08",
+    "titulo": "uuuuuuuu",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b08_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "7",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/8"
+  },
+  {
+    "id": "250419b09",
+    "titulo": "Untitled-9",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b09_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "orange"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "500 × 500 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/9"
+  },
+  {
+    "id": "250419b10",
+    "titulo": "Untitled-10",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b10_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "orange"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "500 × 500 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/10"
+  },
+  {
+    "id": "250419b11",
+    "titulo": ".. ..-. / -.-- --- ..- / -.. --- -. .----. - / -.- -. --- .-- / -.-- --- ..- / -.-. .- -. / .- ... -.-",
+    "serie": "untit-led(s)",
+    "carpeta": "obra/250419b11_untitleds",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "white"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "fotografiado",
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital sobre fotografía",
+    "tecnica_en": "GIF, digital painting over a photograph",
+    "tecnica_fr": "GIF, peinture numérique sur photographie",
+    "medidas": "500 × 500 px",
+    "imagen": "original",
+    "edicion": "2",
+    "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/11"
+  },
+  {
+    "id": "211029",
+    "titulo": "Eclipse, Eclipse",
+    "serie": "Popular Mechanics",
+    "carpeta": "obra/211029_EclipseEclipse",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "yellow",
+      "orange"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/0"
+  },
+  {
+    "id": "211122a",
+    "titulo": "Boring_Examples",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122a_BoringExamples",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "red",
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "bored"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/1"
+  },
+  {
+    "id": "211122b",
+    "titulo": "Jammed",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122b_Jammed",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "red",
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/3"
+  },
+  {
+    "id": "211122c",
+    "titulo": "Lady_Land",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122c_LadyLand",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "orange",
+      "red",
+      "pink"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/4"
+  },
+  {
+    "id": "211122d",
+    "titulo": "Noonenose",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122d_Noonenose",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "blue",
+      "red"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/5"
+  },
+  {
+    "id": "211122e",
+    "titulo": "Pandemic",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122e_Pandemic",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "green"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/6"
+  },
+  {
+    "id": "211122f",
+    "titulo": "Persistent Trend",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122f_PersistentTrend",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "orange",
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/7"
+  },
+  {
+    "id": "211122g",
+    "titulo": "Pirates",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122g_Pirates",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "red"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/8"
+  },
+  {
+    "id": "211122h",
+    "titulo": "Signs _of_Rebellion",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122h_SignsofRebellion",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "blue",
+      "green"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/9"
+  },
+  {
+    "id": "211122i",
+    "titulo": "Sneaker Peaker",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122i_SneakerPeaker",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "blue"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/10"
+  },
+  {
+    "id": "211122j",
+    "titulo": "T_bone",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122j_Tbone",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "lemon-lime"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/11"
+  },
+  {
+    "id": "211122k",
+    "titulo": "Treboland",
+    "serie": "Mythologies",
+    "carpeta": "obra/211122k_Treboland",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "green",
+      "yellow"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/12"
+  },
+  {
+    "id": "220129",
+    "titulo": "Cassandra Complex",
+    "serie": "Mythologies",
+    "carpeta": "obra/220129_CassandraComplex",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "cyan",
+      "orange",
+      "red"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/14"
+  },
+  {
+    "id": "220218",
+    "titulo": "Horse in the City",
+    "serie": "Mythologies",
+    "carpeta": "obra/220218_HorseintheCity",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "animal",
+      "architecture"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital en Paint 3D",
+    "tecnica_en": "digital painting in Paint 3D",
+    "tecnica_fr": "peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "100",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/15"
+  },
+  {
+    "id": "220308",
+    "titulo": "Clip City",
+    "serie": "Mythologies",
+    "carpeta": "obra/220308_ClipCity",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "cyan",
+      "magenta"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital en Paint 3D",
+    "tecnica_en": "GIF, digital painting in Paint 3D",
+    "tecnica_fr": "GIF, peinture numérique sur Paint 3D",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "18",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/16"
+  },
+  {
+    "id": "220406a",
+    "titulo": "Draw and Repeat",
+    "serie": "Mythologies",
+    "carpeta": "obra/220406a_DrawandRepeat",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "gray",
+      "black",
+      "white"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/17"
+  },
+  {
+    "id": "220406b",
+    "titulo": "Door in E minor",
+    "serie": "Mythologies",
+    "carpeta": "obra/220406b_DoorinEminor",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "gray",
+      "black"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "motivo": [
+      "architecture",
+      "interior"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/18"
+  },
+  {
+    "id": "220215a",
+    "titulo": "Rain Machine at Zen Temple",
+    "serie": "Popular Mechanics",
+    "carpeta": "obra/220215a_RainMachineatZenTemple",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "orange",
+      "yellow",
+      "blue"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "architecture",
+      "interior"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "2",
+    "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/1"
+  },
+  {
+    "id": "220224",
+    "titulo": "Tools",
+    "serie": "Popular Mechanics",
+    "carpeta": "obra/220224_Tools",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2022"
+    ],
+    "color": [
+      "yellow",
+      "blue"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "still life"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "5",
+    "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/2"
+  },
+  {
+    "id": "070007",
+    "titulo": "Twinpeaks",
+    "carpeta": "obra/070007_Twinpeaks",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2007"
+    ],
+    "color": [
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "landscape",
+      "panorama"
+    ],
+    "formato": [
+      "horizontal",
+      "panoramic"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "díptico, óleo sobre tela",
+    "tecnica_en": "diptych, oil on canvas",
+    "tecnica_fr": "diptyque, huile sur toile",
+    "medidas": "46 × 122 cm",
+    "imagen": "rescatada"
+  },
+  {
+    "id": "070213a5",
+    "titulo": "Sin título (voda)",
+    "serie": "Breakpoints",
+    "carpeta": "obra/070213a5_Breakpoints",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2007"
+    ],
+    "color": [
+      "lemon-lime",
+      "yellow"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "animo": [
+      "bored"
+    ],
+    "motivo": [
+      "architecture",
+      "panorama"
+    ],
+    "formato": [
+      "horizontal",
+      "panoramic"
+    ],
+    "procedimiento": [
+      "fotografiado"
+    ],
+    "destino": [
+      "exhibido"
+    ],
+    "rescate": "2026",
+    "tecnica": "fotografía panorámica con celular",
+    "tecnica_en": "panoramic mobile phone photograph",
+    "tecnica_fr": "photographie panoramique au téléphone portable",
+    "medidas": "432 × 1664 px",
+    "imagen": "original",
+    "exhibicion": [
+      "Mobileye, Uzice (Serbia), 2007"
+    ]
+  },
+  {
+    "id": "211220",
+    "titulo": "Universal Method",
+    "carpeta": "obra/211220_UniversalMethod",
+    "imagenes": [
+      "01.gif"
+    ],
+    "ano": [
+      "2021"
+    ],
+    "color": [
+      "cyan"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado",
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "GIF, pintura digital",
+    "tecnica_en": "GIF, digital painting",
+    "tecnica_fr": "GIF, peinture numérique",
+    "medidas": "1000 × 1000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/hicetnunc/604363"
+  },
+  {
+    "id": "250708a",
+    "titulo": "happy accident_03",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/250708a_happyaccident03",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "magenta",
+      "pink",
+      "blue"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "architecture",
+      "figure"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital e IA sobre imagen escaneada",
+    "tecnica_en": "digital painting and AI over a scanned image",
+    "tecnica_fr": "peinture numérique et IA sur image scannée",
+    "medidas": "5000 × 10000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/3"
+  },
+  {
+    "id": "250708b",
+    "titulo": "happy accident_04",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/250708b_happyaccident04",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "orange",
+      "red"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital e IA sobre imagen escaneada",
+    "tecnica_en": "digital painting and AI over a scanned image",
+    "tecnica_fr": "peinture numérique et IA sur image scannée",
+    "medidas": "5000 × 10000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/4"
+  },
+  {
+    "id": "250709",
+    "titulo": "Merged_01",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/250709_Merged01",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue",
+      "magenta"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital e IA sobre imagen escaneada",
+    "tecnica_en": "digital painting and AI over a scanned image",
+    "tecnica_fr": "peinture numérique et IA sur image scannée",
+    "medidas": "891 × 753 px",
+    "imagen": "original",
+    "edicion": "4",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/5"
+  },
+  {
+    "id": "250719",
+    "titulo": "Estudios de gravedad",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/250719_Estudiosdegravedad",
+    "imagenes": [
+      "01.mp4"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue"
+    ],
+    "cualidad": [
+      "smooth"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "video",
+    "tecnica_en": "video",
+    "tecnica_fr": "vidéo",
+    "medidas": "1556 × 2048 px",
+    "imagen": "original",
+    "edicion": "10",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/6"
+  },
+  {
+    "id": "251229",
+    "titulo": "Lust In China_unrated",
+    "serie": "Mouse Paintings Vol. 1",
+    "carpeta": "obra/251229_LustInChinaunrated",
+    "imagenes": [
+      "01.png"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "gray",
+      "black",
+      "white"
+    ],
+    "cualidad": [
+      "glossy"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "still life"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital hecha con mouse",
+    "tecnica_en": "digital mouse painting",
+    "tecnica_fr": "peinture numérique à la souris",
+    "medidas": "2000 × 2000 px",
+    "imagen": "original",
+    "edicion": "5",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/7"
+  },
+  {
+    "id": "250704",
+    "titulo": "happy accident_01",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/250704_happyaccident01",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "magenta"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital e IA sobre imagen escaneada",
+    "tecnica_en": "digital painting and AI over a scanned image",
+    "tecnica_fr": "peinture numérique et IA sur image scannée",
+    "medidas": "818 × 1640 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/1"
+  },
+  {
+    "id": "060003",
+    "titulo": "Gris",
+    "carpeta": "obra/060003_Gris",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "yellow"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "landscape"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "vendido"
+    ],
+    "rescate": "2026",
+    "imagen": "rescatada",
+    "tecnica": "óleo sobre tela, marco encontrado",
+    "tecnica_en": "oil on canvas, found frame",
+    "tecnica_fr": "huile sur toile, cadre trouvé"
+  },
+  {
+    "id": "060004",
+    "titulo": "ERM",
+    "carpeta": "obra/060004_ERM",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "motivo": [
+      "landscape"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "91 × 120 cm",
+    "imagen": "rescatada",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
+  },
+  {
+    "id": "060005",
+    "titulo": "Sin título (amarillo)",
+    "carpeta": "obra/060005_Sintituloamarillo",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "yellow"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "landscape",
+      "abstract"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "50 × 100 cm",
+    "imagen": "rescatada",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
+  },
+  {
+    "id": "060008",
+    "titulo": "Zones",
+    "carpeta": "obra/060008_Zones",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "yellow",
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "landscape",
+      "panorama"
+    ],
+    "formato": [
+      "horizontal",
+      "panoramic"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "50 × 150 cm",
+    "imagen": "original",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
+  },
+  {
+    "id": "060012",
+    "titulo": "Sin título (horizontes y hojas de palma)",
+    "carpeta": "obra/060012_Sintitulopalmas",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "green",
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "landscape"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "81 × 116 cm",
+    "imagen": "original",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
+  }
 ]

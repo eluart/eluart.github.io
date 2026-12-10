@@ -2475,5 +2475,223 @@
     "imagen": "original",
     "edicion": "1",
     "link": "https://objkt.com/tokens/hicetnunc/604363"
+  },
+  {
+    "id": "250708a",
+    "titulo": "happy accident_03",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/250708a_happyaccident03",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "magenta",
+      "pink",
+      "blue"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "architecture",
+      "figure"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital e IA sobre imagen escaneada",
+    "tecnica_en": "digital painting and AI over a scanned image",
+    "tecnica_fr": "peinture numérique et IA sur image scannée",
+    "medidas": "5000 × 10000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/3"
+  },
+  {
+    "id": "250708b",
+    "titulo": "happy accident_04",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/250708b_happyaccident04",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "orange",
+      "red"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital e IA sobre imagen escaneada",
+    "tecnica_en": "digital painting and AI over a scanned image",
+    "tecnica_fr": "peinture numérique et IA sur image scannée",
+    "medidas": "5000 × 10000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/4"
+  },
+  {
+    "id": "250709",
+    "titulo": "Merged_01",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/250709_Merged01",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue",
+      "magenta"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "motivo": [
+      "portrait"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital e IA sobre imagen escaneada",
+    "tecnica_en": "digital painting and AI over a scanned image",
+    "tecnica_fr": "peinture numérique et IA sur image scannée",
+    "medidas": "891 × 753 px",
+    "imagen": "original",
+    "edicion": "4",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/5"
+  },
+  {
+    "id": "250719",
+    "titulo": "Estudios de gravedad",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/250719_Estudiosdegravedad",
+    "imagenes": [
+      "01.mp4"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue"
+    ],
+    "cualidad": [
+      "smooth"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "animado"
+    ],
+    "destino": [
+      "publicado",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "video",
+    "tecnica_en": "video",
+    "tecnica_fr": "vidéo",
+    "medidas": "1556 × 2048 px",
+    "imagen": "original",
+    "edicion": "10",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/6"
+  },
+  {
+    "id": "251229",
+    "titulo": "Lust In China_unrated",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/251229_LustInChinaunrated",
+    "imagenes": [
+      "01.png"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "gray",
+      "black",
+      "white"
+    ],
+    "cualidad": [
+      "glossy"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "still life"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital hecha con mouse",
+    "tecnica_en": "digital mouse painting",
+    "tecnica_fr": "peinture numérique à la souris",
+    "medidas": "2000 × 2000 px",
+    "imagen": "original",
+    "edicion": "5",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/7"
   }
 ]

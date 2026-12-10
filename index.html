@@ -15,9 +15,9 @@
   #firma { position: fixed; right: 20px; bottom: 12px; font-size: 11px; }
   body.oscuro #firma a { color: #fff; }
   .obra { width: 240px; }
-  .obra img { display: block; max-width: 240px; max-height: 240px; margin: 0 0 8px 0; }
+  .obra img, .obra video { display: block; max-width: 240px; max-height: 240px; margin: 0 0 8px 0; }
   .ficha { font-size: 13px; overflow-wrap: anywhere; }
-  @media (max-width: 600px) { .obra { width: 100%; } .obra img { max-width: 100%; max-height: none; } }
+  @media (max-width: 600px) { .obra { width: 100%; } .obra img, .obra video { max-width: 100%; max-height: none; } }
   .proceso { color: #888; margin-top: 8px; }
   .proceso img { height: 48px; margin: 4px 4px 0 0; vertical-align: middle; opacity: .7; }
   .ficha p { margin: 4px 0; }
@@ -195,10 +195,18 @@ function mostrarObras() {
     const d = document.createElement('div');
     d.className = 'obra';
     for (const im of o.imagenes) {
-      const i = document.createElement('img');
-      i.src = o.carpeta + '/' + im;
-      i.alt = o.titulo;
-      i.loading = 'lazy';
+      let i;
+      if (im.endsWith('.mp4')) { // video: corre solo, en bucle y sin sonido, como un GIF
+        i = document.createElement('video');
+        i.src = o.carpeta + '/' + im;
+        i.autoplay = true; i.loop = true; i.muted = true; i.playsInline = true;
+        i.setAttribute('aria-label', o.titulo);
+      } else {
+        i = document.createElement('img');
+        i.src = o.carpeta + '/' + im;
+        i.alt = o.titulo;
+        i.loading = 'lazy';
+      }
       d.appendChild(i);
     }
     // Ficha: título y año; debajo técnica, medidas, imagen; debajo el texto (texto.txt en la carpeta, si existe)

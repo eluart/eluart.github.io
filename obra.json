@@ -3982,6 +3982,411 @@
     "estilo": []
   },
   {
+    "id": "250705a",
+    "titulo": "Miedo Visceral",
+    "serie": "Dinámicas de Integración",
+    "carpeta": "obra/250705a_MiedoVisceral",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "abstract"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital con IA y pinceles sobre imágenes arquitectónicas escaneadas",
+    "tecnica_en": "digital painting with AI and brushes over scanned architectural images",
+    "tecnica_fr": "peinture numérique avec IA et pinceaux sur images architecturales scannées",
+    "medidas": "5000 × 10000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/2"
+  },
+  {
+    "id": "250705b",
+    "titulo": "Inscription Cave",
+    "serie": "Dinámicas de Integración",
+    "carpeta": "obra/250705b_InscriptionCave",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "estilo": [],
+    "motivo": [
+      "architecture",
+      "abstract"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital con IA y pinceles sobre imágenes arquitectónicas escaneadas",
+    "tecnica_en": "digital painting with AI and brushes over scanned architectural images",
+    "tecnica_fr": "peinture numérique avec IA et pinceaux sur images architecturales scannées",
+    "medidas": "5493 × 10000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/3"
+  },
+  {
+    "id": "250705c",
+    "titulo": "Leviathan",
+    "serie": "Dinámicas de Integración",
+    "carpeta": "obra/250705c_Leviathan",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "cyan",
+      "green"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "landscape"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital con IA y pinceles sobre imágenes arquitectónicas escaneadas",
+    "tecnica_en": "digital painting with AI and brushes over scanned architectural images",
+    "tecnica_fr": "peinture numérique avec IA et pinceaux sur images architecturales scannées",
+    "medidas": "5000 × 10000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/4"
+  },
+  {
+    "id": "250705d",
+    "titulo": "Sardonic Arc",
+    "serie": "Dinámicas de Integración",
+    "carpeta": "obra/250705d_SardonicArc",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "landscape"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital con IA y pinceles sobre imágenes arquitectónicas escaneadas",
+    "tecnica_en": "digital painting with AI and brushes over scanned architectural images",
+    "tecnica_fr": "peinture numérique avec IA et pinceaux sur images architecturales scannées",
+    "medidas": "5000 × 10000 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/5"
+  },
+  {
+    "id": "250705e",
+    "titulo": "Rey de la Selva",
+    "serie": "Dinámicas de Integración",
+    "carpeta": "obra/250705e_ReydelaSelva",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "landscape",
+      "abstract"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital con IA y pinceles sobre imágenes arquitectónicas escaneadas",
+    "tecnica_en": "digital painting with AI and brushes over scanned architectural images",
+    "tecnica_fr": "peinture numérique avec IA et pinceaux sur images architecturales scannées",
+    "medidas": "675 × 1200 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/1"
+  },
+  {
+    "id": "250707a",
+    "titulo": "dEEp sTATe",
+    "serie": "Dinámicas de Integración",
+    "carpeta": "obra/250707a_dEEpsTATe",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green",
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "abstract"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital con IA y pinceles sobre imágenes arquitectónicas escaneadas",
+    "tecnica_en": "digital painting with AI and brushes over scanned architectural images",
+    "tecnica_fr": "peinture numérique avec IA et pinceaux sur images architecturales scannées",
+    "medidas": "5000 × 10000 px",
+    "imagen": "original",
+    "edicion": "20",
+    "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/6"
+  },
+  {
+    "id": "250707b",
+    "titulo": "Ecology",
+    "serie": "Dinámicas de Integración",
+    "carpeta": "obra/250707b_Ecology",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green",
+      "blue"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "landscape"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital con IA y pinceles sobre imágenes arquitectónicas escaneadas",
+    "tecnica_en": "digital painting with AI and brushes over scanned architectural images",
+    "tecnica_fr": "peinture numérique avec IA et pinceaux sur images architecturales scannées",
+    "medidas": "5000 × 10000 px",
+    "imagen": "original",
+    "edicion": "20",
+    "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/7"
+  },
+  {
+    "id": "250709b",
+    "titulo": "Jeffrey Epstein Island",
+    "serie": "Dinámicas de Integración",
+    "carpeta": "obra/250709b_JeffreyEpsteinIsland",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "blue",
+      "magenta"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "landscape"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital con IA sobre imágenes escaneadas",
+    "tecnica_en": "digital painting with AI over scanned images",
+    "tecnica_fr": "peinture numérique avec IA sur images scannées",
+    "medidas": "2500 × 5000 px",
+    "imagen": "original",
+    "edicion": "20",
+    "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/8"
+  },
+  {
+    "id": "250731d",
+    "titulo": "Spooky State",
+    "serie": "Dinámicas de Integración",
+    "carpeta": "obra/250731d_SpookyState",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "green",
+      "red"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "estilo": [],
+    "motivo": [
+      "figure",
+      "landscape"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido",
+      "destruido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital",
+    "tecnica_en": "digital painting",
+    "tecnica_fr": "peinture numérique",
+    "medidas": "4000 × 8000 px",
+    "imagen": "original",
+    "edicion": "2",
+    "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/9"
+  },
+  {
     "id": "250704",
     "titulo": "happy accident_01",
     "serie": "Productos Derivados",

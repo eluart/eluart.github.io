@@ -2736,5 +2736,162 @@
     "imagen": "original",
     "edicion": "1",
     "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/1"
+  },
+  {
+    "id": "060004",
+    "titulo": "ERM",
+    "carpeta": "obra/060004_ERM",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "nostalgic"
+    ],
+    "motivo": [
+      "landscape"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "91 × 120 cm",
+    "imagen": "rescatada",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
+  },
+  {
+    "id": "060005",
+    "titulo": "Sin título (amarillo)",
+    "carpeta": "obra/060005_Sintituloamarillo",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "yellow"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "landscape",
+      "abstract"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "50 × 100 cm",
+    "imagen": "rescatada",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
+  },
+  {
+    "id": "060008",
+    "titulo": "Zones",
+    "carpeta": "obra/060008_Zones",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "yellow",
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "landscape",
+      "panorama"
+    ],
+    "formato": [
+      "horizontal",
+      "panoramic"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "50 × 150 cm",
+    "imagen": "original",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
+  },
+  {
+    "id": "060012",
+    "titulo": "Sin título (horizontes y hojas de palma)",
+    "carpeta": "obra/060012_Sintitulopalmas",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "green",
+      "cyan"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "happy"
+    ],
+    "motivo": [
+      "landscape"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "81 × 116 cm",
+    "imagen": "original",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
   }
 ]

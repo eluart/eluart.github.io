@@ -2380,7 +2380,7 @@
       "pintado"
     ],
     "destino": [
-      "desconocido"
+      "vendido"
     ],
     "rescate": "2026",
     "tecnica": "díptico, óleo sobre tela",
@@ -2429,6 +2429,9 @@
     "tecnica_en": "panoramic mobile phone photograph",
     "tecnica_fr": "photographie panoramique au téléphone portable",
     "medidas": "432 × 1664 px",
-    "imagen": "original"
+    "imagen": "original",
+    "exhibicion": [
+      "Mobileye, clausura de workshop, Uzice (Serbia), 2007"
+    ]
   }
 ]

@@ -10,6 +10,7 @@
   #idiomas a { color: #0000ee; }
   #idiomas a.activo { color: #000; text-decoration: none; }
   #menus label { display: inline-block; margin: 0 18px 8px 0; }
+  option:disabled { color: #bbb; }
   #cruce { margin-top: 32px; }
   #obras { margin-top: 16px; margin-bottom: 48px; display: flex; flex-wrap: wrap; gap: 32px 28px; align-items: flex-start; }
   #firma { position: fixed; right: 20px; bottom: 12px; font-size: 11px; }
@@ -194,7 +195,23 @@ document.querySelectorAll('#idiomas a').forEach(a => a.addEventListener('click',
 // Las obras viven en obra.json: cada una dice su carpeta, sus imágenes y sus valores por categoría.
 let OBRAS = null; // null hasta que llega obra.json
 
+// Los valores que no darían obra se apagan (gris, no se pueden elegir).
+function apagar() {
+  if (!OBRAS) return;
+  for (const c of CATEGORIAS) {
+    const s = document.querySelector('#menus select[name="' + c.k + '"]');
+    if (!s) continue;
+    for (const op of s.options) {
+      if (!op.value) continue;
+      const prueba = Object.assign({}, estado, { [c.k]: op.value });
+      const hay = OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
+      op.disabled = !hay;
+    }
+  }
+}
+
 function mostrarObras() {
+  apagar();
   const caja = document.getElementById('obras');
   caja.innerHTML = '';
   if (!OBRAS || !CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús (o catálogo aún sin llegar)

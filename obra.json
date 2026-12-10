@@ -2814,7 +2814,7 @@
   },
   {
     "id": "060005",
-    "titulo": "Sin título (amarillo)",
+    "titulo": "En jaune et noir",
     "carpeta": "obra/060005_Sintituloamarillo",
     "imagenes": [
       "01.jpg"
@@ -2847,6 +2847,45 @@
     "rescate": "2026",
     "medidas": "50 × 100 cm",
     "imagen": "rescatada",
+    "tecnica": "óleo sobre tela",
+    "tecnica_en": "oil on canvas",
+    "tecnica_fr": "huile sur toile"
+  },
+  {
+    "id": "060007",
+    "titulo": "Trois pierres",
+    "carpeta": "obra/060007_Troispierres",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "yellow",
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "sad"
+    ],
+    "motivo": [
+      "landscape"
+    ],
+    "formato": [
+      "square"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "90 × 90 cm",
+    "imagen": "original",
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile"

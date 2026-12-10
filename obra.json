@@ -2693,5 +2693,48 @@
     "imagen": "original",
     "edicion": "5",
     "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/7"
+  },
+  {
+    "id": "250704",
+    "titulo": "happy accident_01",
+    "serie": "Productos Derivados",
+    "carpeta": "obra/250704_happyaccident01",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2025"
+    ],
+    "color": [
+      "magenta"
+    ],
+    "cualidad": [
+      "rough"
+    ],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "architecture"
+    ],
+    "formato": [
+      "horizontal"
+    ],
+    "procedimiento": [
+      "pintado",
+      "generado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital e IA sobre imagen escaneada",
+    "tecnica_en": "digital painting and AI over a scanned image",
+    "tecnica_fr": "peinture numérique et IA sur image scannée",
+    "medidas": "818 × 1640 px",
+    "imagen": "original",
+    "edicion": "1",
+    "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/1"
   }
 ]

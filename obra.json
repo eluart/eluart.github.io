@@ -1030,6 +1030,93 @@
     ]
   },
   {
+    "id": "260308",
+    "titulo": "Basado",
+    "serie": "Mouse Paintings Vol. 2",
+    "carpeta": "obra/260308_Basado",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2026"
+    ],
+    "color": [
+      "blue"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "estilo": [],
+    "animo": [
+      "nervous"
+    ],
+    "motivo": [
+      "figure",
+      "architecture"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital hecha con mouse",
+    "tecnica_en": "digital mouse painting",
+    "tecnica_fr": "peinture numérique à la souris",
+    "medidas": "3500 × 2500 px",
+    "imagen": "original",
+    "edicion": "5",
+    "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/3"
+  },
+  {
+    "id": "260304",
+    "titulo": "In Case You Don't Know Fidel Velázquez",
+    "serie": "Mouse Paintings Vol. 2",
+    "carpeta": "obra/260304_Fidelvelazquez",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2026"
+    ],
+    "color": [
+      "orange",
+      "yellow"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "estilo": [],
+    "animo": [
+      "bored"
+    ],
+    "motivo": [
+      "portrait",
+      "interior"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital hecha con mouse",
+    "tecnica_en": "digital mouse painting",
+    "tecnica_fr": "peinture numérique à la souris",
+    "medidas": "9000 × 5000 px",
+    "imagen": "original",
+    "edicion": "3",
+    "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/2"
+  },
+  {
     "id": "260219",
     "titulo": "Dato Mata Relato",
     "serie": "Mouse Paintings Vol. 2",
@@ -1076,6 +1163,53 @@
     "estilo": [
       "davidiano"
     ]
+  },
+  {
+    "id": "260212",
+    "titulo": "Behind the Curtain",
+    "serie": "Mouse Paintings Vol. 2",
+    "carpeta": "obra/260212_Behindthecurtain",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2026"
+    ],
+    "color": [
+      "cyan",
+      "yellow",
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "estilo": [
+      "picassiano"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "figure"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "publicado",
+      "vendido"
+    ],
+    "rescate": "2026",
+    "tecnica": "pintura digital hecha con mouse",
+    "tecnica_en": "digital mouse painting",
+    "tecnica_fr": "peinture numérique à la souris",
+    "medidas": "6600 × 4700 px",
+    "imagen": "original",
+    "edicion": "3",
+    "link": "https://objkt.com/tokens/KT1J7WxCqcYFeKv8YfppnPurXQc3ig2F9WGX/0"
   },
   {
     "id": "190507",

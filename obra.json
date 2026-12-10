@@ -303,6 +303,44 @@
     "imagen": "original"
   },
   {
+    "id": "050001",
+    "titulo": "2005",
+    "carpeta": "obra/050001_2005",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2005"
+    ],
+    "color": [
+      "white"
+    ],
+    "cualidad": [
+      "pale"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "abstract"
+    ],
+    "formato": [
+      "vertical"
+    ],
+    "procedimiento": [
+      "dibujado"
+    ],
+    "destino": [
+      "sin destino"
+    ],
+    "rescate": "2026",
+    "medidas": "29,7 × 21 cm",
+    "imagen": "original",
+    "tecnica": "lápiz sobre papel cuadriculado",
+    "tecnica_en": "pencil on graph paper",
+    "tecnica_fr": "crayon sur papier quadrillé"
+  },
+  {
     "id": "050003",
     "titulo": "Obsession",
     "carpeta": "obra/050003_Obsession",

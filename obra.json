@@ -2348,5 +2348,87 @@
     "imagen": "original",
     "edicion": "5",
     "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/2"
+  },
+  {
+    "id": "070007",
+    "titulo": "Twinpeaks",
+    "carpeta": "obra/070007_Twinpeaks",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2007"
+    ],
+    "color": [
+      "orange"
+    ],
+    "cualidad": [
+      "muted"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "landscape",
+      "panorama"
+    ],
+    "formato": [
+      "horizontal",
+      "panoramic"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "tecnica": "díptico, óleo sobre tela",
+    "tecnica_en": "diptych, oil on canvas",
+    "tecnica_fr": "diptyque, huile sur toile",
+    "medidas": "46 × 122 cm",
+    "imagen": "rescatada"
+  },
+  {
+    "id": "070213a5",
+    "titulo": "Sin título (voda)",
+    "serie": "Breakpoints",
+    "carpeta": "obra/070213a5_Breakpoints",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2007"
+    ],
+    "color": [
+      "lemon-lime",
+      "yellow"
+    ],
+    "cualidad": [
+      "dark"
+    ],
+    "animo": [
+      "bored"
+    ],
+    "motivo": [
+      "architecture",
+      "panorama"
+    ],
+    "formato": [
+      "horizontal",
+      "panoramic"
+    ],
+    "procedimiento": [
+      "fotografiado"
+    ],
+    "destino": [
+      "exhibido"
+    ],
+    "rescate": "2026",
+    "tecnica": "fotografía panorámica con celular",
+    "tecnica_en": "panoramic mobile phone photograph",
+    "tecnica_fr": "photographie panoramique au téléphone portable",
+    "medidas": "432 × 1664 px",
+    "imagen": "original"
   }
 ]

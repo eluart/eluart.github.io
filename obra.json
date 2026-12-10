@@ -2884,7 +2884,7 @@
       "desconocido"
     ],
     "rescate": "2026",
-    "medidas": "90 × 90 cm",
+    "medidas": "76 × 76 cm",
     "imagen": "original",
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
@@ -2969,5 +2969,46 @@
     "tecnica": "óleo sobre tela",
     "tecnica_en": "oil on canvas",
     "tecnica_fr": "huile sur toile"
+  },
+  {
+    "id": "060014",
+    "titulo": "Sans titre",
+    "carpeta": "obra/060014_Sanstitre",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "ano": [
+      "2006"
+    ],
+    "color": [
+      "cyan",
+      "orange"
+    ],
+    "cualidad": [
+      "bright"
+    ],
+    "animo": [
+      "calm"
+    ],
+    "motivo": [
+      "landscape",
+      "panorama"
+    ],
+    "formato": [
+      "horizontal",
+      "panoramic"
+    ],
+    "procedimiento": [
+      "pintado"
+    ],
+    "destino": [
+      "desconocido"
+    ],
+    "rescate": "2026",
+    "medidas": "43,5 × 169 cm",
+    "imagen": "rescatada",
+    "tecnica": "arena y técnica mixta sobre masonite",
+    "tecnica_en": "sand and mixed media on masonite",
+    "tecnica_fr": "sable et technique mixte sur masonite"
   }
 ]

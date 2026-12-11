@@ -1273,7 +1273,8 @@
   "estilo": [],
   "motivo": [
    "portrait",
-   "still life"
+   "still life",
+   "genre scene"
   ],
   "animo": [
    "happy"
@@ -1409,7 +1410,8 @@
   "estilo": [],
   "motivo": [
    "figure",
-   "interior"
+   "interior",
+   "genre scene"
   ],
   "animo": [
    "happy"
@@ -1453,7 +1455,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "portrait"
+   "portrait",
+   "genre scene"
   ],
   "animo": [
    "calm"
@@ -1732,7 +1735,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "figure"
+   "figure",
+   "genre scene"
   ],
   "animo": [
    "sad"
@@ -1779,7 +1783,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "figure"
+   "figure",
+   "genre scene"
   ],
   "animo": [
    "sad"

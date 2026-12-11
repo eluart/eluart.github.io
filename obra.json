@@ -3319,6 +3319,49 @@
   ]
  },
  {
+  "id": "250327",
+  "titulo": "La música entra por los pies",
+  "carpeta": "obra/250327_LaMusicaEntraPorLosPies",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "yellow",
+   "orange",
+   "blush"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nostalgic"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "construido",
+   "filmado",
+   "sonorizado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "escultura de barro editada en video, música generada con IA",
+  "tecnica_en": "clay sculpture edited in video, AI-generated music",
+  "tecnica_fr": "sculpture en argile montée en vidéo, musique générée par IA",
+  "medidas": "1080 × 1920 px, 19 s",
+  "imagen": "original"
+ },
+ {
   "id": "250326i",
   "titulo": "Mc Lego",
   "serie": "Isometrics",
@@ -3774,6 +3817,46 @@
   "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1DGDKJAjqR6e32RKzVNzaEVnVnCTZJ1Bvh/2"
+ },
+ {
+  "id": "250121",
+  "titulo": "Chocamos",
+  "carpeta": "obra/250121_Chocamos",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "animado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación digital",
+  "tecnica_en": "GIF, digital animation",
+  "tecnica_fr": "GIF, animation numérique",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original"
  },
  {
   "id": "241227",

@@ -2720,6 +2720,96 @@
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/4"
  },
  {
+  "id": "250503",
+  "titulo": "Probably a Sphinx",
+  "serie": "Not Sculptures",
+  "carpeta": "obra/250503_ProbablyaSphinx",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024",
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "blush"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "exhibido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "60 × 50 cm",
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
+ },
+ {
+  "id": "250502",
+  "titulo": "Sacerdote Egipcio",
+  "serie": "Not Sculptures",
+  "carpeta": "obra/250502_SacerdoteEgipcio",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024",
+   "2025"
+  ],
+  "color": [
+   "yellow",
+   "orange"
+  ],
+  "cualidad": [
+   "dark"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "sad"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "exhibido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "80 × 60 cm",
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
+ },
+ {
   "id": "250419b11",
   "titulo": ".. ..-. / -.-- --- ..- / -.. --- -. .----. - / -.- -. --- .-- / -.-- --- ..- / -.-. .- -. / .- ... -.-",
   "serie": "untit-led(s)",

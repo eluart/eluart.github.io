@@ -87,7 +87,7 @@ const CATEGORIAS = [
   { k: 'destino', n: { es: 'destino', en: 'fate', fr: 'destin' }, v: [
     ['sin destino','sin destino','no fate yet','sans destin'], ['vendido','vendido','sold','vendu'],
     ['regalado','regalado','given away','offert'], ['prestado','prestado','on loan','prêté'], ['perdido','perdido','lost','perdu'],
-    ['destruido','destruido','destroyed','détruit'], ['desconocido','desconocido','unknown','inconnu'],
+    ['destruido','destruido','destroyed','détruit'], ['desconocido','desconocido','unknown','inconnu'], ['incierto','incierto','uncertain','incertain'],
     ['exhibido','exhibido','exhibited','exposé'], ['publicado','publicado','published','publié'] ] },
 ];
 
@@ -99,7 +99,7 @@ const ORDEN_VALORES = {
   formato: ['horizontal','vertical','square','panoramic','irregular'],                                                // de lo común a lo raro
   procedimiento: ['dibujado','pintado','recortado o pegado','construido','transferido','fotografiado','filmado','animado','sonorizado','programado','generado','encontrado'], // de la mano a la máquina
   estilo: ['davidiano','gauguiniano','matissiano','picassiano','dechiriquiano','magrittiano','gustoniano','richteriano','expressionistic','popesque','cartoonesque','op','minimalistic','paint','pixeleado','glitcheado'], // de alguien (por nacimiento) a algo
-  destino: ['sin destino','exhibido','publicado','vendido','regalado','prestado','perdido','destruido','desconocido'],           // la vida de una obra
+  destino: ['sin destino','exhibido','publicado','vendido','regalado','prestado','perdido','destruido','incierto','desconocido'],           // la vida de una obra
 };
 const ALFABETICAS = ['animo', 'motivo']; // sin orden natural: alfabético en cada idioma
 CATEGORIAS.sort((a, b) => ORDEN_CATEGORIAS.indexOf(a.k) - ORDEN_CATEGORIAS.indexOf(b.k));

@@ -3435,8 +3435,7 @@
    "01.jpg"
   ],
   "ano": [
-   "2024",
-   "2025"
+   "2024"
   ],
   "color": [
    "gray"
@@ -3551,7 +3550,8 @@
    "pintado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "incierto"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -3644,7 +3644,8 @@
    "pintado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "incierto"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",

@@ -3408,7 +3408,7 @@
    "nervous"
   ],
   "formato": [
-   "vertical"
+   "horizontal"
   ],
   "procedimiento": [
    "pintado"
@@ -3420,7 +3420,7 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "medidas": "130 × 100 cm",
+  "medidas": "100 × 130 cm",
   "imagen": "original",
   "exhibicion": [
    "Galería Espacio Libre, CDMX, 2025"
@@ -3796,6 +3796,52 @@
   "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1DGDKJAjqR6e32RKzVNzaEVnVnCTZJ1Bvh/2"
+ },
+ {
+  "id": "250115",
+  "titulo": "Marble portrait head of the Emperor Constantine I",
+  "serie": "Not Sculptures",
+  "carpeta": "obra/250115_Constantine",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024",
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "blush"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "exhibido",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "130 × 100 cm",
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
  },
  {
   "id": "240328b",

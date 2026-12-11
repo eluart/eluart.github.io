@@ -3245,7 +3245,7 @@
  },
  {
   "id": "250326i",
-  "titulo": "McLego",
+  "titulo": "Mc Lego",
   "serie": "Isometrics",
   "carpeta": "obra/250326i_McLego",
   "imagenes": [
@@ -3278,13 +3278,17 @@
    "pintado"
   ],
   "destino": [
-   "sin destino"
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "imagen": "original"
+  "medidas": "130 × 100 cm",
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
  },
  {
   "id": "250326h",
@@ -3320,14 +3324,17 @@
    "pintado"
   ],
   "destino": [
-   "sin destino"
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "100 × 130 cm",
-  "imagen": "original"
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
  },
  {
   "id": "250326g",
@@ -3361,14 +3368,17 @@
    "pintado"
   ],
   "destino": [
-   "sin destino"
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "130 × 100 cm",
-  "imagen": "original"
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
  },
  {
   "id": "250326f",
@@ -3379,7 +3389,6 @@
    "01.jpg"
   ],
   "ano": [
-   "2024",
    "2025"
   ],
   "color": [
@@ -3403,14 +3412,17 @@
    "pintado"
   ],
   "destino": [
-   "sin destino"
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "180 × 120 cm",
-  "imagen": "original"
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
  },
  {
   "id": "250326e",
@@ -3447,14 +3459,17 @@
    "pintado"
   ],
   "destino": [
-   "sin destino"
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "80 × 60 cm",
-  "imagen": "original"
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
  },
  {
   "id": "250326d",
@@ -3489,14 +3504,17 @@
    "construido"
   ],
   "destino": [
-   "sin destino"
+   "exhibido"
   ],
   "rescate": "2026",
-  "tecnica": "óleo, esmalte, pastel seco y tela plisada sobre bastidor",
-  "tecnica_en": "oil, enamel, soft pastel and pleated fabric on stretcher",
-  "tecnica_fr": "huile, émail, pastel sec et tissu plissé sur châssis",
+  "tecnica": "óleo, esmalte y pastel seco sobre tela plisada",
+  "tecnica_en": "oil, enamel and soft pastel on pleated fabric",
+  "tecnica_fr": "huile, émail et pastel sec sur tissu plissé",
   "medidas": "130 × 180 cm",
-  "imagen": "original"
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
  },
  {
   "id": "250326c",
@@ -3533,14 +3551,17 @@
    "pintado"
   ],
   "destino": [
-   "sin destino"
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "100 × 80 cm",
-  "imagen": "original"
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
  },
  {
   "id": "250326b",
@@ -3574,14 +3595,17 @@
    "construido"
   ],
   "destino": [
-   "sin destino"
+   "exhibido"
   ],
   "rescate": "2026",
-  "tecnica": "óleo, esmalte, pastel seco y tela plisada sobre bastidor",
-  "tecnica_en": "oil, enamel, soft pastel and pleated fabric on stretcher",
-  "tecnica_fr": "huile, émail, pastel sec et tissu plissé sur châssis",
+  "tecnica": "óleo, esmalte y pastel seco sobre tela plisada",
+  "tecnica_en": "oil, enamel and soft pastel on pleated fabric",
+  "tecnica_fr": "huile, émail et pastel sec sur tissu plissé",
   "medidas": "130 × 100 cm",
-  "imagen": "original"
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
  },
  {
   "id": "250326a",
@@ -3613,18 +3637,20 @@
    "vertical"
   ],
   "procedimiento": [
-   "pintado",
-   "construido"
+   "pintado"
   ],
   "destino": [
-   "sin destino"
+   "exhibido"
   ],
   "rescate": "2026",
-  "tecnica": "óleo, esmalte, pastel seco y tela plisada sobre bastidor",
-  "tecnica_en": "oil, enamel, soft pastel and pleated fabric on stretcher",
-  "tecnica_fr": "huile, émail, pastel sec et tissu plissé sur châssis",
+  "tecnica": "esmalte y óleo sobre tela en bastidor de MDF",
+  "tecnica_en": "enamel and oil on fabric on MDF stretcher",
+  "tecnica_fr": "émail et huile sur toile, châssis en MDF",
   "medidas": "90 × 62 cm",
-  "imagen": "original"
+  "imagen": "original",
+  "exhibicion": [
+   "Galería Espacio Libre, CDMX, 2025"
+  ]
  },
  {
   "id": "250213c",

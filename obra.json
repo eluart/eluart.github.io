@@ -9864,6 +9864,48 @@
   ]
  },
  {
+  "id": "060002",
+  "titulo": "ROME",
+  "carpeta": "obra/060002_ROME",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape",
+   "architecture"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "fotografiado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "fotografía digital",
+  "tecnica_en": "digital photograph",
+  "tecnica_fr": "photographie numérique",
+  "medidas": "480 × 640 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://rarible.com/token/0x60F80121C31A0d46B5279700f9DF786054aa5eE5:72706"
+ },
+ {
   "id": "060001a",
   "titulo": "Sin título",
   "carpeta": "obra/060001_ParisDakar",

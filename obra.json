@@ -4004,6 +4004,47 @@
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/10"
  },
  {
+  "id": "250131",
+  "titulo": "BLACK FIXED",
+  "serie": "Rodeo",
+  "carpeta": "obra/250131_BLACKFIXED",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blue",
+   "magenta"
+  ],
+  "cualidad": [
+   "dark"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original"
+ },
+ {
   "id": "250125",
   "titulo": "Crucifixión",
   "serie": "Todo Sucede Adentro (Sesgos)",
@@ -4317,47 +4358,6 @@
   "tecnica_en": "GIF, animated digital painting",
   "tecnica_fr": "GIF, peinture numérique animée",
   "medidas": "1100 × 1100 px",
-  "imagen": "original"
- },
- {
-  "id": "250117",
-  "titulo": "Mc GUY",
-  "serie": "Rodeo",
-  "carpeta": "obra/250117_McGUY",
-  "imagenes": [
-   "01.mp4"
-  ],
-  "ano": [
-   "2025"
-  ],
-  "color": [
-   "black"
-  ],
-  "cualidad": [
-   "bright"
-  ],
-  "estilo": [],
-  "motivo": [
-   "figure"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "formato": [
-   "vertical"
-  ],
-  "procedimiento": [
-   "pintado",
-   "animado"
-  ],
-  "destino": [
-   "publicado"
-  ],
-  "rescate": "2026",
-  "tecnica": "video, pintura digital y animación",
-  "tecnica_en": "video, digital painting and animation",
-  "tecnica_fr": "vidéo, peinture numérique et animation",
-  "medidas": "2304 × 2000 px",
   "imagen": "original"
  },
  {

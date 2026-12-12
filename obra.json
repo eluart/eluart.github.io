@@ -4278,6 +4278,549 @@
   "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/1"
  },
  {
+  "id": "250119",
+  "titulo": "50%",
+  "serie": "Rodeo",
+  "carpeta": "obra/250119_50",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "white",
+   "gray"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "1100 × 1100 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250117",
+  "titulo": "Mc GUY",
+  "serie": "Rodeo",
+  "carpeta": "obra/250117_McGUY",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "black"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura digital y animación",
+  "tecnica_en": "video, digital painting and animation",
+  "tecnica_fr": "vidéo, peinture numérique et animation",
+  "medidas": "2304 × 2000 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250116b",
+  "titulo": "TAKE IT (Lynch version)",
+  "serie": "Rodeo",
+  "carpeta": "obra/250116b_TAKEITLynchversion",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "1200 × 1000 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250116a",
+  "titulo": "TAKE IT",
+  "serie": "Rodeo",
+  "carpeta": "obra/250116a_TAKEIT",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "1200 × 1000 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250115b",
+  "titulo": "SUBLIMINAL BEHAVIOR",
+  "serie": "Rodeo",
+  "carpeta": "obra/250115b_SUBLIMINALBEHAVIOR",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blue",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250115a",
+  "titulo": "WHY PAINT IF YOU CAN PASTE IT",
+  "serie": "Rodeo",
+  "carpeta": "obra/250115a_WHYPAINTIFYOUCANPASTEIT",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "yellow",
+   "orange",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "1100 × 1000 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250113b",
+  "titulo": "SATISFACTION",
+  "serie": "Rodeo",
+  "carpeta": "obra/250113b_SATISFACTION",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "1001 × 904 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250113a",
+  "titulo": "IRON PRIME",
+  "serie": "Rodeo",
+  "carpeta": "obra/250113a_IRONPRIME",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red",
+   "yellow",
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250111",
+  "titulo": "O(",
+  "serie": "Rodeo",
+  "carpeta": "obra/250111_O",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "white",
+   "gray"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura digital y animación",
+  "tecnica_en": "video, digital painting and animation",
+  "tecnica_fr": "vidéo, peinture numérique et animation",
+  "medidas": "2000 × 3000 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250109b",
+  "titulo": "Becoming Tom",
+  "serie": "Rodeo",
+  "carpeta": "obra/250109b_BecomingTom",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blush",
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250109a",
+  "titulo": "NOW",
+  "serie": "Rodeo",
+  "carpeta": "obra/250109a_NOW",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "6700 × 3500 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250108",
+  "titulo": "SALE",
+  "serie": "Rodeo",
+  "carpeta": "obra/250108_SALE",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "2200 × 2200 px",
+  "imagen": "original"
+ },
+ {
+  "id": "250107",
+  "titulo": "FREE",
+  "serie": "Rodeo",
+  "carpeta": "obra/250107_FREE",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "green"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "2200 × 2200 px",
+  "imagen": "original"
+ },
+ {
   "id": "241227",
   "titulo": "Marble portrait head of the Emperor Constantine I",
   "serie": "Not Sculptures",

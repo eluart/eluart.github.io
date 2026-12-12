@@ -3940,6 +3940,7 @@
    "animado"
   ],
   "destino": [
+   "publicado",
    "vendido"
   ],
   "rescate": "2026",
@@ -3947,7 +3948,9 @@
   "tecnica_en": "GIF, digital animation",
   "tecnica_fr": "GIF, animation numérique",
   "medidas": "1000 × 1000 px",
-  "imagen": "original"
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/2"
  },
  {
   "id": "241227",

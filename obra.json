@@ -6270,6 +6270,354 @@
   "imagen": "original"
  },
  {
+  "id": "210601f",
+  "titulo": "the_end_of_the_world",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210601f_theendoftheworld",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "black",
+   "gray",
+   "white"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "3300 × 2550 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/548"
+ },
+ {
+  "id": "210601e",
+  "titulo": "rebellion",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210601e_rebellion",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "white",
+   "black"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "3508 × 2480 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/547"
+ },
+ {
+  "id": "210601d",
+  "titulo": "one_possible_way",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210601d_onepossibleway",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black",
+   "white"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "3508 × 2480 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/546"
+ },
+ {
+  "id": "210601c",
+  "titulo": "hojarasca",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210601c_hojarasca",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2480 × 3508 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/542"
+ },
+ {
+  "id": "210601b",
+  "titulo": "getting_rid_of_a_background",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210601b_gettingridofabackgro",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "white"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "3508 × 2480 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/541"
+ },
+ {
+  "id": "210601a",
+  "titulo": "algocerca",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210601a_algocerca",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "3508 × 2480 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/532"
+ },
+ {
+  "id": "210525",
+  "titulo": "fool",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210525_fool",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black",
+   "white"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "3300 × 2550 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/538"
+ },
+ {
+  "id": "210524",
+  "titulo": "Ismael",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210524_Ismael",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1024 × 768 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/545"
+ },
+ {
   "id": "210522",
   "titulo": "Friendly Environment",
   "serie": "hic et nunc",
@@ -6315,6 +6663,93 @@
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/93392"
  },
  {
+  "id": "210521c",
+  "titulo": "innovation",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210521c_innovation",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "900 × 1440 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/543"
+ },
+ {
+  "id": "210521b",
+  "titulo": "backtracked",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210521b_backtracked",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "white",
+   "black"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "768 × 1024 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/533"
+ },
+ {
   "id": "210521",
   "titulo": "Totem",
   "serie": "hic et nunc",
@@ -6358,6 +6793,94 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/92195"
+ },
+ {
+  "id": "210519b",
+  "titulo": "e1b7fcb3-58b6-422d-a533-5a5ddb90de26",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210519b_e1b7fcb358b6422da533",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black",
+   "white"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1024 × 768 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/535"
+ },
+ {
+  "id": "210519a",
+  "titulo": "4f99db1d-c552-446b-a6f0-8767ee6a6c51",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210519a_4f99db1dc552446ba6f0",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "black",
+   "gray",
+   "white"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "768 × 1024 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/534"
  },
  {
   "id": "210104",

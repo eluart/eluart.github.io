@@ -4217,6 +4217,50 @@
   ]
  },
  {
+  "id": "250310",
+  "titulo": "Ruido Influencia",
+  "serie": "27 X 40",
+  "carpeta": "obra/250310_RuidoInfluencia",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado",
+   "recortado o pegado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "composición en Photoshop con pinturas físicas e ilustraciones digitales",
+  "tecnica_en": "Photoshop composition with physical paintings and digital illustrations",
+  "tecnica_fr": "composition Photoshop avec peintures physiques et illustrations numériques",
+  "medidas": "27 × 40 in",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/6"
+ },
+ {
   "serie": "Fast and Cheap",
   "ano": [
    "2025"
@@ -6228,7 +6272,8 @@
   "medidas": "1417 × 1890 px",
   "imagen": "original",
   "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/5"
+  "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/5",
+  "serie": "27 X 40"
  },
  {
   "id": "240202",
@@ -6407,6 +6452,50 @@
   "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/4"
  },
  {
+  "id": "240131b",
+  "titulo": "Hombre Nube",
+  "serie": "27 X 40",
+  "carpeta": "obra/240131b_HombreNube",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "blue",
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital en Paint 3D",
+  "tecnica_en": "digital painting in Paint 3D",
+  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "medidas": "664 × 664 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/4"
+ },
+ {
   "id": "240131",
   "titulo": "Ball test",
   "serie": "Failed",
@@ -6450,6 +6539,137 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/0"
+ },
+ {
+  "id": "240129g",
+  "titulo": "Painting Oven",
+  "serie": "27 X 40",
+  "carpeta": "obra/240129g_PaintingOven",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital en Paint 3D",
+  "tecnica_en": "digital painting in Paint 3D",
+  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "medidas": "664 × 664 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/3"
+ },
+ {
+  "id": "240129f",
+  "titulo": "Division Wall",
+  "serie": "27 X 40",
+  "carpeta": "obra/240129f_DivisionWall",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "blue",
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital en Paint 3D",
+  "tecnica_en": "digital painting in Paint 3D",
+  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "medidas": "664 × 664 px",
+  "imagen": "original",
+  "edicion": "2",
+  "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/2"
+ },
+ {
+  "id": "240129e",
+  "titulo": "Standard Burgers",
+  "serie": "27 X 40",
+  "carpeta": "obra/240129e_StandardBurgers",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "cyan",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital en Paint 3D",
+  "tecnica_en": "digital painting in Paint 3D",
+  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "medidas": "1180 × 664 px",
+  "imagen": "rescatada",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/0"
  },
  {
   "id": "240129d",

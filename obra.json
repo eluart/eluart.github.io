@@ -4727,6 +4727,497 @@
   "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/1"
  },
  {
+  "id": "240128b",
+  "titulo": "Worm Climbing a Rock",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240128b_WormClimbingaRock",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "cyan",
+   "blue",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape",
+   "animal"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital en Paint 3D",
+  "tecnica_en": "digital painting in Paint 3D",
+  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "medidas": "664 × 1416 px",
+  "imagen": "original",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/10"
+ },
+ {
+  "id": "240128a",
+  "titulo": "Worms",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240128a_Worms",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "cyan",
+   "green"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape",
+   "animal"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital en Paint 3D",
+  "tecnica_en": "digital painting in Paint 3D",
+  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "medidas": "664 × 1416 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/9"
+ },
+ {
+  "id": "240111",
+  "titulo": "Dunes 003",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240111_Dunes003",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital en Fresh Paint",
+  "tecnica_en": "digital painting in Fresh Paint",
+  "tecnica_fr": "peinture numérique sur Fresh Paint",
+  "medidas": "810 × 1440 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/8"
+ },
+ {
+  "id": "240108d",
+  "titulo": "Luxury Hotel Seaside C",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240108d_LuxuryHotelSeasideC",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "cyan",
+   "yellow",
+   "blue"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture",
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/3"
+ },
+ {
+  "id": "240108c",
+  "titulo": "Luxury Hotel Seaside PART B",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240108c_LuxuryHotelSeasidePARTB",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "yellow",
+   "cyan"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture",
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/2"
+ },
+ {
+  "id": "240108b",
+  "titulo": "Luxury Hotel Seaside PART A",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240108b_LuxuryHotelSeasidePARTA",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "yellow",
+   "cyan"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture",
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/1"
+ },
+ {
+  "id": "240108a",
+  "titulo": "Luxury Hotel Seaside",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240108a_LuxuryHotelSeaside",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "yellow",
+   "cyan",
+   "blue"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture",
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 6000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/0"
+ },
+ {
+  "id": "240106",
+  "titulo": "City Landscape with Church",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240106_CityLandscapewithChurch",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "blue",
+   "lemon-lime",
+   "cyan"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture",
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/4"
+ },
+ {
+  "id": "240105c",
+  "titulo": "Valley 001",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240105c_Valley001",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/5"
+ },
+ {
+  "id": "240105b",
+  "titulo": "Dunes 002",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240105b_Dunes002",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "gray"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/6"
+ },
+ {
+  "id": "240105a",
+  "titulo": "Dunes 001",
+  "serie": "Landscapes 2024",
+  "carpeta": "obra/240105a_Dunes001",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "yellow"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/7"
+ },
+ {
   "id": "230613",
   "titulo": "Jogger",
   "serie": "Suspended Animation",

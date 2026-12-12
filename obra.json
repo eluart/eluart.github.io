@@ -5008,6 +5008,89 @@
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/580184"
  },
  {
+  "id": "211209b",
+  "titulo": "Ciencia Ficción",
+  "serie": "Paintings 2021",
+  "carpeta": "obra/211209b_CienciaFiccion",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "60 × 50 cm",
+  "imagen": "original"
+ },
+ {
+  "id": "211209a",
+  "titulo": "Letters",
+  "serie": "Paintings 2021",
+  "carpeta": "obra/211209a_Letters",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "yellow",
+   "pink",
+   "orange"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "90 × 117 cm",
+  "imagen": "original"
+ },
+ {
   "id": "211122k",
   "titulo": "Treboland",
   "serie": "Mythologies",

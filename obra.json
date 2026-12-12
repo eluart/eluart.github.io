@@ -4372,6 +4372,141 @@
   ]
  },
  {
+  "serie": "Fait divers",
+  "ano": [
+   "2024"
+  ],
+  "estilo": [],
+  "rescate": "2026",
+  "imagen": "original",
+  "formato": [
+   "square"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "id": "240303",
+  "titulo": "Is cryptotwitter dead?",
+  "carpeta": "obra/240303_Iscryptotwitterdead",
+  "imagenes": [
+   "01.gif"
+  ],
+  "color": [
+   "orange",
+   "blush"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "sad"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "tecnica": "GIF, animación con IA",
+  "tecnica_en": "GIF, animation with AI",
+  "tecnica_fr": "GIF, animation avec IA",
+  "medidas": "500 × 500 px",
+  "edicion": "6",
+  "link": "https://objkt.com/tokens/KT1CVtAkCcBemC2g4MmwB9DaZ8vVX2PV1gxK/1"
+ },
+ {
+  "serie": "Fait divers",
+  "ano": [
+   "2024"
+  ],
+  "estilo": [],
+  "rescate": "2026",
+  "imagen": "original",
+  "formato": [
+   "square"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "id": "240226b",
+  "titulo": "Terminator",
+  "carpeta": "obra/240226b_Terminator",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "color": [
+   "orange",
+   "blush"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "500 × 500 px",
+  "edicion": "2",
+  "link": "https://objkt.com/tokens/KT1CVtAkCcBemC2g4MmwB9DaZ8vVX2PV1gxK/2"
+ },
+ {
+  "id": "240226",
+  "titulo": "Explanation",
+  "carpeta": "obra/240226_Explanation",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange",
+   "red",
+   "yellow"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "interior",
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital sobre fondo generado con IA",
+  "tecnica_en": "digital painting over an AI-generated background",
+  "tecnica_fr": "peinture numérique sur un fond généré par IA",
+  "medidas": "1417 × 1890 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/5"
+ },
+ {
   "id": "240202",
   "titulo": "Mask",
   "serie": "Failed",
@@ -4415,6 +4550,50 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/6"
+ },
+ {
+  "id": "240201c",
+  "titulo": "Eye in the Sky",
+  "carpeta": "obra/240201c_EyeintheSky",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "blue",
+   "green"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital en Paint 3D",
+  "tecnica_en": "digital painting in Paint 3D",
+  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "medidas": "664 × 664 px",
+  "imagen": "original",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/19",
+  "serie": "Mythologies"
  },
  {
   "id": "240201b",
@@ -4818,6 +4997,51 @@
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/9"
  },
  {
+  "id": "240124",
+  "titulo": "200 Pixel Brush Bart Simpson",
+  "carpeta": "obra/240124_200PixelBrushBartSimpson",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange",
+   "yellow",
+   "red"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital con pincel de 200 px",
+  "tecnica_en": "digital painting with a 200 px brush",
+  "tecnica_fr": "peinture numérique au pinceau de 200 px",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1CVtAkCcBemC2g4MmwB9DaZ8vVX2PV1gxK/0",
+  "serie": "Fait divers"
+ },
+ {
   "id": "240111",
   "titulo": "Dunes 003",
   "serie": "Landscapes 2024",
@@ -5216,6 +5440,94 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/7"
+ },
+ {
+  "id": "240104",
+  "titulo": "Implosion Pattern N° 0001",
+  "carpeta": "obra/240104_ImplosionPatternN0001",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "white",
+   "black",
+   "gray"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/2",
+  "serie": "Pattern Form"
+ },
+ {
+  "id": "240103a",
+  "titulo": "Pattern_Form (Mazinger)",
+  "carpeta": "obra/240103a_PatternFormMazinger",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/1",
+  "serie": "Pattern Form"
  },
  {
   "id": "230613",

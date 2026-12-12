@@ -4135,6 +4135,53 @@
   "serie": "Todo Sucede Adentro (Sesgos)"
  },
  {
+  "id": "250120",
+  "titulo": "Electronic Stimulations",
+  "serie": "Todo Sucede Adentro (Sesgos)",
+  "carpeta": "obra/250120_ElectronicStimulations",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure",
+   "interior"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "recortado o pegado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital y animación",
+  "tecnica_en": "GIF, digital painting and animation",
+  "tecnica_fr": "GIF, peinture numérique et animation",
+  "medidas": "1000 × 2000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/1"
+ },
+ {
   "id": "241227",
   "titulo": "Marble portrait head of the Emperor Constantine I",
   "serie": "Not Sculptures",

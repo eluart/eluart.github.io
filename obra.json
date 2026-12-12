@@ -3910,6 +3910,187 @@
   "link": "https://objkt.com/tokens/KT1DGDKJAjqR6e32RKzVNzaEVnVnCTZJ1Bvh/2"
  },
  {
+  "id": "250125",
+  "titulo": "Crucifixión",
+  "serie": "Todo Sucede Adentro (Sesgos)",
+  "carpeta": "obra/250125_Crucifixion",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "cyan",
+   "orange"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "sad"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "recortado o pegado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital, movimiento y collage",
+  "tecnica_en": "GIF, digital painting, motion and collage",
+  "tecnica_fr": "GIF, peinture numérique, mouvement et collage",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/7"
+ },
+ {
+  "id": "250124",
+  "titulo": "Nos Imitamos",
+  "serie": "Todo Sucede Adentro (Sesgos)",
+  "carpeta": "obra/250124_NosImitamos",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "green",
+   "blue"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura digital y animación",
+  "tecnica_en": "video, digital painting and animation",
+  "tecnica_fr": "vidéo, peinture numérique et animation",
+  "medidas": "1000 × 1000 px, 1 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/6"
+ },
+ {
+  "id": "250123",
+  "titulo": "Nos Hieren",
+  "serie": "Todo Sucede Adentro (Sesgos)",
+  "carpeta": "obra/250123_NosHieren",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación y pintura digital",
+  "tecnica_en": "GIF, animation and digital painting",
+  "tecnica_fr": "GIF, animation et peinture numérique",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/4"
+ },
+ {
+  "id": "250121b",
+  "titulo": "Nos Golpean",
+  "serie": "Todo Sucede Adentro (Sesgos)",
+  "carpeta": "obra/250121b_NosGolpean",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital y animación",
+  "tecnica_en": "GIF, digital painting and animation",
+  "tecnica_fr": "GIF, peinture numérique et animation",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/3"
+ },
+ {
   "id": "250121",
   "titulo": "Chocamos",
   "carpeta": "obra/250121_Chocamos",
@@ -3950,7 +4131,8 @@
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/2"
+  "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/2",
+  "serie": "Todo Sucede Adentro (Sesgos)"
  },
  {
   "id": "241227",

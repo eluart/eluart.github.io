@@ -9910,6 +9910,48 @@
   ]
  },
  {
+  "id": "050527",
+  "titulo": "Soleil",
+  "carpeta": "obra/050527_Soleil",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2005"
+  ],
+  "color": [
+   "yellow"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "fotografiado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "tostada fotografiada",
+  "tecnica_en": "photographed tostada",
+  "tecnica_fr": "tostada photographiée",
+  "medidas": "252 × 279 px",
+  "imagen": "rescatada",
+  "edicion": "10",
+  "link": "https://rarible.com/token/0xd07dc4262BCDbf85190C01c996b4C06a461d2430:87926"
+ },
+ {
   "id": "050005",
   "titulo": "The Good, the Bad and the Ugly",
   "carpeta": "obra/050005_Thegoodthebadandtheugly",

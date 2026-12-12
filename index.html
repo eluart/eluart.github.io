@@ -16,6 +16,8 @@
   #firma { position: fixed; right: 20px; bottom: 12px; font-size: 11px; }
   body.oscuro #firma a { color: #fff; }
   .obra { width: 240px; }
+  .sonora { position: relative; }
+  .sonora::before { content: '\1F50A'; position: absolute; left: 4px; top: 4px; font-size: 12px; opacity: .6; pointer-events: none; z-index: 1; }
   .obra img, .obra video { display: block; max-width: 240px; max-height: 240px; margin: 0 0 8px 0; }
   .ficha { font-size: 13px; overflow-wrap: anywhere; }
   @media (max-width: 600px) { .obra { width: 100%; } .obra img, .obra video { max-width: 100%; max-height: none; } }
@@ -210,6 +212,10 @@ function apagar() {
   }
 }
 
+function sonar(v) {
+  document.querySelectorAll('.obra video').forEach(x => { if (x !== v) x.muted = true; });
+  v.muted = false; v.play().catch(() => { v.muted = true; });
+}
 function mostrarObras() {
   apagar();
   const caja = document.getElementById('obras');
@@ -227,6 +233,12 @@ function mostrarObras() {
         i.src = o.carpeta + '/' + im;
         i.autoplay = true; i.loop = true; i.muted = true; i.playsInline = true;
         i.setAttribute('aria-label', o.titulo);
+        if (o.sonido) { // obra con sonido: suena con el mouse encima (o al tocarla en celular), una a la vez
+          d.classList.add('sonora');
+          i.addEventListener('mouseenter', () => sonar(i));
+          i.addEventListener('mouseleave', () => { i.muted = true; });
+          i.addEventListener('click', () => { if (i.muted) sonar(i); else i.muted = true; });
+        }
       } else {
         i = document.createElement('img');
         i.src = o.carpeta + '/' + im;

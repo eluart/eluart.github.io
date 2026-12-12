@@ -3961,7 +3961,7 @@
   "serie": "Todo Sucede Adentro (Sesgos)",
   "carpeta": "obra/250124_NosImitamos",
   "imagenes": [
-   "01.mp4"
+   "02.mp4"
   ],
   "ano": [
    "2025"
@@ -3985,20 +3985,22 @@
   ],
   "procedimiento": [
    "pintado",
-   "animado"
+   "animado",
+   "sonorizado"
   ],
   "destino": [
    "publicado",
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video, pintura digital y animación",
-  "tecnica_en": "video, digital painting and animation",
-  "tecnica_fr": "vidéo, peinture numérique et animation",
+  "tecnica": "video con sonido, pintura digital y animación",
+  "tecnica_en": "video with sound, digital painting and animation",
+  "tecnica_fr": "vidéo sonore, peinture numérique et animation",
   "medidas": "1000 × 1000 px, 1 s",
   "imagen": "original",
   "edicion": "3",
-  "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/6"
+  "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/6",
+  "sonido": true
  },
  {
   "id": "250123",

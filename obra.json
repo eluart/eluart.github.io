@@ -4323,6 +4323,183 @@
   ]
  },
  {
+  "id": "240409",
+  "titulo": "Simple and Cube",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240409_SimpleandCube",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "black",
+   "gray"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "construido"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "objeto 3D",
+  "tecnica_en": "3D object",
+  "tecnica_fr": "objet 3D",
+  "imagen": "provisional",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/11"
+ },
+ {
+  "id": "240405",
+  "titulo": "48.5 %",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240405_485",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "blush",
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "485 × 485 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/10"
+ },
+ {
+  "id": "240402",
+  "titulo": "Ode to Bruce (after Hand Circle)",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240402_OdetoBruceafterHandCircl",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "gray"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "495 × 495 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/9"
+ },
+ {
+  "id": "240401",
+  "titulo": "Squeeze / Release",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240401_SqueezeRelease",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "yellow",
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "500 × 500 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/8"
+ },
+ {
   "id": "240328d",
   "titulo": "Green Inside",
   "carpeta": "obra/240328d_GreenInside",
@@ -4458,6 +4635,361 @@
   "estilo": [
    "paint"
   ]
+ },
+ {
+  "id": "240327",
+  "titulo": "Procedural Cute",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240327_ProceduralCute",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "cyan"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "303 × 538 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/7"
+ },
+ {
+  "id": "240326",
+  "titulo": "TOC",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240326_TOC",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "green"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape",
+   "still life"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "540 × 960 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/6"
+ },
+ {
+  "id": "240325",
+  "titulo": "The tragic story of the man with the two mice instead of hands",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240325_Thetragicstoryofthemanwi",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "interior"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "800 × 800 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/5"
+ },
+ {
+  "id": "240322",
+  "titulo": "Siqueiros With Automatic Hand",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240322_SiqueirosWithAutomaticHa",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "432 × 768 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/4"
+ },
+ {
+  "id": "240321",
+  "titulo": "Can't Take You Out of My Eye",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240321_CantTakeYouOutofMyEye",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "500 × 500 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/3"
+ },
+ {
+  "id": "240320",
+  "titulo": "Bravo",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240320_Bravo",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/2"
+ },
+ {
+  "id": "240319",
+  "titulo": "A World Without Guns",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240319_AWorldWithoutGuns",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "interior"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "500 × 500 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/1"
+ },
+ {
+  "id": "240318",
+  "titulo": "The Head and the Wall",
+  "serie": "3DDOSIS",
+  "carpeta": "obra/240318_TheHeadandtheWall",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "black",
+   "gray"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure",
+   "interior"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "generado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/0"
  },
  {
   "id": "240311",

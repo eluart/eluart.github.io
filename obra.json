@@ -4962,6 +4962,52 @@
   ]
  },
  {
+  "id": "211210",
+  "titulo": "Objkt #1old _skull_of_a_wild_cow_in_dry_landscape",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211210_Objkt1old",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "blue",
+   "orange",
+   "red"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape"
+  ],
+  "animo": [
+   "sad"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "22",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/580184"
+ },
+ {
   "id": "211122k",
   "titulo": "Treboland",
   "serie": "Mythologies",
@@ -5476,6 +5522,408 @@
   ]
  },
  {
+  "id": "211120",
+  "titulo": "MAM",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211120_MAM",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "cyan",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "500 × 500 px",
+  "imagen": "original",
+  "edicion": "100",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/545950"
+ },
+ {
+  "id": "211117",
+  "titulo": "Santoro Part II",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211117_SantoroPartII",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "yellow",
+   "orange",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "493 × 638 px",
+  "imagen": "original",
+  "edicion": "40",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/538985"
+ },
+ {
+  "id": "211106f",
+  "titulo": "Simple Strike",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211106f_SimpleStrike",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "magenta",
+   "pink"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2835 × 2835 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/513233"
+ },
+ {
+  "id": "211106e",
+  "titulo": "B",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211106e_B",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "yellow",
+   "orange",
+   "red"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2835 × 2835 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/513204"
+ },
+ {
+  "id": "211106d",
+  "titulo": "Black and Ford Part 2",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211106d_BlackandFordPart2",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "red",
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "3317 × 2551 px",
+  "imagen": "original",
+  "edicion": "8",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/513175"
+ },
+ {
+  "id": "211106c",
+  "titulo": "Icebreaker",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211106c_Icebreaker",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "yellow",
+   "cyan"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "3317 × 2551 px",
+  "imagen": "original",
+  "edicion": "6",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/513142"
+ },
+ {
+  "id": "211106b",
+  "titulo": "Santoro",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211106b_Santoro",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "yellow",
+   "orange",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "3288 × 4252 px",
+  "imagen": "original",
+  "edicion": "6",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/513114"
+ },
+ {
+  "id": "211106a",
+  "titulo": "Central Parks",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211106a_CentralParks",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "yellow",
+   "orange",
+   "blush"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2835 × 3402 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/513047"
+ },
+ {
+  "id": "211104",
+  "titulo": "JOGGING IN WOODLANDS",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211104_JOGGINGINWOODLANDS",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "yellow"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "3402 × 2835 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/505145"
+ },
+ {
   "id": "211029",
   "titulo": "Eclipse, Eclipse",
   "serie": "Popular Mechanics",
@@ -5562,6 +6010,184 @@
   "estilo": [
    "popesque"
   ]
+ },
+ {
+  "id": "211018",
+  "titulo": "nobody body",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211018_nobodybody",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "5102 × 4535 px",
+  "imagen": "original",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/448774"
+ },
+ {
+  "id": "211016",
+  "titulo": "mulas",
+  "serie": "hic et nunc",
+  "carpeta": "obra/211016_mulas",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "green",
+   "yellow",
+   "magenta"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1748 × 1240 px",
+  "imagen": "original",
+  "edicion": "100",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/440413"
+ },
+ {
+  "id": "210522",
+  "titulo": "Friendly Environment",
+  "serie": "hic et nunc",
+  "carpeta": "obra/210522_FriendlyEnvironment",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "white",
+   "black"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1280 × 800 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/93392"
+ },
+ {
+  "id": "210521",
+  "titulo": "Totem",
+  "serie": "hic et nunc",
+  "carpeta": "obra/210521_Totem",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black",
+   "white"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1024 × 768 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/92195"
  },
  {
   "id": "201210",

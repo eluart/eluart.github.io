@@ -5039,7 +5039,7 @@
    "pintado"
   ],
   "destino": [
-   "sin destino"
+   "regalado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -5081,7 +5081,7 @@
    "pintado"
   ],
   "destino": [
-   "sin destino"
+   "destruido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -6229,6 +6229,47 @@
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/440413"
  },
  {
+  "id": "210605",
+  "titulo": "Rainbow Rivers",
+  "serie": "Paintings 2021",
+  "carpeta": "obra/210605_RainbowRivers",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "green",
+   "orange"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "80 × 110 cm",
+  "imagen": "original"
+ },
+ {
   "id": "210522",
   "titulo": "Friendly Environment",
   "serie": "hic et nunc",
@@ -6317,6 +6358,47 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/92195"
+ },
+ {
+  "id": "210104",
+  "titulo": "Bulimian Paradox",
+  "serie": "Paintings 2021",
+  "carpeta": "obra/210104_BulimianParadox",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "60 × 90 cm",
+  "imagen": "original"
  },
  {
   "id": "201210",

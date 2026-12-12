@@ -6775,6 +6775,50 @@
   "estilo": []
  },
  {
+  "id": "220114",
+  "titulo": "Metaphysics",
+  "carpeta": "obra/220114_Metaphysics",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "yellow",
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure",
+   "landscape"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1000 × 1500 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://rarible.com/ethereum/items/0x11acee72aec6121261add601ffd6de12589c5624:1"
+ },
+ {
   "id": "220106a",
   "titulo": "Addicted to Theory",
   "carpeta": "obra/220106a_AddictedtoTheory",

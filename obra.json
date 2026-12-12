@@ -6531,6 +6531,49 @@
   "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/532"
  },
  {
+  "id": "210526",
+  "titulo": "Fool oil painting version",
+  "serie": "Digital Fix",
+  "carpeta": "obra/210526_FoolOilPaintingVersion",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black",
+   "white"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre papel canvas",
+  "tecnica_en": "oil on canvas paper",
+  "tecnica_fr": "huile sur papier toilé",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/540"
+ },
+ {
   "id": "210525",
   "titulo": "fool",
   "serie": "Digital Fix",

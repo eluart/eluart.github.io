@@ -4323,6 +4323,94 @@
   ]
  },
  {
+  "id": "240328d",
+  "titulo": "Green Inside",
+  "carpeta": "obra/240328d_GreenInside",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "blush",
+   "lemon-lime",
+   "orange"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "1600 × 1600 px",
+  "imagen": "original",
+  "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/3"
+ },
+ {
+  "id": "240328c",
+  "titulo": "Left-handed",
+  "carpeta": "obra/240328c_Lefthanded",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "blush",
+   "cyan",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "315 × 700 px",
+  "imagen": "original",
+  "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/2"
+ },
+ {
   "id": "240328b",
   "titulo": "Failed",
   "serie": "Failed",
@@ -4372,6 +4460,92 @@
   ]
  },
  {
+  "id": "240311",
+  "titulo": "Erased",
+  "carpeta": "obra/240311_Erased",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "white",
+   "gray"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video con sonido, pintura digital y animación",
+  "tecnica_en": "video with sound, digital painting and animation",
+  "tecnica_fr": "vidéo sonore, peinture numérique et animation",
+  "medidas": "1000 × 1000 px, 8 s",
+  "imagen": "original",
+  "link": "https://zora.co/collect/zora:0x918d0f6e209813470d84ea6a6cd61a7880c4a8e1/2",
+  "sonido": true
+ },
+ {
+  "id": "240307",
+  "titulo": "Time Is On Your Side",
+  "carpeta": "obra/240307_TimeIsOnYourSide",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "green",
+   "orange"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital animada",
+  "tecnica_en": "GIF, animated digital painting",
+  "tecnica_fr": "GIF, peinture numérique animée",
+  "medidas": "560 × 560 px",
+  "imagen": "original",
+  "link": "https://zora.co/collect/zora:0x918d0f6e209813470d84ea6a6cd61a7880c4a8e1/1"
+ },
+ {
   "serie": "Fait divers",
   "ano": [
    "2024"
@@ -4415,6 +4589,49 @@
   "medidas": "500 × 500 px",
   "edicion": "6",
   "link": "https://objkt.com/tokens/KT1CVtAkCcBemC2g4MmwB9DaZ8vVX2PV1gxK/1"
+ },
+ {
+  "id": "240229",
+  "titulo": "Activision",
+  "carpeta": "obra/240229_Activision",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "white"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video con sonido, pintura digital y animación",
+  "tecnica_en": "video with sound, digital painting and animation",
+  "tecnica_fr": "vidéo sonore, peinture numérique et animation",
+  "medidas": "1000 × 1000 px, 26 s",
+  "imagen": "original",
+  "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/1",
+  "sonido": true
  },
  {
   "serie": "Fait divers",

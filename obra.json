@@ -1,5 +1,441 @@
 [
  {
+  "id": "260507j",
+  "titulo": "Washing Face Machine",
+  "serie": "Sexy Paintings",
+  "carpeta": "obra/260507j_WashingFaceMachine",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "magenta",
+   "pink",
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/10"
+ },
+ {
+  "id": "260507i",
+  "titulo": "Submarine",
+  "serie": "Sexy Paintings",
+  "carpeta": "obra/260507i_Submarine",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "magenta",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/9"
+ },
+ {
+  "id": "260507h",
+  "titulo": "Ok",
+  "serie": "Sexy Paintings",
+  "carpeta": "obra/260507h_Ok",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "pink"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/7"
+ },
+ {
+  "id": "260507g",
+  "titulo": "Los dedos son anécdota",
+  "serie": "Sexy Paintings",
+  "carpeta": "obra/260507g_Losdedossonanecdota",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "cyan",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/6"
+ },
+ {
+  "id": "260507f",
+  "titulo": "Lips",
+  "serie": "Sexy Paintings",
+  "carpeta": "obra/260507f_Lips",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "pink",
+   "magenta",
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/5"
+ },
+ {
+  "id": "260507e",
+  "titulo": "Crossing Line",
+  "serie": "Sexy Paintings",
+  "carpeta": "obra/260507e_CrossingLine",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "cyan",
+   "pink",
+   "magenta"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/4"
+ },
+ {
+  "id": "260507d",
+  "titulo": "Colony",
+  "serie": "Sexy Paintings",
+  "carpeta": "obra/260507d_Colony",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "green",
+   "pink"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/3"
+ },
+ {
+  "id": "260507c",
+  "titulo": "Brutal",
+  "serie": "Sexy Paintings",
+  "carpeta": "obra/260507c_Brutal",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "pink",
+   "cyan",
+   "magenta"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/2"
+ },
+ {
+  "id": "260507b",
+  "titulo": "Accidente en escalera eléctrica 02",
+  "serie": "Sexy Paintings",
+  "carpeta": "obra/260507b_Accidenteenescaleraelect",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "blue",
+   "magenta",
+   "cyan"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/1"
+ },
+ {
+  "id": "260507a",
+  "titulo": "Accidente en escalera eléctrica",
+  "serie": "Sexy Paintings",
+  "carpeta": "obra/260507a_Accidenteenescaleraelect",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "cyan",
+   "blue",
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/0"
+ },
+ {
   "id": "260322",
   "titulo": "Ganó la institución",
   "serie": "Mouse Paintings Vol. 2",

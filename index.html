@@ -15,19 +15,27 @@
   #cruce { margin-top: 32px; }
   #obras { margin-top: 16px; margin-bottom: 48px; display: flex; flex-wrap: wrap; gap: 32px 28px; align-items: flex-start; }
   #firma { position: fixed; right: 20px; bottom: 12px; font-size: 11px; color: #555; }
-  body.oscuro #firma, body.oscuro #firma a { color: #fff; }
   .obra { width: 240px; }
   .sonora { position: relative; }
   .sonora::before { content: '\1F50A'; position: absolute; left: 4px; top: 4px; font-size: 12px; opacity: .6; pointer-events: none; z-index: 1; }
   .obra img, .obra video { display: block; max-width: 240px; max-height: 240px; margin: 0 0 8px 0; }
   .ficha { font-size: 11px; line-height: 1.4; color: #555; margin-top: 10px; overflow-wrap: anywhere; }
   .ficha p:first-child { color: #222; }
-  @media (max-width: 600px) { .obra { width: 100%; } .obra img, .obra video { max-width: 100%; max-height: none; } }
+  .ficha p { margin: 4px 0; }
   .proceso { color: #888; margin-top: 8px; }
   .proceso img { height: 48px; margin: 4px 4px 0 0; vertical-align: middle; opacity: .7; }
-  .ficha p { margin: 4px 0; }
-  body.oscuro, body.oscuro #idiomas, body.oscuro #firma, body.oscuro .ficha, body.oscuro .ficha p:first-child, body.oscuro .proceso { color: #fff; }
-  body.oscuro a, body.oscuro #idiomas a, body.oscuro #firma a { color: #0000ee; }
+  @media (max-width: 600px) { .obra { width: 100%; } .obra img, .obra video { max-width: 100%; max-height: none; } }
+
+  body.oscuro,
+  body.oscuro #idiomas,
+  body.oscuro #firma,
+  body.oscuro .ficha,
+  body.oscuro .ficha p:first-child,
+  body.oscuro .proceso { color: #fff; }
+
+  body.oscuro a,
+  body.oscuro #idiomas a,
+  body.oscuro #firma a { color: #0000ee; }
 </style>
 </head>
 <body>

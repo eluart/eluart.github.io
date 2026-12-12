@@ -6234,7 +6234,7 @@
   "serie": "Paintings 2021",
   "carpeta": "obra/210605_RainbowRivers",
   "imagenes": [
-   "02.jpg"
+   "03.jpg"
   ],
   "ano": [
    "2021"
@@ -6399,6 +6399,47 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "60 × 90 cm",
   "imagen": "original"
+ },
+ {
+  "id": "210102",
+  "titulo": "Unwritten",
+  "serie": "Paintings 2021",
+  "carpeta": "obra/210102_Unwritten",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "yellow",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "dark"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "50 × 60 cm",
+  "imagen": "rescatada"
  },
  {
   "id": "210101",

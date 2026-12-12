@@ -3352,6 +3352,7 @@
    "sonorizado"
   ],
   "destino": [
+   "publicado",
    "vendido"
   ],
   "rescate": "2026",
@@ -3359,7 +3360,8 @@
   "tecnica_en": "clay sculpture edited in video, AI-generated music",
   "tecnica_fr": "sculpture en argile montée en vidéo, musique générée par IA",
   "medidas": "1080 × 1920 px, 19 s",
-  "imagen": "original"
+  "imagen": "original",
+  "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/1"
  },
  {
   "id": "250326i",

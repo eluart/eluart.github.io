@@ -1,4 +1,4 @@
-/* noestilo.css - 100% raw + ergonomía móvil + hover escalado en escritorio */
+/* noestilo.css - base compacta + escala en hover en escritorio + lectura en móvil */
 
 body.oscuro {
   background: #000000;
@@ -20,18 +20,19 @@ a:hover {
   height: auto;
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (hover: hover) and (pointer: fine) and (min-width: 601px) {
   .obra img,
   .obra video {
-    transition: transform 0.15s ease-out;
+    max-height: 150px;
+    transition: transform 0.14s ease-out;
   }
 
   .obra img:hover,
   .obra video:hover {
-    transform: scale(1.6);
+    transform: scale(2.5);
     transform-origin: top left;
     position: relative;
-    z-index: 2;
+    z-index: 10;
   }
 }
 

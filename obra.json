@@ -4217,6 +4217,143 @@
   ]
  },
  {
+  "id": "250325",
+  "titulo": "Travesura de Ratones Desterrando al Coloso Unidimensional",
+  "serie": "I might be a rat",
+  "carpeta": "obra/250325_TravesuraDeRatones",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "animal",
+   "architecture"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "generado",
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "IA y pintura con mouse",
+  "tecnica_en": "AI and mouse painting",
+  "tecnica_fr": "IA et peinture à la souris",
+  "medidas": "1080 × 1920 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/5"
+ },
+ {
+  "id": "250317",
+  "titulo": "Arma Personal Para Ratones / Personal Weapon for Mice",
+  "serie": "I might be a rat",
+  "carpeta": "obra/250317_ArmaPersonalParaRatones",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red",
+   "orange"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "recortado o pegado",
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, collage, pintura con mouse y movimiento",
+  "tecnica_en": "GIF, collage, mouse painting and motion",
+  "tecnica_fr": "GIF, collage, peinture à la souris et mouvement",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/4"
+ },
+ {
+  "id": "250314",
+  "titulo": "I want to be a conceptual artist like pipi",
+  "serie": "I might be a rat",
+  "carpeta": "obra/250314_IWantToBeAConceptualArtist",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "motivo": [
+   "animal"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "recortado o pegado",
+   "pintado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video con sonido, collage, pintura con mouse y sonido de IA editado",
+  "tecnica_en": "video with sound, collage, mouse painting and edited AI sound",
+  "tecnica_fr": "vidéo sonore, collage, peinture à la souris et son IA retravaillé",
+  "medidas": "760 × 1000 px, 60 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/3",
+  "sonido": true
+ },
+ {
   "id": "250310",
   "titulo": "Ruido Influencia",
   "serie": "27 X 40",
@@ -7428,7 +7565,52 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/2",
-  "serie": "Pattern Form"
+  "serie": "I might be a rat"
+ },
+ {
+  "id": "240103b",
+  "titulo": "Pattern Form XI",
+  "serie": "I might be a rat",
+  "carpeta": "obra/240103b_PatternFormXI",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "black",
+   "white",
+   "gray"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "rescatada",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/0"
  },
  {
   "id": "240103a",
@@ -7471,7 +7653,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/1",
-  "serie": "Pattern Form"
+  "serie": "I might be a rat"
  },
  {
   "id": "230613",

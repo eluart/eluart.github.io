@@ -6401,6 +6401,47 @@
   "imagen": "original"
  },
  {
+  "id": "210101",
+  "titulo": "Baby Boomer",
+  "serie": "Paintings 2021",
+  "carpeta": "obra/210101_BabyBoomer",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "blush",
+   "blue"
+  ],
+  "cualidad": [
+   "matte"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "30 × 40 cm",
+  "imagen": "rescatada"
+ },
+ {
   "id": "201210",
   "titulo": "Demotion",
   "carpeta": "obra/201210_Demotion",

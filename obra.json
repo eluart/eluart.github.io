@@ -1172,7 +1172,7 @@
   "titulo": "Nuevas Realidades",
   "carpeta": "obra/250801_NuevasRealidades",
   "imagenes": [
-   "01.mp4"
+   "02.mp4"
   ],
   "color": [
    "yellow",
@@ -1203,7 +1203,8 @@
   "tecnica_fr": "vidéo sonore, 3D et peinture numérique",
   "medidas": "2000 × 2000 px, 5 s",
   "edicion": "3",
-  "link": "https://objkt.com/tokens/KT1KT7W5x6Fi8YzkgvjAU1kJF8PwWcQJVH9s/1"
+  "link": "https://objkt.com/tokens/KT1KT7W5x6Fi8YzkgvjAU1kJF8PwWcQJVH9s/1",
+  "sonido": true
  },
  {
   "id": "250731d",
@@ -1391,7 +1392,7 @@
   "serie": "Museo",
   "carpeta": "obra/250730b_ActionMan",
   "imagenes": [
-   "01.mp4"
+   "02.mp4"
   ],
   "ano": [
    "2025"
@@ -1429,7 +1430,8 @@
   "medidas": "742 × 1630 px, 10 s",
   "imagen": "original",
   "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/3"
+  "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/3",
+  "sonido": true
  },
  {
   "id": "250730a",
@@ -1437,7 +1439,7 @@
   "serie": "Museo",
   "carpeta": "obra/250730a_IamYou",
   "imagenes": [
-   "01.mp4"
+   "02.mp4"
   ],
   "ano": [
    "2025"
@@ -1474,7 +1476,8 @@
   "medidas": "754 × 1094 px, 2 s",
   "imagen": "original",
   "edicion": "10",
-  "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/2"
+  "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/2",
+  "sonido": true
  },
  {
   "id": "250729",
@@ -1482,7 +1485,7 @@
   "serie": "Interiores",
   "carpeta": "obra/250729_BeautifulSadNostalgiaPianola",
   "imagenes": [
-   "01.mp4"
+   "02.mp4"
   ],
   "ano": [
    "2025"
@@ -1519,7 +1522,8 @@
   "medidas": "1000 × 1000 px, 7 s",
   "imagen": "original",
   "edicion": "5",
-  "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/3"
+  "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/3",
+  "sonido": true
  },
  {
   "id": "250728c",
@@ -2348,7 +2352,7 @@
   "serie": "16:9",
   "carpeta": "obra/250613_Euronation",
   "imagenes": [
-   "01.mp4"
+   "02.mp4"
   ],
   "ano": [
    "2025"
@@ -2383,7 +2387,8 @@
   "medidas": "720 × 1280 px, 23 s",
   "imagen": "original",
   "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1UmAYeswX5QM5y95csUKZXrbHSMZEWtQAv/1"
+  "link": "https://objkt.com/tokens/KT1UmAYeswX5QM5y95csUKZXrbHSMZEWtQAv/1",
+  "sonido": true
  },
  {
   "id": "250604c",
@@ -3323,7 +3328,7 @@
   "titulo": "La música entra por los pies",
   "carpeta": "obra/250327_LaMusicaEntraPorLosPies",
   "imagenes": [
-   "01.mp4"
+   "02.mp4"
   ],
   "ano": [
    "2025"
@@ -3361,7 +3366,8 @@
   "tecnica_fr": "sculpture en argile montée en vidéo, musique générée par IA",
   "medidas": "1080 × 1920 px, 19 s",
   "imagen": "original",
-  "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/1"
+  "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/1",
+  "sonido": true
  },
  {
   "id": "250326i",

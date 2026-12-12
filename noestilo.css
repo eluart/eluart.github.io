@@ -1,1 +1,30 @@
+/* noestilo.css */
+body {
+  margin: 20px 24px 72px;
+  font-size: 13px;
+  line-height: 1.45;
+}
 
+body.oscuro {
+  background: #000000;
+  color: #ffffff;
+}
+
+.obra img,
+.obra video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+  body {
+    margin: 16px 14px 64px;
+  }
+
+  .obra img,
+  .obra video {
+    max-height: 65dvh;
+  }
+}

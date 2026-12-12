@@ -3780,6 +3780,49 @@
   ]
  },
  {
+  "serie": "Fast and Cheap",
+  "ano": [
+   "2025"
+  ],
+  "estilo": [],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "imagen": "original",
+  "edicion": "1",
+  "id": "250222f",
+  "titulo": "RGB Red Influence",
+  "carpeta": "obra/250222f_RGBRedInfluence",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [
+   "dark"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/11"
+ },
+ {
   "id": "250222e",
   "titulo": "At Cinema W Grandpa",
   "serie": "Fast and Cheap",
@@ -3914,6 +3957,50 @@
   "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1DGDKJAjqR6e32RKzVNzaEVnVnCTZJ1Bvh/2"
+ },
+ {
+  "serie": "Fast and Cheap",
+  "ano": [
+   "2025"
+  ],
+  "estilo": [],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "imagen": "original",
+  "edicion": "1",
+  "id": "250213",
+  "titulo": "Your Turn (RGB Loop)",
+  "carpeta": "obra/250213_YourTurn",
+  "imagenes": [
+   "01.gif"
+  ],
+  "color": [
+   "green"
+  ],
+  "cualidad": [
+   "dark"
+  ],
+  "motivo": [
+   "interior"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
+  "medidas": "1000 × 3000 px",
+  "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/10"
  },
  {
   "id": "250125",

@@ -1,4 +1,4 @@
-/* noestilo.css - 100% raw: cero tipografía, cero tamaños, cero márgenes inventados */
+/* noestilo.css - 100% raw + ergonomía móvil + hover escalado en escritorio */
 
 body.oscuro {
   background: #000000;
@@ -20,9 +20,44 @@ a:hover {
   height: auto;
 }
 
+@media (hover: hover) and (pointer: fine) {
+  .obra img,
+  .obra video {
+    transition: transform 0.15s ease-out;
+  }
+
+  .obra img:hover,
+  .obra video:hover {
+    transform: scale(1.6);
+    transform-origin: top left;
+    position: relative;
+    z-index: 2;
+  }
+}
+
 @media (max-width: 600px) {
+  body {
+    margin: 12px;
+  }
+
+  #idiomas,
+  #firma {
+    line-height: 1.8;
+  }
+
+  #menus label {
+    display: inline-block;
+    margin: 4px 10px 4px 0;
+  }
+
+  .obra {
+    margin-bottom: 32px;
+    overflow-wrap: anywhere;
+  }
+
   .obra img,
   .obra video {
     max-height: 65dvh;
+    margin-bottom: 6px;
   }
 }

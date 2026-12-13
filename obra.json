@@ -12986,6 +12986,60 @@
   ]
  },
  {
+  "id": "060001",
+  "titulo": "Paris Dakar",
+  "carpeta": "exposiciones/2006_cest-a-cote",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "sola": [
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg",
+   "09.jpg",
+   "10.jpg",
+   "11.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "irregular"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "exhibido",
+   "perdido"
+  ],
+  "exhibicion": [
+   "C'est à côté, MAC VAL, 2006"
+  ],
+  "rescate": "2026",
+  "imagen": "original",
+  "tecnica": "instalación: diez óleos sobre tela colgados en relación a obras de la colección del MAC VAL",
+  "tecnica_en": "installation: ten oil paintings on canvas hung in relation to works from the MAC VAL collection",
+  "tecnica_fr": "installation : dix huiles sur toile accrochées en relation avec des œuvres de la collection du MAC VAL",
+  "medidas": "27 × 35 cm c/u"
+ },
+ {
   "id": "050527",
   "titulo": "Soleil",
   "carpeta": "obra/050527_Soleil",

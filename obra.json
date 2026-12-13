@@ -11737,6 +11737,49 @@
   ]
  },
  {
+  "id": "070808",
+  "titulo": "Backseat tune",
+  "carpeta": "obra/070808_BackseatTune",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "orange",
+   "blush"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "animo": [
+   "nostalgic"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "filmado"
+  ],
+  "destino": [
+   "exhibido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video con celular, con sonido",
+  "tecnica_en": "mobile phone video, with sound",
+  "tecnica_fr": "vidéo au téléphone portable, sonore",
+  "medidas": "144 × 176 px, 1 min 29 s",
+  "imagen": "original",
+  "sonido": true,
+  "exhibicion": [
+   "Mobileye, Uzice (Serbia), 2007"
+  ]
+ },
+ {
   "id": "070715h",
   "titulo": "Verdâtre",
   "carpeta": "obra/070715h_Verdâtre",

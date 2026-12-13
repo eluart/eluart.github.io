@@ -10554,7 +10554,7 @@
   "estilo": [
    "minimalistic"
   ],
-  "link": "https://rarible.com/token/0x60F80121C31A0d46B5279700f9DF786054aa5eE5:76701",
+  "link": "https://rarible.com/ethereum/items/0x60f80121c31a0d46b5279700f9df786054aa5ee5:76701",
   "edicion": "1"
  },
  {
@@ -10598,7 +10598,7 @@
   "estilo": [
    "minimalistic"
   ],
-  "link": "https://rarible.com/token/0x60F80121C31A0d46B5279700f9DF786054aa5eE5:72660",
+  "link": "https://rarible.com/ethereum/items/0x60f80121c31a0d46b5279700f9df786054aa5ee5:72660",
   "edicion": "1"
  },
  {
@@ -10641,7 +10641,7 @@
   "estilo": [
    "minimalistic"
   ],
-  "link": "https://rarible.com/token/0x60F80121C31A0d46B5279700f9DF786054aa5eE5:72648",
+  "link": "https://rarible.com/ethereum/items/0x60f80121c31a0d46b5279700f9df786054aa5ee5:72648",
   "edicion": "1"
  },
  {
@@ -11466,7 +11466,7 @@
   "medidas": "480 × 640 px",
   "imagen": "rescatada",
   "edicion": "1",
-  "link": "https://rarible.com/token/0x60F80121C31A0d46B5279700f9DF786054aa5eE5:72706"
+  "link": "https://rarible.com/ethereum/items/0x60f80121c31a0d46b5279700f9df786054aa5ee5:72706"
  },
  {
   "id": "060001a",
@@ -11522,7 +11522,8 @@
    "01.jpg"
   ],
   "ano": [
-   "2005"
+   "2005",
+   "2020"
   ],
   "color": [
    "yellow"
@@ -11554,7 +11555,7 @@
   "medidas": "252 × 279 px",
   "imagen": "rescatada",
   "edicion": "10",
-  "link": "https://rarible.com/token/0xd07dc4262BCDbf85190C01c996b4C06a461d2430:87926"
+  "link": "https://rarible.com/ethereum/items/0xd07dc4262bcdbf85190c01c996b4c06a461d2430:87926"
  },
  {
   "id": "050006",

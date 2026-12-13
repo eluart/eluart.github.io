@@ -12243,9 +12243,7 @@
   "carpeta": "obra/030001_MexiCo",
   "imagenes": [
    "01_instalacion.jpg",
-   "02_lata.jpg",
-   "03_detalle.jpg",
-   "04_espectador.jpg"
+   "02_lata.jpg"
   ],
   "ano": [
    "2003"
@@ -12288,6 +12286,9 @@
   ],
   "estilo": [
    "popesque"
+  ],
+  "sola": [
+   "04_espectador.jpg"
   ]
  }
 ]

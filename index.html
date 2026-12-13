@@ -219,7 +219,7 @@ function mostrarObras() {
   for (const o of elegidas) {
     const d = document.createElement('div');
     d.className = 'obra';
-    for (const im of o.imagenes) {
+    for (const im of o.imagenes.concat(o.sola || [])) { // «sola»: imágenes que solo aparecen cuando la obra está sola
       let i;
       if (im.endsWith('.glb')) { // objeto 3D: se gira con el mouse o el dedo (model-viewer, solo se carga si hace falta)
         if (!window.mvCargado) { window.mvCargado = 1; const sc = document.createElement('script'); sc.type = 'module'; sc.src = 'lib/model-viewer.min.js'; document.head.appendChild(sc); }
@@ -247,6 +247,7 @@ function mostrarObras() {
       // nunca más grande que su tamaño real (una imagen chica no se agranda)
       if (i.tagName === 'IMG') i.addEventListener('load', () => { i.style.maxHeight = i.naturalHeight + 'px'; });
       if (i.tagName === 'VIDEO') i.addEventListener('loadedmetadata', () => { i.style.maxHeight = i.videoHeight + 'px'; });
+      if ((o.sola || []).includes(im)) i.classList.add('solo-sola');
       d.appendChild(i);
     }
     // Ficha: título y año; debajo técnica, medidas, imagen; debajo el texto (texto.txt en la carpeta, si existe)

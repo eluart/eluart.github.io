@@ -89,5 +89,6 @@ Los valores se escriben con su clave (la primera palabra de cada lista en `index
 - `"link": "https://objkt.com/tokens/..."`: aparece "ver en objkt" (o el sitio que sea).
 - `"rescate": "2026"`: año en que se reformateó; solo aparece si no es 2026.
 - `"documento": "05_texto.pdf"` y `"documento_idioma": "fr"`: documento que acompañaba la obra.
-- `"proceso": ["p1.jpg", "p2.jpg"]`: imágenes de proceso, en miniatura bajo la ficha.
+- `"proceso": ["p1.jpg"]`: imágenes de proceso; aparecen bajo la ficha solo cuando la obra está sola.
+- `"sola": ["04.jpg"]`: imágenes de la obra que solo aparecen cuando la obra está sola (por ejemplo, alguien usándola).
 - Texto largo: `texto.es.txt`, `texto.en.txt`, `texto.fr.txt` dentro de la carpeta (o un solo `texto.txt`).

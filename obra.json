@@ -11587,14 +11587,18 @@
    "nostalgic"
   ],
   "destino": [
-   "perdido"
+   "perdido",
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "pintura",
   "tecnica_en": "painting",
   "tecnica_fr": "peinture",
   "medidas": "desconocidas",
-  "imagen": "original"
+  "imagen": "original",
+  "exhibicion": [
+   "Portes Ouvertes, École nationale supérieure des Beaux-Arts, París, 2005"
+  ]
  },
  {
   "id": "050005",
@@ -11669,14 +11673,18 @@
    "calm"
   ],
   "destino": [
-   "perdido"
+   "perdido",
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "60 × 80 cm",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "exhibicion": [
+   "Portes Ouvertes, École nationale supérieure des Beaux-Arts, París, 2005"
+  ]
  },
  {
   "id": "050003f",

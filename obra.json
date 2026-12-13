@@ -11566,6 +11566,139 @@
   ]
  },
  {
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "serie": "Jóvenes Creadores 2009-2010",
+  "estilo": [
+   "expressionistic"
+  ],
+  "id": "110002",
+  "titulo": "La biblioteca / Rectoría",
+  "carpeta": "obra/110002_LabibliotecaRectoria",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2010",
+   "2011"
+  ],
+  "color": [
+   "pink",
+   "magenta",
+   "blue"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "imagen": "original",
+  "medidas": "180 × 160 cm"
+ },
+ {
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "serie": "Jóvenes Creadores 2009-2010",
+  "estilo": [
+   "expressionistic"
+  ],
+  "id": "110001",
+  "titulo": "Loos",
+  "carpeta": "obra/110001_Loos",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2010",
+   "2011"
+  ],
+  "color": [
+   "lemon-lime",
+   "green"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "imagen": "original",
+  "medidas": "123 × 120 cm"
+ },
+ {
+  "id": "100826",
+  "titulo": "Tlacoquemécatl",
+  "carpeta": "obra/100826_Tlacoquemecatl",
+  "imagenes": [
+   "01_tlacoquemecatl.jpg"
+  ],
+  "ano": [
+   "2009",
+   "2010"
+  ],
+  "color": [
+   "blue",
+   "orange"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "prestado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "138 × 159 cm",
+  "imagen": "original",
+  "estilo": [
+   "expressionistic"
+  ],
+  "serie": "Jóvenes Creadores 2009-2010"
+ },
+ {
   "id": "100819",
   "titulo": "Shandy",
   "carpeta": "obra/100819_Shandy",
@@ -11606,6 +11739,93 @@
   "estilo": [
    "expressionistic"
   ]
+ },
+ {
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "animal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "serie": "Jóvenes Creadores 2009-2010",
+  "estilo": [
+   "expressionistic"
+  ],
+  "id": "100730",
+  "titulo": "Terraza con león",
+  "carpeta": "obra/100730_Leonenlaterraza",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2009",
+   "2010"
+  ],
+  "color": [
+   "yellow",
+   "orange"
+  ],
+  "animo": [
+   "nostalgic"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "imagen": "original",
+  "medidas": "40 × 30 cm"
+ },
+ {
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "serie": "Jóvenes Creadores 2009-2010",
+  "estilo": [
+   "expressionistic"
+  ],
+  "id": "100624",
+  "titulo": "Casa y jardín",
+  "carpeta": "obra/100624_Casayjardin",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2010"
+  ],
+  "color": [
+   "orange",
+   "lemon-lime"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "imagen": "original",
+  "medidas": "103,5 × 177 cm"
  },
  {
   "id": "100415",
@@ -11650,49 +11870,183 @@
   ],
   "estilo": [
    "richteriano"
-  ]
+  ],
+  "serie": "Jóvenes Creadores 2009-2010"
  },
  {
-  "id": "090001",
-  "titulo": "Tlacoquemécatl",
-  "carpeta": "obra/090001_Tlacoquemecatl",
-  "imagenes": [
-   "01_tlacoquemecatl.jpg"
-  ],
-  "ano": [
-   "2009"
-  ],
-  "color": [
-   "blue",
-   "orange"
-  ],
   "cualidad": [
    "pale"
-  ],
-  "animo": [
-   "calm"
   ],
   "motivo": [
    "architecture"
   ],
-  "formato": [
-   "horizontal"
-  ],
   "procedimiento": [
    "pintado"
-  ],
-  "destino": [
-   "prestado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "medidas": "138 × 159 cm",
-  "imagen": "original",
+  "serie": "Jóvenes Creadores 2009-2010",
   "estilo": [
    "expressionistic"
-  ]
+  ],
+  "id": "100413",
+  "titulo": "Sin título (Casa Pedregal)",
+  "carpeta": "obra/100413_CasaPedregal",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2010"
+  ],
+  "color": [
+   "blue"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "imagen": "original",
+  "medidas": "107 × 170 cm"
+ },
+ {
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "serie": "Jóvenes Creadores 2009-2010",
+  "estilo": [
+   "expressionistic"
+  ],
+  "id": "100003",
+  "titulo": "Tlacoquemécatl II (reflejo)",
+  "carpeta": "obra/100003_Tlacoquemecatlreflejo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2009",
+   "2010"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "imagen": "provisional",
+  "medidas": "60 × 80 cm"
+ },
+ {
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "serie": "Jóvenes Creadores 2009-2010",
+  "estilo": [
+   "expressionistic"
+  ],
+  "id": "100002",
+  "titulo": "Celosía triangular / Celosía fachada",
+  "carpeta": "obra/100002_Celosiafachada",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2009",
+   "2010"
+  ],
+  "color": [
+   "orange",
+   "yellow",
+   "blush"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "destino": [
+   "vendido"
+  ],
+  "imagen": "original",
+  "medidas": "126 × 200 cm"
+ },
+ {
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "serie": "Jóvenes Creadores 2009-2010",
+  "estilo": [
+   "expressionistic"
+  ],
+  "id": "100001",
+  "titulo": "Celosía fachada (chica)",
+  "carpeta": "obra/100001_Celosiafachadachica",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2009",
+   "2010"
+  ],
+  "color": [
+   "cyan",
+   "orange",
+   "yellow"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "destino": [
+   "incierto"
+  ],
+  "imagen": "provisional"
  },
  {
   "id": "080001",

@@ -27,5 +27,12 @@
    "02.jpg",
    "03.jpg"
   ]
+ },
+ {
+  "exposicion": "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008",
+  "carpeta": "exposiciones/2008_keskar",
+  "fotos": [
+   "01.jpg"
+  ]
  }
 ]

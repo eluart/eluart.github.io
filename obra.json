@@ -12707,14 +12707,17 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "díptico, 18 × 12 cm c/u"
+  "medidas": "díptico, 18 × 12 cm c/u",
+  "exhibicion": [
+   "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
+  ]
  },
  {
   "id": "070708g",
@@ -12907,14 +12910,17 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "100 × 25 cm"
+  "medidas": "100 × 25 cm",
+  "exhibicion": [
+   "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
+  ]
  },
  {
   "id": "070708a",
@@ -12986,14 +12992,17 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "21 × 18,5 cm"
+  "medidas": "21 × 18,5 cm",
+  "exhibicion": [
+   "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
+  ]
  },
  {
   "id": "070705a",
@@ -13024,14 +13033,17 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "exhibido"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "21 × 18,5 cm"
+  "medidas": "21 × 18,5 cm",
+  "exhibicion": [
+   "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
+  ]
  },
  {
   "id": "070703",
@@ -13717,6 +13729,135 @@
   "cualidad": [
    "muted"
   ]
+ },
+ {
+  "id": "070009",
+  "titulo": "Little Homer / Sans titre",
+  "carpeta": "obra/070009_LittleHomer",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "gray"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [
+   "cartoonesque",
+   "expressionistic"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "bored"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "30 × 24 cm",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "070008",
+  "titulo": "Dalton II / Sans titre (Dalton)",
+  "carpeta": "obra/070008_DaltonII",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "yellow",
+   "lemon-lime",
+   "orange"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [
+   "cartoonesque",
+   "expressionistic"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "acrílico y óleo sobre tela",
+  "tecnica_en": "acrylic and oil on canvas",
+  "tecnica_fr": "acrylique et huile sur toile",
+  "medidas": "116 × 89 cm",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "070007",
+  "titulo": "Dalton I / Caresser dans le sens du poil",
+  "carpeta": "obra/070007_DaltonI",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [
+   "cartoonesque",
+   "expressionistic"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "acrílico y óleo sobre tela",
+  "tecnica_en": "acrylic and oil on canvas",
+  "tecnica_fr": "acrylique et huile sur toile",
+  "medidas": "146 × 114 cm",
+  "imagen": "rescatada"
  },
  {
   "id": "070005",

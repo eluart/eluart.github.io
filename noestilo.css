@@ -4,7 +4,8 @@
 .ficha { width: 0; min-width: 100%; }
 #obras:not(.sola) .obra > img, #obras:not(.sola) .obra > video { height: var(--h); width: auto; max-width: calc(100vw - 32px); object-fit: contain; }
 .mini .ficha { display: none; }
-.proceso img { height: 3em; }
+#obras:not(.sola) .proceso { display: none; }
+.proceso img { display: block; margin-top: .5em; }
 #menus label { white-space: nowrap; margin-right: 1em; }
 .obra > model-viewer { width: var(--h); height: var(--h); }
 .sola .obra > model-viewer { width: 90vmin; height: 90vmin; }

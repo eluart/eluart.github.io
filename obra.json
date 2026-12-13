@@ -11771,7 +11771,7 @@
    "vertical"
   ],
   "destino": [
-   "desconocido"
+   "regalado"
   ],
   "imagen": "original",
   "medidas": "40 × 30 cm"
@@ -11951,48 +11951,6 @@
    "pale"
   ],
   "motivo": [
-   "architecture"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "estilo": [
-   "expressionistic"
-  ],
-  "id": "100003",
-  "titulo": "Tlacoquemécatl II (reflejo)",
-  "carpeta": "obra/100003_Tlacoquemecatlreflejo",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2010"
-  ],
-  "color": [
-   "orange",
-   "yellow"
-  ],
-  "animo": [
-   "nervous"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "destino": [
-   "desconocido"
-  ],
-  "imagen": "provisional",
-  "medidas": "60 × 80 cm"
- },
- {
-  "cualidad": [
-   "pale"
-  ],
-  "motivo": [
    "abstract"
   ],
   "procedimiento": [
@@ -12030,48 +11988,6 @@
   ],
   "imagen": "original",
   "medidas": "126 × 200 cm"
- },
- {
-  "cualidad": [
-   "pale"
-  ],
-  "motivo": [
-   "abstract"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "estilo": [
-   "expressionistic"
-  ],
-  "id": "100001",
-  "titulo": "Celosía fachada (chica)",
-  "carpeta": "obra/100001_Celosiafachadachica",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2010"
-  ],
-  "color": [
-   "cyan",
-   "orange",
-   "yellow"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "formato": [
-   "horizontal"
-  ],
-  "destino": [
-   "incierto"
-  ],
-  "imagen": "provisional"
  },
  {
   "id": "090223",

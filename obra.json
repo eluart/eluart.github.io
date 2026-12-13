@@ -11728,6 +11728,64 @@
   ]
  },
  {
+  "id": "030002",
+  "titulo": "Mesa redonda",
+  "carpeta": "obra/030002_MesaRedonda",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "proceso": [
+   "p00.jpg",
+   "p01.jpg",
+   "p02.jpg",
+   "p03.jpg",
+   "p04.jpg",
+   "p05.jpg",
+   "p06.jpg",
+   "p07.jpg",
+   "p08.jpg",
+   "p09.jpg",
+   "p10.jpg",
+   "p11.jpg"
+  ],
+  "ano": [
+   "2003"
+  ],
+  "color": [
+   "green",
+   "orange"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "still life",
+   "genre scene"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "dibujado",
+   "construido"
+  ],
+  "destino": [
+   "exhibido"
+  ],
+  "rescate": "2026",
+  "tecnica": "dibujo interactivo a cuatro manos: lápiz sobre papel e impresión láser, cuerda, muñequeras de hule y metal, mesa redonda",
+  "tecnica_en": "interactive four-hand drawing: pencil on paper and laser print, rope, rubber and metal wristbands, round table",
+  "tecnica_fr": "dessin interactif à quatre mains : crayon sur papier et impression laser, corde, bracelets en caoutchouc et métal, table ronde",
+  "medidas": "hojas de 29,7 × 21 cm",
+  "imagen": "rescatada",
+  "exhibicion": [
+   "École d'Arts de Rueil-Malmaison, 2003"
+  ]
+ },
+ {
   "id": "030001",
   "titulo": "Mexi Co. (Portrait sentimental)",
   "carpeta": "obra/030001_MexiCo",

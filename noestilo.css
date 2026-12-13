@@ -1,1 +1,7 @@
-
+/* noestilo.css: solo lo que hace funcionar el cruce. El tamaño lo decide cuántas obras salen. */
+#obras { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+.obra { width: min-content; }
+.ficha { width: 0; min-width: 100%; }
+#obras:not(.sola) .obra > img, #obras:not(.sola) .obra > video { height: var(--h); width: auto; max-width: calc(100vw - 32px); object-fit: contain; }
+.mini .ficha { display: none; }
+.proceso img { height: 3em; }

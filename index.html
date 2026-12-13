@@ -194,6 +194,19 @@ function sonar(v) {
   document.querySelectorAll('.obra video').forEach(x => { if (x !== v) x.muted = true; });
   v.muted = false; v.play().catch(() => { v.muted = true; });
 }
+// El cruce decide el tamaño: una obra sola se ve a tamaño real; varias se reparten la pantalla.
+// Alto de cada obra = raíz de (área de pantalla / número de obras). Abajo de 150 px la ficha se esconde.
+let cuantas = 0;
+function medir(n) {
+  if (n !== undefined) cuantas = n;
+  const caja = document.getElementById('obras');
+  const h = Math.max(60, Math.floor(0.8 * Math.sqrt(innerWidth * innerHeight / Math.max(cuantas, 1))));
+  caja.style.setProperty('--h', h + 'px');
+  caja.classList.toggle('sola', cuantas === 1);
+  caja.classList.toggle('mini', cuantas > 1 && h < 150);
+}
+addEventListener('resize', () => medir());
+
 function mostrarObras() {
   apagar();
   const caja = document.getElementById('obras');
@@ -201,6 +214,7 @@ function mostrarObras() {
   if (!OBRAS || !CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús (o catálogo aún sin llegar)
   const elegidas = OBRAS.filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
   elegidas.sort((x, y) => y.id.localeCompare(x.id)); // por fecha: de la más nueva a la más antigua (el número es AAMMDD)
+  medir(elegidas.length);
   for (const o of elegidas) {
     const d = document.createElement('div');
     d.className = 'obra';

@@ -244,6 +244,9 @@ function mostrarObras() {
         i.alt = o.titulo;
         i.loading = 'lazy';
       }
+      // nunca más grande que su tamaño real (una imagen chica no se agranda)
+      if (i.tagName === 'IMG') i.addEventListener('load', () => { i.style.maxHeight = i.naturalHeight + 'px'; });
+      if (i.tagName === 'VIDEO') i.addEventListener('loadedmetadata', () => { i.style.maxHeight = i.videoHeight + 'px'; });
       d.appendChild(i);
     }
     // Ficha: título y año; debajo técnica, medidas, imagen; debajo el texto (texto.txt en la carpeta, si existe)

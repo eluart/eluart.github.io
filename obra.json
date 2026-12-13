@@ -11737,6 +11737,51 @@
   ]
  },
  {
+  "id": "071214",
+  "titulo": "Big Homer",
+  "carpeta": "obra/071214_BigHomer",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "sola": [
+   "02_taller.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "glossy"
+  ],
+  "estilo": [
+   "cartoonesque"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "bored"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "46 × 38 cm",
+  "imagen": "provisional"
+ },
+ {
   "id": "070808c",
   "titulo": "Girl's dream",
   "carpeta": "obra/070808c_GirlsDream",
@@ -12883,7 +12928,7 @@
  },
  {
   "id": "070708b",
-  "titulo": "Café naranja",
+  "titulo": "Sans titre / Café naranja",
   "carpeta": "obra/070708b_Cafénaranja",
   "imagenes": [
    "01.jpg"
@@ -12917,7 +12962,7 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "100 × 25 cm",
+  "medidas": "100 × 30 cm",
   "exhibicion": [
    "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
   ]
@@ -13086,7 +13131,7 @@
  {
   "id": "070213a5",
   "titulo": "Sin título (voda)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a5_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13134,7 +13179,7 @@
  {
   "id": "070213a15",
   "titulo": "Sin título (carrusel)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a15_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13178,7 +13223,7 @@
  {
   "id": "070213a14",
   "titulo": "Sin título (remaches)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a14_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13220,7 +13265,7 @@
  {
   "id": "070213a13",
   "titulo": "Sin título (cables)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a13_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13263,7 +13308,7 @@
  {
   "id": "070213a12",
   "titulo": "Sin título (franjas)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a12_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13307,7 +13352,7 @@
  {
   "id": "070213a11",
   "titulo": "Sin título (grava)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a11_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13349,7 +13394,7 @@
  {
   "id": "070213a10",
   "titulo": "Sin título (madera)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a10_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13391,7 +13436,7 @@
  {
   "id": "070213a09",
   "titulo": "Sin título (línea)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a09_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13434,7 +13479,7 @@
  {
   "id": "070213a08",
   "titulo": "Sin título (tela verde)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a08_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13476,7 +13521,7 @@
  {
   "id": "070213a07",
   "titulo": "Sin título (casas)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a07_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13520,7 +13565,7 @@
  {
   "id": "070213a06",
   "titulo": "Sin título (piedra)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a06_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13563,7 +13608,7 @@
  {
   "id": "070213a05",
   "titulo": "Sin título (ladera)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a05_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13606,7 +13651,7 @@
  {
   "id": "070213a03",
   "titulo": "Sin título (anuncios)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a03_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13649,7 +13694,7 @@
  {
   "id": "070213a02",
   "titulo": "Sin título (naranja)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a02_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13691,7 +13736,7 @@
  {
   "id": "070213a01",
   "titulo": "Sin título (muro)",
-  "serie": "Breakpoints",
+  "serie": "Panoramas / Breakpoints",
   "carpeta": "obra/070213a01_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -13747,8 +13792,7 @@
    "muted"
   ],
   "estilo": [
-   "cartoonesque",
-   "expressionistic"
+   "cartoonesque"
   ],
   "motivo": [
    "figure"

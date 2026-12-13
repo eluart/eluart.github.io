@@ -70,10 +70,12 @@ const CATEGORIAS = [
     ['regalado','regalado','given away','offert'], ['prestado','prestado','on loan','prêté'], ['perdido','perdido','lost','perdu'],
     ['destruido','destruido','destroyed','détruit'], ['desconocido','desconocido','unknown','inconnu'], ['incierto','incierto','uncertain','incertain'],
     ['exhibido','exhibido','exhibited','exposé'], ['publicado','publicado','published','publié'] ] },
+  // Exposición: los valores salen de las fichas (campo exhibicion) al cargar obra.json, de la más nueva a la más vieja.
+  { k: 'exposicion', n: { es: 'exposición', en: 'exhibition', fr: 'exposition' }, v: [] },
 ];
 
 // Orden de cada categoría según su naturaleza
-const ORDEN_CATEGORIAS = ['color', 'ano', 'procedimiento', 'formato', 'estilo', 'cualidad', 'motivo', 'animo', 'destino'];
+const ORDEN_CATEGORIAS = ['color', 'ano', 'procedimiento', 'formato', 'estilo', 'cualidad', 'motivo', 'animo', 'destino', 'exposicion'];
 const ORDEN_VALORES = {
   color: ['white','gray','black','blue','cyan','green','lemon-lime','yellow','orange','red','magenta','pink','blush'], // neutros y espectro
   cualidad: ['bright','dark','pale','muted','glossy','matte','rough','smooth'],                                       // pares opuestos
@@ -278,7 +280,15 @@ function mostrarObras() {
     if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
     if (o.exhibicion && o.exhibicion.length) {
       const lx = document.createElement('p');
-      lx.textContent = T.expo + ' ' + [].concat(o.exhibicion).map(e => trad(e, lang)).join(' · ');
+      lx.append(T.expo + ' ');
+      [].concat(o.exhibicion).forEach((e, i) => {
+        if (i) lx.append(' · ');
+        const a = document.createElement('a'); // la exposición es un cruce: muestra todas las obras que estuvieron ahí
+        a.href = '?' + new URLSearchParams(Object.assign(lang !== 'es' ? { lang } : {}, { exposicion: e }));
+        a.textContent = trad(e, lang);
+        a.addEventListener('click', ev => { ev.preventDefault(); for (const k in estado) delete estado[k]; estado.exposicion = e; escribirDireccion(); dibujar(); scrollTo(0, 0); });
+        lx.appendChild(a);
+      });
       f.appendChild(lx);
     }
     if (o.documento) {
@@ -322,7 +332,7 @@ function mostrarObras() {
 leerDireccion();
 dibujar();
 // Orden de los valores: del más común al más raro (cuántas obras tiene cada uno). Color y año guardan su orden propio.
-const ORDEN_FIJO = ['color', 'ano'];
+const ORDEN_FIJO = ['color', 'ano', 'exposicion'];
 function ordenarPorObras() {
   for (const c of CATEGORIAS) {
     if (ORDEN_FIJO.includes(c.k)) continue;
@@ -331,7 +341,16 @@ function ordenarPorObras() {
   }
   ALFABETICAS.length = 0;
 }
-fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; ordenarPorObras(); dibujar(); });
+// Exposiciones: cada línea de «exhibicion» es un valor del menú; la etiqueta es el nombre corto y el año.
+function armarExposiciones() {
+  const c = CATEGORIAS.find(c => c.k === 'exposicion');
+  const ano = e => (e.match(/(\d{4})\s*$/) || [, '0'])[1];
+  const corto = e => e.split(',')[0].replace(/[«»]/g, '') + (ano(e) !== '0' ? ', ' + ano(e) : '');
+  const todas = new Set();
+  for (const o of OBRAS) { o.exposicion = [].concat(o.exhibicion || []); o.exposicion.forEach(e => todas.add(e)); }
+  c.v = [...todas].sort((a, b) => ano(b) - ano(a) || a.localeCompare(b)).map(e => [e, corto(e), trad(corto(e), 'en'), trad(corto(e), 'fr')]);
+}
+fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarExposiciones(); ordenarPorObras(); leerDireccion(); dibujar(); });
 </script>
 </body>
 </html>

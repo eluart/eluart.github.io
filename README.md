@@ -61,6 +61,7 @@ Los valores se escriben con su clave (la primera palabra de cada lista en `index
 - `cualidad`: bright, dark, pale, muted, glossy, matte, rough, smooth
 - `motivo`: landscape, panorama, figure, portrait, still life, interior, genre scene, architecture, animal, abstract
 - `animo`: happy, sad, calm, nervous, bored, nostalgic
+- `exposicion`: no se escribe; el menú se arma solo con las líneas de `exhibicion` de cada ficha (de la más nueva a la más vieja). Escribe cada expo siempre igual: nombre, lugar, ciudad, año.
 - `destino`: sin destino, exhibido, publicado, vendido, regalado, prestado, perdido, destruido, incierto, desconocido
 
 ## Reglas del catálogo
@@ -85,7 +86,7 @@ Los valores se escriben con su clave (la primera palabra de cada lista en `index
 - `"imagen": "original"` (o `rescatada` si se sacó de una captura, `provisional` si falta la buena).
 - `"edicion": "6"`: aparece "edición de 6"; `"1"` aparece "pieza única".
 - `"sonido": true`: obra que suena (el mp4 debe traer audio). Revisa que el audio sea real: algunos mp4 traen pista vacía.
-- `"exhibicion": ["Diploma ENSBA, París, 2007"]`: aparece "exhibida en …".
+- `"exhibicion": ["Diploma ENSBA, París, 2007"]`: aparece "exhibida en …"; al tocarla se ven todas las obras de esa exposición.
 - `"link": "https://objkt.com/tokens/..."`: aparece "ver en objkt" (o el sitio que sea).
 - `"rescate": "2026"`: año en que se reformateó; solo aparece si no es 2026.
 - `"documento": "05_texto.pdf"` y `"documento_idioma": "fr"`: documento que acompañaba la obra.

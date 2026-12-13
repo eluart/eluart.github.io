@@ -11960,48 +11960,6 @@
   "imagen": "rescatada"
  },
  {
-  "id": "060015",
-  "titulo": "Twin peaks",
-  "carpeta": "obra/060015_TwinPeaks",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2006"
-  ],
-  "color": [
-   "orange"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "landscape"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "exhibido",
-   "vendido"
-  ],
-  "formato": [
-   "panoramic"
-  ],
-  "rescate": "2026",
-  "tecnica": "díptico, óleo sobre tela",
-  "tecnica_en": "diptych, oil on canvas",
-  "tecnica_fr": "diptyque, huile sur toile",
-  "medidas": "desconocidas",
-  "imagen": "rescatada",
-  "exhibicion": [
-   "concurso de pintura en Francia (posiblemente el Salon de Vitry), 2006"
-  ]
- },
- {
   "id": "060014",
   "titulo": "Sans titre",
   "carpeta": "obra/060014_Sanstitre",

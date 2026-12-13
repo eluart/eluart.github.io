@@ -93,7 +93,7 @@ for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String
 const TEXTOS = {
   es: { firma: 'reformateando desde 2026', rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? 'pieza única' : n === 'abierta' ? 'edición abierta' : 'edición de ' + n, proc: 'proceso', sonido: 'sonido', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
   en: { firma: 'reformatting since 2026', rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', ed: n => n === '1' ? 'unique piece' : n === 'abierta' ? 'open edition' : 'edition of ' + n, proc: 'process', sonido: 'sound', expo: 'exhibited at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { firma: 'reformatage depuis 2026', rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? 'pièce unique' : n === 'abierta' ? 'édition ouverte' : 'édition de ' + n, proc: 'processus', sonido: 'son', expo: 'exposée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  fr: { firma: 'reformatage depuis 2026', rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? 'pièce unique' : n === 'abierta' ? 'édition ouverte' : 'édition de ' + n, proc: 'processus', sonido: 'son', expo: 'exposition :', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -102,6 +102,21 @@ const PALABRAS = {
   'rescatada': { en: 'rescued', fr: 'sauvée' },
   'provisional': { en: 'provisional', fr: 'provisoire' },
 };
+// Frases de exhibiciones y medidas que se escriben en español en obra.json (nombres propios no se traducen).
+const FRASES = {
+  en: [['París','Paris'],['Nueva York','New York'],['Galería','Gallery'],['CDMX','Mexico City'],['(Serbia)','(Serbia)'],
+       ['performance colectivo de','collective performance by'],['Tercer Encuentro de Jóvenes Creadores','Third Meeting of Young Creators'],
+       ['Casa de la Cultura de Morelia','Casa de la Cultura, Morelia'],['Diploma ENSBA','ENSBA diploma show'],['hojas de','sheets,'],['desconocidas','unknown']],
+  fr: [['París','Paris'],['Nueva York','New York'],['Galería','Galerie'],['CDMX','Mexico'],['(Serbia)','(Serbie)'],
+       ['performance colectivo de','performance collective de'],['Tercer Encuentro de Jóvenes Creadores','Troisième Rencontre des Jeunes Créateurs'],
+       ['Casa de la Cultura de Morelia','Casa de la Cultura, Morelia'],['Diploma ENSBA','Diplôme ENSBA'],['hojas de','feuilles de'],['desconocidas','inconnues']],
+};
+function trad(t, lang) {
+  if (lang === 'es' || !t) return t;
+  for (const [a, b] of FRASES[lang]) t = t.split(a).join(b);
+  if (lang === 'en') t = t.replace(/(\d),(\d)/g, '$1.$2'); // 29,7 cm → 29.7 cm
+  return t;
+}
 const COL = { es: 1, en: 2, fr: 3 };
 
 // Fondos: los mismos colores de los cajones en Figma.
@@ -259,11 +274,11 @@ function mostrarObras() {
     f.appendChild(l1);
     const pal = w => (lang !== 'es' && PALABRAS[w] && PALABRAS[w][lang]) || w;
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;
-    const datos = [tec, o.medidas && pal(o.medidas), o.imagen && T.imagen + ' ' + pal(o.imagen), o.edicion && T.ed(o.edicion)].filter(Boolean);
+    const datos = [tec, o.medidas && trad(o.medidas, lang), o.imagen && (lang === 'en' ? pal(o.imagen) + ' image' : T.imagen + ' ' + pal(o.imagen)), o.edicion && T.ed(o.edicion)].filter(Boolean);
     if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
     if (o.exhibicion && o.exhibicion.length) {
       const lx = document.createElement('p');
-      lx.textContent = T.expo + ' ' + [].concat(o.exhibicion).join(' · ');
+      lx.textContent = T.expo + ' ' + [].concat(o.exhibicion).map(e => trad(e, lang)).join(' · ');
       f.appendChild(lx);
     }
     if (o.documento) {

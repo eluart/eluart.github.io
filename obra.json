@@ -11947,15 +11947,15 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "formato": [
    "square"
   ],
   "rescate": "2026",
-  "tecnica": "pintura",
-  "tecnica_en": "painting",
-  "tecnica_fr": "peinture",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
   "medidas": "desconocidas",
   "imagen": "rescatada"
  },
@@ -11985,17 +11985,21 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "exhibido",
+   "vendido"
   ],
   "formato": [
    "panoramic"
   ],
   "rescate": "2026",
-  "tecnica": "pintura",
-  "tecnica_en": "painting",
-  "tecnica_fr": "peinture",
+  "tecnica": "díptico, óleo sobre tela",
+  "tecnica_en": "diptych, oil on canvas",
+  "tecnica_fr": "diptyque, huile sur toile",
   "medidas": "desconocidas",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "exhibicion": [
+   "concurso de pintura en Francia (posiblemente el Salon de Vitry), 2006"
+  ]
  },
  {
   "id": "060014",
@@ -12029,7 +12033,7 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "rescate": "2026",
   "medidas": "43,5 × 169 cm",
@@ -12067,7 +12071,7 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "formato": [
    "vertical"
@@ -12109,7 +12113,7 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "rescate": "2026",
   "medidas": "81 × 116 cm",
@@ -12147,7 +12151,7 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "formato": [
    "horizontal"
@@ -12186,7 +12190,7 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "formato": [
    "vertical"
@@ -12224,7 +12228,7 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "formato": [
    "vertical"
@@ -12271,7 +12275,7 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "rescate": "2026",
   "medidas": "50 × 150 cm",
@@ -12313,7 +12317,7 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "rescate": "2026",
   "medidas": "76 × 76 cm",
@@ -12353,7 +12357,7 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "formato": [
    "horizontal"
@@ -12395,7 +12399,7 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "perdido"
   ],
   "rescate": "2026",
   "medidas": "50 × 100 cm",
@@ -12437,7 +12441,7 @@
   ],
   "destino": [
    "exhibido",
-   "desconocido"
+   "perdido"
   ],
   "rescate": "2026",
   "medidas": "91 × 120 cm",

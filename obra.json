@@ -11875,6 +11875,129 @@
   ]
  },
  {
+  "id": "060921",
+  "titulo": "Rock n roll",
+  "carpeta": "obra/060921_RockNRoll",
+  "imagenes": [
+   "01.gif"
+  ],
+  "sola": [
+   "02.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "black",
+   "white"
+  ],
+  "cualidad": [
+   "matte"
+  ],
+  "animo": [
+   "happy"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "dibujado",
+   "animado"
+  ],
+  "destino": [
+   "exhibido",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "acción-dibujo, gis sobre pizarrón",
+  "tecnica_en": "action-drawing, chalk on blackboard",
+  "tecnica_fr": "action-dessin, craie sur tableau noir",
+  "imagen": "rescatada",
+  "exhibicion": [
+   "L'école de Stéphanie, performance colectivo de Claude Closky, La Force de l'art, Grand Palais, París, 2006"
+  ]
+ },
+ {
+  "id": "060016",
+  "titulo": "Fractal",
+  "carpeta": "obra/060016_Fractal",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "green",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "formato": [
+   "square"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura",
+  "tecnica_en": "painting",
+  "tecnica_fr": "peinture",
+  "medidas": "desconocidas",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "060015",
+  "titulo": "Twin peaks",
+  "carpeta": "obra/060015_TwinPeaks",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura",
+  "tecnica_en": "painting",
+  "tecnica_fr": "peinture",
+  "medidas": "desconocidas",
+  "imagen": "rescatada"
+ },
+ {
   "id": "060014",
   "titulo": "Sans titre",
   "carpeta": "obra/060014_Sanstitre",
@@ -11919,6 +12042,44 @@
   ]
  },
  {
+  "id": "060013",
+  "titulo": "Hojas de palma",
+  "carpeta": "obra/060013_HojasDePalma",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "green"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "85 × 60 cm",
+  "imagen": "rescatada"
+ },
+ {
   "id": "060012",
   "titulo": "Sin título (horizontes y hojas de palma)",
   "carpeta": "obra/060012_Sintitulopalmas",
@@ -11958,6 +12119,124 @@
   "tecnica_fr": "huile sur toile",
   "estilo": [
    "popesque"
+  ]
+ },
+ {
+  "id": "060011",
+  "titulo": "Turbulence",
+  "carpeta": "obra/060011_Turbulence",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "cyan"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "36 × 46 cm",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "060010",
+  "titulo": "Sin título (superficie)",
+  "carpeta": "obra/060010_SinTituloSuperficie",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "black",
+   "gray"
+  ],
+  "cualidad": [
+   "dark"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "35 × 27 cm",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "060009",
+  "titulo": "Rain-bow",
+  "carpeta": "obra/060009_RainBow",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "cyan"
+  ],
+  "cualidad": [
+   "dark"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "70 × 55 cm",
+  "imagen": "rescatada",
+  "sola": [
+   "02.jpg"
   ]
  },
  {
@@ -12045,6 +12324,46 @@
   "estilo": [
    "richteriano"
   ]
+ },
+ {
+  "id": "060006",
+  "titulo": "En vert et noir",
+  "carpeta": "obra/060006_EnVertEtNoir",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "lemon-lime",
+   "green"
+  ],
+  "cualidad": [
+   "dark",
+   "muted"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "50 × 100 cm",
+  "imagen": "rescatada"
  },
  {
   "id": "060005",
@@ -12216,6 +12535,403 @@
   "imagen": "rescatada",
   "edicion": "1",
   "link": "https://rarible.com/ethereum/items/0x60f80121c31a0d46b5279700f9df786054aa5ee5:72706"
+ },
+ {
+  "id": "060001j",
+  "titulo": "Sin título",
+  "carpeta": "obra/060001_ParisDakar",
+  "imagenes": [
+   "10.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "cyan",
+   "blue"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "imagen": "rescatada",
+  "serie": "Paris Dakar",
+  "destino": [
+   "exhibido",
+   "perdido"
+  ],
+  "exhibicion": [
+   "C'est à côté, MAC VAL, 2006"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "35 × 27 cm"
+ },
+ {
+  "id": "060001i",
+  "titulo": "Sin título",
+  "carpeta": "obra/060001_ParisDakar",
+  "imagenes": [
+   "09.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "lemon-lime",
+   "yellow"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "imagen": "rescatada",
+  "serie": "Paris Dakar",
+  "destino": [
+   "exhibido",
+   "perdido"
+  ],
+  "exhibicion": [
+   "C'est à côté, MAC VAL, 2006"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "35 × 27 cm"
+ },
+ {
+  "id": "060001h",
+  "titulo": "Sin título",
+  "carpeta": "obra/060001_ParisDakar",
+  "imagenes": [
+   "08.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "blue",
+   "cyan"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "imagen": "rescatada",
+  "serie": "Paris Dakar",
+  "destino": [
+   "exhibido",
+   "perdido"
+  ],
+  "exhibicion": [
+   "C'est à côté, MAC VAL, 2006"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "35 × 27 cm"
+ },
+ {
+  "id": "060001g",
+  "titulo": "Sin título",
+  "carpeta": "obra/060001_ParisDakar",
+  "imagenes": [
+   "07.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "blue",
+   "green",
+   "magenta"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "imagen": "rescatada",
+  "serie": "Paris Dakar",
+  "destino": [
+   "exhibido",
+   "perdido"
+  ],
+  "exhibicion": [
+   "C'est à côté, MAC VAL, 2006"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "27 × 35 cm"
+ },
+ {
+  "id": "060001f",
+  "titulo": "Sin título",
+  "carpeta": "obra/060001_ParisDakar",
+  "imagenes": [
+   "06.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "yellow",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "imagen": "rescatada",
+  "serie": "Paris Dakar",
+  "destino": [
+   "exhibido",
+   "perdido"
+  ],
+  "exhibicion": [
+   "C'est à côté, MAC VAL, 2006"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "27 × 35 cm"
+ },
+ {
+  "id": "060001e",
+  "titulo": "Sin título",
+  "carpeta": "obra/060001_ParisDakar",
+  "imagenes": [
+   "05.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "blue",
+   "cyan"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "imagen": "rescatada",
+  "serie": "Paris Dakar",
+  "destino": [
+   "exhibido",
+   "perdido"
+  ],
+  "exhibicion": [
+   "C'est à côté, MAC VAL, 2006"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "27 × 35 cm"
+ },
+ {
+  "id": "060001d",
+  "titulo": "Sin título",
+  "carpeta": "obra/060001_ParisDakar",
+  "imagenes": [
+   "04.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "yellow",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "imagen": "rescatada",
+  "serie": "Paris Dakar",
+  "destino": [
+   "exhibido",
+   "perdido"
+  ],
+  "exhibicion": [
+   "C'est à côté, MAC VAL, 2006"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "27 × 35 cm"
+ },
+ {
+  "id": "060001c",
+  "titulo": "Sin título",
+  "carpeta": "obra/060001_ParisDakar",
+  "imagenes": [
+   "03.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "green",
+   "blue"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "imagen": "rescatada",
+  "serie": "Paris Dakar",
+  "destino": [
+   "exhibido",
+   "perdido"
+  ],
+  "exhibicion": [
+   "C'est à côté, MAC VAL, 2006"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "27 × 35 cm"
+ },
+ {
+  "id": "060001b",
+  "titulo": "Sin título",
+  "carpeta": "obra/060001_ParisDakar",
+  "imagenes": [
+   "02.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "yellow",
+   "orange"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "imagen": "rescatada",
+  "serie": "Paris Dakar",
+  "destino": [
+   "exhibido",
+   "perdido"
+  ],
+  "exhibicion": [
+   "C'est à côté, MAC VAL, 2006"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "27 × 35 cm"
  },
  {
   "id": "060001a",

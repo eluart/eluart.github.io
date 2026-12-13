@@ -192,6 +192,7 @@ document.querySelectorAll('#idiomas a').forEach(a => a.addEventListener('click',
 
 // Las obras viven en obra.json: cada una dice su carpeta, sus imágenes y sus valores por categoría.
 let OBRAS = null; // null hasta que llega obra.json
+let SALAS = []; // fotos de sala por exposición (exposiciones.json)
 
 // Los valores que no darían obra se apagan (gris, no se pueden elegir).
 function apagar() {
@@ -230,6 +231,18 @@ function mostrarObras() {
   const caja = document.getElementById('obras');
   caja.innerHTML = '';
   if (!OBRAS || !CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús (o catálogo aún sin llegar)
+  // Exposición sola en el cruce: se ven las fotos de sala (la exposición como sucedió), no las obras sueltas.
+  const sala = SALAS.find(x => x.exposicion === estado.exposicion);
+  if (sala && Object.keys(estado).length === 1) {
+    medir(sala.fotos.length);
+    for (const f of sala.fotos) {
+      const d = document.createElement('div'); d.className = 'obra';
+      const i = document.createElement('img'); i.src = sala.carpeta + '/' + f; i.alt = estado.exposicion; i.loading = 'lazy';
+      i.addEventListener('load', () => { i.style.maxHeight = i.naturalHeight + 'px'; });
+      d.appendChild(i); caja.appendChild(d);
+    }
+    return;
+  }
   const elegidas = OBRAS.filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
   elegidas.sort((x, y) => y.id.localeCompare(x.id)); // por fecha: de la más nueva a la más antigua (el número es AAMMDD)
   medir(elegidas.length);
@@ -342,6 +355,7 @@ function armarExposiciones() {
   for (const o of OBRAS) { o.exposicion = [].concat(o.exhibicion || []); o.exposicion.forEach(e => todas.add(e)); }
   c.v = [...todas].sort((a, b) => ano(b) - ano(a) || a.localeCompare(b)).map(e => [e, corto(e), trad(corto(e), 'en'), trad(corto(e), 'fr')]);
 }
+fetch('exposiciones.json', { cache: 'no-store' }).then(r => r.json()).then(j => { SALAS = j; if (OBRAS) mostrarObras(); }).catch(() => {});
 fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarExposiciones(); ordenarPorObras(); leerDireccion(); dibujar(); });
 </script>
 </body>

@@ -8,3 +8,5 @@
 #menus label { white-space: nowrap; margin-right: 1em; }
 .obra > model-viewer { width: var(--h); height: var(--h); }
 .sola .obra > model-viewer { width: 90vmin; height: 90vmin; }
+#idiomas, #menus, #obras { margin-bottom: 1em; }
+#cruce { margin-bottom: .5em; }

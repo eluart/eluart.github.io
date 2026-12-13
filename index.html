@@ -170,6 +170,10 @@ function dibujar() {
     etiqueta.appendChild(s);
     menus.appendChild(etiqueta);
   }
+  // Paint it (2005): fuera del cruce y del tiempo, siempre en el menú
+  const pi = document.createElement('a');
+  pi.href = 'obra/051222_PaintIt/'; pi.textContent = 'paint it'; pi.id = 'paintit';
+  menus.appendChild(pi);
   mostrarCruce();
 }
 
@@ -268,6 +272,10 @@ function mostrarObras() {
           i.addEventListener('mouseleave', () => { i.muted = true; });
           i.addEventListener('click', () => { if (i.muted) sonar(i); else i.muted = true; });
         }
+      } else if (im.endsWith('.html')) { // obra web: vive dentro de su propia página
+        i = document.createElement('iframe');
+        i.src = o.carpeta + '/' + im;
+        i.title = o.titulo; i.loading = 'lazy';
       } else {
         i = document.createElement('img');
         i.src = o.carpeta + '/' + im;

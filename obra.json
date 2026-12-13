@@ -15121,6 +15121,61 @@
   "tecnica_fr": "installation : dix huiles sur toile accrochées en relation avec des œuvres de la collection du MAC VAL"
  },
  {
+  "id": "051222",
+  "titulo": "Paint it",
+  "carpeta": "obra/051222_PaintIt",
+  "imagenes": [
+   "index.html"
+  ],
+  "ano": [
+   "2005"
+  ],
+  "color": [
+   "black",
+   "blue",
+   "cyan",
+   "gray",
+   "green",
+   "lemon-lime",
+   "magenta",
+   "orange",
+   "pink",
+   "red",
+   "white",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "sad"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "programado",
+   "encontrado",
+   "sonorizado"
+  ],
+  "destino": [
+   "exhibido"
+  ],
+  "rescate": "2026",
+  "tecnica": "obra web: 216 páginas, una por color de la paleta web; en cada una suena una versión distinta de «Paint it black» (fragmentos de 30 s)",
+  "tecnica_en": "web work: 216 pages, one per web-safe colour; each plays a different version of “Paint it black” (30 s excerpts)",
+  "tecnica_fr": "œuvre web : 216 pages, une par couleur de la palette web ; chacune joue une version différente de « Paint it black » (extraits de 30 s)",
+  "imagen": "original",
+  "sonido": true,
+  "exhibicion": [
+   "Bredi-Breda, Le Plateau, Frac Île-de-France, París, 2005"
+  ]
+ },
+ {
   "id": "050527",
   "titulo": "Soleil",
   "carpeta": "obra/050527_Soleil",

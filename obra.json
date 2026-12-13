@@ -11737,6 +11737,820 @@
   ]
  },
  {
+  "id": "070715h",
+  "titulo": "Verdâtre",
+  "carpeta": "obra/070715h_Verdâtre",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "blue",
+   "cyan"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070715g",
+  "titulo": "Vallarta",
+  "carpeta": "obra/070715g_Vallarta",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "orange",
+   "red"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070715f",
+  "titulo": "Salvation Army",
+  "carpeta": "obra/070715f_SalvationArmy",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "blush",
+   "blue"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070715e",
+  "titulo": "Rastaquère",
+  "carpeta": "obra/070715e_Rastaquère",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "yellow",
+   "lemon-lime",
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070715d",
+  "titulo": "Orange marron",
+  "carpeta": "obra/070715d_Orangemarron",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070715c",
+  "titulo": "Lost",
+  "carpeta": "obra/070715c_Lost",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "rescatada",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070715b",
+  "titulo": "Jaunâtre",
+  "carpeta": "obra/070715b_Jaunâtre",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "yellow",
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070715a",
+  "titulo": "Gospel",
+  "carpeta": "obra/070715a_Gospel",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "blue",
+   "green"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070713b",
+  "titulo": "Valparaíso",
+  "carpeta": "obra/070713b_Valparaíso",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "cyan",
+   "green"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070713a",
+  "titulo": "Edén",
+  "carpeta": "obra/070713a_Edén",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "yellow",
+   "blush"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070709f",
+  "titulo": "Púrpura",
+  "carpeta": "obra/070709f_Púrpura",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "cyan",
+   "blue"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070709e",
+  "titulo": "Crimson King",
+  "carpeta": "obra/070709e_CrimsonKing",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "yellow",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070709d",
+  "titulo": "Cancún",
+  "carpeta": "obra/070709d_Cancún",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "cyan"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070709c",
+  "titulo": "Braun Sugar / Brown Sugar",
+  "carpeta": "obra/070709c_BraunSugar",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070709b",
+  "titulo": "Azul",
+  "carpeta": "obra/070709b_Azul",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "cyan",
+   "blue"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "20 × 12 cm"
+ },
+ {
+  "id": "070708m",
+  "titulo": "Venus Sunrise 2",
+  "carpeta": "obra/070708m_VenusSunrise2",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "150 × 50 cm"
+ },
+ {
+  "id": "070708l",
+  "titulo": "Venus Sunrise",
+  "carpeta": "obra/070708l_VenusSunrise",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "cyan",
+   "green"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "150 × 50 cm"
+ },
+ {
+  "id": "070708k",
+  "titulo": "Serpiente",
+  "carpeta": "obra/070708k_Serpiente",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "cyan"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
+ },
+ {
+  "id": "070708i",
+  "titulo": "Rumba, Samba, Mambo",
+  "carpeta": "obra/070708i_RumbaSambaMambo",
+  "imagenes": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "tríptico, 22 × 14 cm c/u"
+ },
+ {
+  "id": "070708h",
+  "titulo": "Paysage isolé",
+  "carpeta": "obra/070708h_Paysageisolé",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "yellow",
+   "lemon-lime",
+   "green"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "díptico, 18 × 12 cm c/u"
+ },
+ {
+  "id": "070708g",
+  "titulo": "Morado",
+  "carpeta": "obra/070708g_Morado",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "black"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "50 × 150 cm"
+ },
+ {
   "id": "070708e",
   "titulo": "Malibu",
   "carpeta": "obra/070708e_Malibu",
@@ -11774,7 +12588,7 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "medidas": "25 × 100 cm",
+  "medidas": "40 × 100 cm",
   "imagen": "original",
   "exhibicion": [
    "Diploma ENSBA, París, 2007"
@@ -11782,6 +12596,274 @@
   "estilo": [
    "richteriano"
   ]
+ },
+ {
+  "id": "070708d",
+  "titulo": "Fin de peinture",
+  "carpeta": "obra/070708d_Findepeinture",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "green"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "técnica mixta",
+  "tecnica_en": "mixed media",
+  "tecnica_fr": "technique mixte",
+  "imagen": "original",
+  "medidas": "tríptico, 20 × 20 × 5 cm c/u"
+ },
+ {
+  "id": "070708c",
+  "titulo": "Cascades d'eau bleue",
+  "carpeta": "obra/070708c_Cascadesdeaubleue",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "cyan",
+   "green"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "130 × 195 cm"
+ },
+ {
+  "id": "070708b",
+  "titulo": "Café naranja",
+  "carpeta": "obra/070708b_Cafénaranja",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "100 × 25 cm"
+ },
+ {
+  "id": "070708a",
+  "titulo": "Amazonas",
+  "carpeta": "obra/070708a_Amazonas",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "lemon-lime",
+   "green"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "18 × 12 cm"
+ },
+ {
+  "id": "070705b",
+  "titulo": "-- (double negative) / Climax or (-)",
+  "carpeta": "obra/070705b_doublenegative",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "black"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "21 × 18,5 cm"
+ },
+ {
+  "id": "070705a",
+  "titulo": "- (negative) / Negative",
+  "carpeta": "obra/070705a_negative",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "magenta"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "21 × 18,5 cm"
+ },
+ {
+  "id": "070703",
+  "titulo": "Dolores",
+  "carpeta": "obra/070703_Dolores",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "black"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "40 × 100 cm"
  },
  {
   "id": "070213a5",
@@ -11830,6 +12912,198 @@
   "estilo": [
    "glitcheado"
   ]
+ },
+ {
+  "id": "070005",
+  "titulo": "Rossolis",
+  "carpeta": "obra/070005_Rossolis",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "blush"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "21 × 18,5 cm"
+ },
+ {
+  "id": "070004",
+  "titulo": "Inferno",
+  "carpeta": "obra/070004_Inferno",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "21 × 18,5 cm"
+ },
+ {
+  "id": "070003",
+  "titulo": "Horizontal",
+  "carpeta": "obra/070003_Horizontal",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "green",
+   "lemon-lime",
+   "blue"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
+ },
+ {
+  "id": "070002",
+  "titulo": "Fleur",
+  "carpeta": "obra/070002_Fleur",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "blue",
+   "red"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "21 × 18,5 cm"
+ },
+ {
+  "id": "070001",
+  "titulo": "Cicero",
+  "carpeta": "obra/070001_Cicero",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "21 × 18,5 cm"
  },
  {
   "id": "060921",

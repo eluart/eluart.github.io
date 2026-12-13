@@ -11557,6 +11557,46 @@
   "link": "https://rarible.com/token/0xd07dc4262BCDbf85190C01c996b4C06a461d2430:87926"
  },
  {
+  "id": "050006",
+  "titulo": "Banana dancer",
+  "carpeta": "obra/050006_BananaDancer",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2005"
+  ],
+  "color": [
+   "green",
+   "cyan"
+  ],
+  "cualidad": [
+   "dark",
+   "muted"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "animo": [
+   "nostalgic"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura",
+  "tecnica_en": "painting",
+  "tecnica_fr": "peinture",
+  "medidas": "desconocidas",
+  "imagen": "original"
+ },
+ {
   "id": "050005",
   "titulo": "The Good, the Bad and the Ugly",
   "carpeta": "obra/050005_Thegoodthebadandtheugly",
@@ -11601,6 +11641,299 @@
   ]
  },
  {
+  "id": "050004",
+  "titulo": "Evian",
+  "carpeta": "obra/050004_Evian",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2005"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "60 × 80 cm",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "050003f",
+  "titulo": "Cruz & cara",
+  "carpeta": "obra/050003f_CruzCara",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2005"
+  ],
+  "color": [
+   "black",
+   "gray",
+   "white"
+  ],
+  "cualidad": [
+   "dark",
+   "rough"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "estilo": [
+   "expressionistic"
+  ],
+  "procedimiento": [
+   "recortado o pegado",
+   "encontrado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "serie": "Collages 2005",
+  "rescate": "2026",
+  "tecnica": "collage sobre papel",
+  "tecnica_en": "collage on paper",
+  "tecnica_fr": "collage sur papier",
+  "medidas": "23 × 34 cm",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "050003e",
+  "titulo": "Sin título (guerreros)",
+  "carpeta": "obra/050003e_SinTítuloGuerreros",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2005"
+  ],
+  "color": [
+   "red",
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "estilo": [
+   "popesque"
+  ],
+  "procedimiento": [
+   "recortado o pegado",
+   "encontrado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "serie": "Collages 2005",
+  "rescate": "2026",
+  "tecnica": "collage sobre papel",
+  "tecnica_en": "collage on paper",
+  "tecnica_fr": "collage sur papier",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "050003d",
+  "titulo": "Sin título (cuerpo en fondo negro)",
+  "carpeta": "obra/050003d_SinTítuloCuerpoEnFondoNegro",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2005"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "dark"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "procedimiento": [
+   "recortado o pegado",
+   "encontrado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "serie": "Collages 2005",
+  "rescate": "2026",
+  "tecnica": "collage sobre papel",
+  "tecnica_en": "collage on paper",
+  "tecnica_fr": "collage sur papier",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "050003c",
+  "titulo": "Sin título (F. Picabia)",
+  "carpeta": "obra/050003c_SinTítuloFPicabia",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2005"
+  ],
+  "color": [
+   "gray"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "procedimiento": [
+   "recortado o pegado",
+   "encontrado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "serie": "Collages 2005",
+  "rescate": "2026",
+  "tecnica": "collage sobre papel",
+  "tecnica_en": "collage on paper",
+  "tecnica_fr": "collage sur papier",
+  "medidas": "14,8 × 10,5 cm",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "050003b",
+  "titulo": "Autorretrato con Marilyn Monroe",
+  "carpeta": "obra/050003b_AutorretratoConMarilynMonroe",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2005"
+  ],
+  "color": [
+   "white",
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "animo": [
+   "bored"
+  ],
+  "estilo": [
+   "popesque"
+  ],
+  "procedimiento": [
+   "recortado o pegado",
+   "encontrado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "serie": "Collages 2005",
+  "rescate": "2026",
+  "tecnica": "collage sobre papel",
+  "tecnica_en": "collage on paper",
+  "tecnica_fr": "collage sur papier",
+  "medidas": "14,6 × 12,1 cm",
+  "imagen": "rescatada"
+ },
+ {
+  "id": "050003a",
+  "titulo": "Imagine",
+  "carpeta": "obra/050003a_Imagine",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2005"
+  ],
+  "color": [
+   "orange",
+   "red",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "procedimiento": [
+   "recortado o pegado",
+   "encontrado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "serie": "Collages 2005",
+  "rescate": "2026",
+  "tecnica": "collage sobre papel",
+  "tecnica_en": "collage on paper",
+  "tecnica_fr": "collage sur papier",
+  "medidas": "20,4 × 14,8 cm",
+  "imagen": "rescatada"
+ },
+ {
   "id": "050003",
   "titulo": "Obsession",
   "carpeta": "obra/050003_Obsession",
@@ -11641,7 +11974,8 @@
   "estilo": [
    "gauguiniano",
    "popesque"
-  ]
+  ],
+  "serie": "Collages 2005"
  },
  {
   "id": "050001",

@@ -5581,7 +5581,7 @@
   "serie": "3DDOSIS",
   "carpeta": "obra/240409_SimpleandCube",
   "imagenes": [
-   "01.jpg"
+   "01.glb"
   ],
   "ano": [
    "2024"
@@ -5614,7 +5614,7 @@
   "tecnica": "objeto 3D",
   "tecnica_en": "3D object",
   "tecnica_fr": "objet 3D",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/11"
  },

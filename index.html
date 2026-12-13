@@ -220,7 +220,13 @@ function mostrarObras() {
     d.className = 'obra';
     for (const im of o.imagenes) {
       let i;
-      if (im.endsWith('.mp4')) { // video: corre solo, en bucle y sin sonido, como un GIF
+      if (im.endsWith('.glb')) { // objeto 3D: se gira con el mouse o el dedo (model-viewer, solo se carga si hace falta)
+        if (!window.mvCargado) { window.mvCargado = 1; const sc = document.createElement('script'); sc.type = 'module'; sc.src = 'lib/model-viewer.min.js'; document.head.appendChild(sc); }
+        i = document.createElement('model-viewer');
+        i.setAttribute('src', o.carpeta + '/' + im);
+        i.setAttribute('alt', o.titulo);
+        i.setAttribute('camera-controls', ''); i.setAttribute('auto-rotate', '');
+      } else if (im.endsWith('.mp4')) { // video: corre solo, en bucle y sin sonido, como un GIF
         i = document.createElement('video');
         i.src = o.carpeta + '/' + im;
         i.autoplay = true; i.loop = true; i.muted = true; i.playsInline = true;

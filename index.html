@@ -9,7 +9,7 @@
 <body>
 
 <div id="idiomas">
-  <a href="#" data-l="en">EN</a> / <a href="#" data-l="fr">FR</a> / <a href="#" data-l="es">ES</a>
+  <a href="#" data-l="en">en</a> / <a href="#" data-l="fr">fr</a> / <a href="#" data-l="es">es</a>
 </div>
   
 <div id="menus"></div>
@@ -302,7 +302,17 @@ function mostrarObras() {
 
 leerDireccion();
 dibujar();
-fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; mostrarObras(); });
+// Orden de los valores: del más común al más raro (cuántas obras tiene cada uno). Color y año guardan su orden propio.
+const ORDEN_FIJO = ['color', 'ano'];
+function ordenarPorObras() {
+  for (const c of CATEGORIAS) {
+    if (ORDEN_FIJO.includes(c.k)) continue;
+    const n = v => OBRAS.filter(o => (o[c.k] || []).includes(v)).length;
+    c.v.sort((a, b) => n(b[0]) - n(a[0]));
+  }
+  ALFABETICAS.length = 0;
+}
+fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; ordenarPorObras(); dibujar(); });
 </script>
 </body>
 </html>

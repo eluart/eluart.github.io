@@ -90,7 +90,10 @@ for (const c of CATEGORIAS) if (ORDEN_VALORES[c.k]) c.v.sort((a, b) => ORDEN_VAL
 
 // Años: 2003–2010 y 2019–2026. El hueco 2011–2018 es a propósito.
 const anos = CATEGORIAS.find(c => c.k === 'ano');
-for (let a = 2026; a >= 2003; a--) if (a < 2011 || a > 2018) anos.v.push([String(a), String(a), String(a), String(a)]); // del más nuevo al más viejo
+function armarAnos() { // los años salen de las obras: un año sin obra no aparece
+  const t = [...new Set(OBRAS.flatMap(o => o.ano || []))].sort((a, b) => b.localeCompare(a));
+  anos.v = t.map(a => [a, a, a, a]);
+}
 
 const TEXTOS = {
   es: { firma: 'reformateando desde 2026', rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? 'pieza única' : n === 'abierta' ? 'edición abierta' : 'edición de ' + n, proc: 'proceso', sonido: 'sonido', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
@@ -371,7 +374,7 @@ function armarExposiciones() {
   c.v = [...todas].sort((a, b) => ano(b) - ano(a) || a.localeCompare(b)).map(e => [e, corto(e), trad(corto(e), 'en'), trad(corto(e), 'fr')]);
 }
 fetch('exposiciones.json', { cache: 'no-store' }).then(r => r.json()).then(j => { SALAS = j; if (OBRAS) mostrarObras(); }).catch(() => {});
-fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarExposiciones(); ordenarPorObras(); leerDireccion(); dibujar(); });
+fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); dibujar(); });
 </script>
 </body>
 </html>

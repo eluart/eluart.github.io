@@ -12075,13 +12075,14 @@
  },
  {
   "id": "090223",
-  "titulo": "Western",
+  "titulo": "Western 1",
   "carpeta": "obra/090223_Western",
   "imagenes": [
    "01.gif"
   ],
   "ano": [
-   "2009"
+   "2009",
+   "2020"
   ],
   "color": [
    "orange",
@@ -12108,14 +12109,16 @@
    "animado"
   ],
   "destino": [
-   "sin destino"
+   "publicado"
   ],
   "rescate": "2026",
   "tecnica": "GIF animado, cuatro colores",
   "tecnica_en": "animated GIF, four colours",
   "tecnica_fr": "GIF animé, quatre couleurs",
   "medidas": "480 × 640 px",
-  "imagen": "original"
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://rarible.com/ethereum/items/0xd07dc4262bcdbf85190c01c996b4c06a461d2430:87931"
  },
  {
   "id": "080001",

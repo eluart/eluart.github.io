@@ -280,15 +280,7 @@ function mostrarObras() {
     if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
     if (o.exhibicion && o.exhibicion.length) {
       const lx = document.createElement('p');
-      lx.append(T.expo + ' ');
-      [].concat(o.exhibicion).forEach((e, i) => {
-        if (i) lx.append(' · ');
-        const a = document.createElement('a'); // la exposición es un cruce: muestra todas las obras que estuvieron ahí
-        a.href = '?' + new URLSearchParams(Object.assign(lang !== 'es' ? { lang } : {}, { exposicion: e }));
-        a.textContent = trad(e, lang);
-        a.addEventListener('click', ev => { ev.preventDefault(); for (const k in estado) delete estado[k]; estado.exposicion = e; escribirDireccion(); dibujar(); scrollTo(0, 0); });
-        lx.appendChild(a);
-      });
+      lx.textContent = T.expo + ' ' + [].concat(o.exhibicion).map(e => trad(e, lang)).join(' · ');
       f.appendChild(lx);
     }
     if (o.documento) {

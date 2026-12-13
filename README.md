@@ -86,7 +86,7 @@ Los valores se escriben con su clave (la primera palabra de cada lista en `index
 - `"imagen": "original"` (o `rescatada` si se sacó de una captura, `provisional` si falta la buena).
 - `"edicion": "6"`: aparece "edición de 6"; `"1"` aparece "pieza única".
 - `"sonido": true`: obra que suena (el mp4 debe traer audio). Revisa que el audio sea real: algunos mp4 traen pista vacía.
-- `"exhibicion": ["Diploma ENSBA, París, 2007"]`: aparece "exhibida en …"; al tocarla se ven todas las obras de esa exposición.
+- `"exhibicion": ["Diploma ENSBA, París, 2007"]`: aparece "exhibida en …".
 - `"link": "https://objkt.com/tokens/..."`: aparece "ver en objkt" (o el sitio que sea).
 - `"rescate": "2026"`: año en que se reformateó; solo aparece si no es 2026.
 - `"documento": "05_texto.pdf"` y `"documento_idioma": "fr"`: documento que acompañaba la obra.

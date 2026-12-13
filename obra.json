@@ -11832,53 +11832,6 @@
   ]
  },
  {
-  "id": "070007",
-  "titulo": "Twinpeaks",
-  "carpeta": "obra/070007_Twinpeaks",
-  "imagenes": [
-   "01.jpg"
-  ],
-  "ano": [
-   "2007"
-  ],
-  "color": [
-   "orange"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "motivo": [
-   "landscape",
-   "panorama"
-  ],
-  "formato": [
-   "horizontal",
-   "panoramic"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "exhibido",
-   "vendido"
-  ],
-  "rescate": "2026",
-  "tecnica": "díptico, óleo sobre tela",
-  "tecnica_en": "diptych, oil on canvas",
-  "tecnica_fr": "diptyque, huile sur toile",
-  "medidas": "46 × 122 cm",
-  "imagen": "rescatada",
-  "estilo": [
-   "richteriano"
-  ],
-  "exhibicion": [
-   "Novembre à Vitry, Vitry-sur-Seine, 2007"
-  ]
- },
- {
   "id": "060921",
   "titulo": "Rock n roll",
   "carpeta": "obra/060921_RockNRoll",
@@ -11922,6 +11875,53 @@
   "imagen": "rescatada",
   "exhibicion": [
    "L'école de Stéphanie, performance colectivo de Claude Closky, La Force de l'art, Grand Palais, París, 2006"
+  ]
+ },
+ {
+  "id": "060018",
+  "titulo": "Twinpeaks",
+  "carpeta": "obra/060018_Twinpeaks",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "landscape",
+   "panorama"
+  ],
+  "formato": [
+   "horizontal",
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "exhibido",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "díptico, óleo sobre tela",
+  "tecnica_en": "diptych, oil on canvas",
+  "tecnica_fr": "diptyque, huile sur toile",
+  "medidas": "46 × 122 cm",
+  "imagen": "rescatada",
+  "estilo": [
+   "richteriano"
+  ],
+  "exhibicion": [
+   "Novembre à Vitry, Vitry-sur-Seine, 2007"
   ]
  },
  {
@@ -12000,7 +12000,7 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "medidas": "desconocidas",
+  "medidas": "100 × 100 cm",
   "imagen": "rescatada"
  },
  {

@@ -3239,6 +3239,179 @@
   ]
  },
  {
+  "id": "250427d",
+  "titulo": "singas singas",
+  "serie": "La mano invisible",
+  "carpeta": "obra/250427d_singas",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "white"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "still life"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "dibujado",
+   "escaneado",
+   "animado"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, dibujo con mouse sobre objeto escaneado",
+  "tecnica_en": "GIF, mouse drawing on a scanned object",
+  "tecnica_fr": "GIF, dessin à la souris sur un objet scanné",
+  "medidas": "3504 × 2544 px",
+  "imagen": "original",
+  "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/4",
+  "edicion": "1"
+ },
+ {
+  "id": "250427c",
+  "titulo": "a/porter/de/main",
+  "serie": "La mano invisible",
+  "carpeta": "obra/250427c_aporterdemain",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "white"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "still life"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "dibujado",
+   "escaneado",
+   "animado"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, dibujo con mouse sobre objeto escaneado",
+  "tecnica_en": "GIF, mouse drawing on a scanned object",
+  "tecnica_fr": "GIF, dessin à la souris sur un objet scanné",
+  "medidas": "3504 × 2544 px",
+  "imagen": "original",
+  "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/3"
+ },
+ {
+  "id": "250427b",
+  "titulo": "lapurititaverdad",
+  "serie": "La mano invisible",
+  "carpeta": "obra/250427b_lapurititaverdad",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "white"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "still life"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "dibujado",
+   "escaneado",
+   "animado"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, dibujo con mouse sobre objeto escaneado",
+  "tecnica_en": "GIF, mouse drawing on a scanned object",
+  "tecnica_fr": "GIF, dessin à la souris sur un objet scanné",
+  "medidas": "3504 × 2544 px",
+  "imagen": "original",
+  "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/2"
+ },
+ {
+  "id": "250427a",
+  "titulo": "dosintentosbye",
+  "serie": "La mano invisible",
+  "carpeta": "obra/250427a_dosintentosbye",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "white"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "motivo": [
+   "still life"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "dibujado",
+   "escaneado",
+   "animado"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, dibujo con mouse sobre objeto escaneado",
+  "tecnica_en": "GIF, mouse drawing on a scanned object",
+  "tecnica_fr": "GIF, dessin à la souris sur un objet scanné",
+  "medidas": "3408 × 2512 px",
+  "imagen": "original",
+  "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/1"
+ },
+ {
   "id": "250419b11",
   "titulo": ".. ..-. / -.-- --- ..- / -.. --- -. .----. - / -.- -. --- .-- / -.-- --- ..- / -.-. .- -. / .- ... -.-",
   "serie": "untit-led(s)",
@@ -11543,7 +11716,7 @@
   ],
   "procedimiento": [
    "encontrado",
-   "fotografiado"
+   "escaneado"
   ],
   "destino": [
    "publicado"

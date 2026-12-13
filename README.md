@@ -55,7 +55,7 @@ Los valores se escriben con su clave (la primera palabra de cada lista en `index
 
 - `color`: white, gray, black, blue, cyan, green, lemon-lime, yellow, orange, red, magenta, pink, blush
 - `ano`: 2003–2010 y 2019–2026 (el hueco es a propósito)
-- `procedimiento`: dibujado, pintado, recortado o pegado, construido, transferido, fotografiado, filmado, animado, sonorizado, programado, generado, encontrado
+- `procedimiento`: dibujado, pintado, recortado o pegado, construido, transferido, fotografiado, escaneado, filmado, animado, sonorizado, programado, generado, encontrado
 - `formato`: horizontal, vertical, square, panoramic, irregular
 - `estilo`: davidiano, gauguiniano, matissiano, picassiano, dechiriquiano, magrittiano, gustoniano, richteriano, expressionistic, popesque, cartoonesque, op, minimalistic, paint, pixeleado, glitcheado
 - `cualidad`: bright, dark, pale, muted, glossy, matte, rough, smooth

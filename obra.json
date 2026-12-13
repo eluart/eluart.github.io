@@ -11737,6 +11737,94 @@
   ]
  },
  {
+  "id": "070808c",
+  "titulo": "Girl's dream",
+  "carpeta": "obra/070808c_GirlsDream",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "animo": [
+   "melancholic"
+  ],
+  "motivo": [
+   "interior"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "filmado"
+  ],
+  "destino": [
+   "exhibido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video con celular, con sonido",
+  "tecnica_en": "mobile phone video, with sound",
+  "tecnica_fr": "vidéo au téléphone portable, sonore",
+  "medidas": "144 × 176 px, 5 min 32 s",
+  "imagen": "original",
+  "sonido": true,
+  "exhibicion": [
+   "Mobileye, Uzice (Serbia), 2007"
+  ],
+  "link": "https://www.youtube.com/watch?v=7rJdmAPb8IA"
+ },
+ {
+  "id": "070808b",
+  "titulo": "Happy Ride",
+  "carpeta": "obra/070808b_HappyRide",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2007"
+  ],
+  "color": [
+   "yellow",
+   "orange",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "animo": [
+   "joyful"
+  ],
+  "motivo": [
+   "landscape"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "filmado"
+  ],
+  "destino": [
+   "exhibido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video con celular, con sonido",
+  "tecnica_en": "mobile phone video, with sound",
+  "tecnica_fr": "vidéo au téléphone portable, sonore",
+  "medidas": "144 × 176 px, 1 min 34 s",
+  "imagen": "original",
+  "sonido": true,
+  "exhibicion": [
+   "Mobileye, Uzice (Serbia), 2007"
+  ],
+  "link": "https://www.youtube.com/watch?v=bak9JHrGR28"
+ },
+ {
   "id": "070808",
   "titulo": "Backseat tune",
   "carpeta": "obra/070808_BackseatTune",
@@ -11777,7 +11865,8 @@
   "sonido": true,
   "exhibicion": [
    "Mobileye, Uzice (Serbia), 2007"
-  ]
+  ],
+  "link": "https://www.youtube.com/watch?v=NJwuTSLXDws"
  },
  {
   "id": "070715h",

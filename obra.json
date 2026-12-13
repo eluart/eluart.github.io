@@ -11925,6 +11925,46 @@
   ]
  },
  {
+  "id": "060017",
+  "titulo": "Atmosphere blue",
+  "carpeta": "obra/060017_AtmosphereBlue",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2006"
+  ],
+  "color": [
+   "cyan",
+   "green"
+  ],
+  "cualidad": [
+   "dark",
+   "smooth"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "18 × 12 cm",
+  "imagen": "original"
+ },
+ {
   "id": "060016",
   "titulo": "Fractal",
   "carpeta": "obra/060016_Fractal",

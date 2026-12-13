@@ -2830,6 +2830,52 @@
   "sonido": true
  },
  {
+  "id": "250609",
+  "titulo": "Nigredo",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250609_Nigredo",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nostalgic"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/18"
+ },
+ {
   "id": "250604c",
   "titulo": "Unmelted Introspection",
   "serie": "Polaroids",
@@ -2860,6 +2906,7 @@
   ],
   "procedimiento": [
    "fotografiado",
+   "escaneado",
    "animado",
    "generado"
   ],
@@ -2905,6 +2952,7 @@
   ],
   "procedimiento": [
    "fotografiado",
+   "escaneado",
    "animado",
    "generado"
   ],
@@ -2950,6 +2998,7 @@
   ],
   "procedimiento": [
    "fotografiado",
+   "escaneado",
    "animado",
    "generado"
   ],
@@ -2964,6 +3013,146 @@
   "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1UGcSGsKhPRQK2zVxFsQUDHz8WNpqVWB4Z/1"
+ },
+ {
+  "id": "250528b",
+  "titulo": "diamonds_ARE_forever_and_TEETH_TOO",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250528b_diamondsAREforeverandTEETHTOO",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/17"
+ },
+ {
+  "id": "250528a",
+  "titulo": "Olmec",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250528a_Olmec",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blue",
+   "cyan"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/15"
+ },
+ {
+  "id": "250526",
+  "titulo": "Mapping",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250526_Mapping",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "gray",
+   "white"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/14"
  },
  {
   "id": "250525b",
@@ -2997,6 +3186,7 @@
   ],
   "procedimiento": [
    "encontrado",
+   "escaneado",
    "animado"
   ],
   "destino": [
@@ -3011,6 +3201,54 @@
   "imagen": "original",
   "edicion": "6",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/13"
+ },
+ {
+  "id": "250525a",
+  "titulo": "Scanned_Shaked_&_Broadcasted",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250525a_ScannedShakedBroadcasted",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "magenta",
+   "green"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "2",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/12"
  },
  {
   "id": "250522",
@@ -3044,6 +3282,7 @@
   ],
   "procedimiento": [
    "encontrado",
+   "escaneado",
    "animado"
   ],
   "destino": [
@@ -3104,6 +3343,294 @@
   ]
  },
  {
+  "id": "250518",
+  "titulo": "Otón",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250518_Otón",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "pink",
+   "red"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "2",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/10"
+ },
+ {
+  "id": "250517b",
+  "titulo": "Igor",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250517b_Igor",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "lemon-lime",
+   "green"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/7"
+ },
+ {
+  "id": "250517a",
+  "titulo": "Nofretete",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250517a_Nofretete",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "green",
+   "cyan"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/6"
+ },
+ {
+  "id": "250516",
+  "titulo": "as long as it is black",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250516_aslongasitisblack",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "magenta",
+   "pink"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "20",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/8"
+ },
+ {
+  "id": "250515b",
+  "titulo": "Escriba sentado",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250515b_Escribasentado",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "white",
+   "gray"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/5"
+ },
+ {
+  "id": "250515a",
+  "titulo": "Julia",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250515a_Julia",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "cyan",
+   "green"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/1"
+ },
+ {
   "id": "250515",
   "titulo": "Afrodita de Gnido",
   "serie": "GIFs 700x700px",
@@ -3135,6 +3662,7 @@
   ],
   "procedimiento": [
    "encontrado",
+   "escaneado",
    "animado"
   ],
   "destino": [
@@ -3149,6 +3677,53 @@
   "imagen": "original",
   "edicion": "9",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/4"
+ },
+ {
+  "id": "250514",
+  "titulo": "Sacerdote",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250514_Sacerdote",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "magenta"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "glitcheado"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen de enciclopedia escaneada, trabajada hasta el agotamiento",
+  "tecnica_en": "GIF, scanned encyclopedia image, worked until exhaustion",
+  "tecnica_fr": "GIF, image d’encyclopédie scannée, travaillée jusqu’à l’épuisement",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/3"
  },
  {
   "id": "250503",

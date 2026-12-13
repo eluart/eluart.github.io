@@ -12074,6 +12074,50 @@
   "imagen": "provisional"
  },
  {
+  "id": "090223",
+  "titulo": "Western",
+  "carpeta": "obra/090223_Western",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2009"
+  ],
+  "color": [
+   "orange",
+   "cyan",
+   "red",
+   "gray"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [
+   "minimalistic"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "animado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF animado, cuatro colores",
+  "tecnica_en": "animated GIF, four colours",
+  "tecnica_fr": "GIF animé, quatre couleurs",
+  "medidas": "480 × 640 px",
+  "imagen": "original"
+ },
+ {
   "id": "080001",
   "titulo": "Paris sous la neige",
   "carpeta": "obra/080001_Parissouslaneige",

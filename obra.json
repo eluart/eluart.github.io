@@ -12583,7 +12583,10 @@
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
+  "tecnica_fr": "huile sur toile",
+  "sola": [
+   "10_sala.jpg"
+  ]
  },
  {
   "id": "060001i",
@@ -12799,7 +12802,10 @@
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
+  "tecnica_fr": "huile sur toile",
+  "sola": [
+   "05_sala.jpg"
+  ]
  },
  {
   "id": "060001d",
@@ -12885,7 +12891,10 @@
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
+  "tecnica_fr": "huile sur toile",
+  "sola": [
+   "03_sala.jpg"
+  ]
  },
  {
   "id": "060001b",
@@ -12994,6 +13003,8 @@
    "08.jpg",
    "09.jpg",
    "11.jpg",
+   "14.jpg",
+   "15.jpg",
    "13.jpg"
   ],
   "ano": [

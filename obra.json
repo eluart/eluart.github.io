@@ -11870,6 +11870,49 @@
   "serie": "Jóvenes Creadores 2009-2010"
  },
  {
+  "id": "100414",
+  "titulo": "Casa sobre jardín",
+  "carpeta": "obra/100414_Casasobrejardin",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2010"
+  ],
+  "color": [
+   "yellow",
+   "orange"
+  ],
+  "cualidad": [
+   "pale"
+  ],
+  "estilo": [
+   "expressionistic"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "prestado"
+  ],
+  "rescate": "2026",
+  "tecnica": "díptico, óleo sobre tela",
+  "tecnica_en": "diptych, oil on canvas",
+  "tecnica_fr": "diptyque, huile sur toile",
+  "medidas": "280 × 400 cm",
+  "imagen": "original",
+  "serie": "Jóvenes Creadores 2009-2010"
+ },
+ {
   "cualidad": [
    "pale"
   ],

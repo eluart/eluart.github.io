@@ -16,3 +16,13 @@ body { background: #f2efe8; }
 
 .obra > iframe { width: calc(var(--h) * 4 / 3); height: var(--h); border: 0; }
 .sola .obra > iframe { width: 90vw; height: 70vh; }
+
+/* teléfono: el mismo sistema, acomodado a la pantalla chica */
+.sola .obra > img, .sola .obra > video { max-width: calc(100vw - 16px); height: auto; }
+@media (max-width: 600px) {
+  body { margin: 8px; }
+  #menus { display: grid; grid-template-columns: 1fr 1fr; gap: .5em .75em; }
+  #menus label { display: flex; flex-direction: column; margin: 0; font-size: smaller; white-space: normal; }
+  #menus select { width: 100%; font-size: 16px; } /* 16 px: el teléfono no hace zoom al tocar */
+  .sola .obra > iframe { width: calc(100vw - 16px); height: 60vh; }
+}

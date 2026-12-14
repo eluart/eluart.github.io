@@ -26,3 +26,4 @@ body { background: #f2efe8; }
   #menus select { width: 100%; font-size: 16px; } /* 16 px: el teléfono no hace zoom al tocar */
   .sola .obra > iframe { width: calc(100vw - 16px); height: 60vh; }
 }
+.menu-obra { display: block; white-space: nowrap; }

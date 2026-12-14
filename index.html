@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eluart</title>
-<link rel="stylesheet" href="noestilo.css?v=2">
+<link rel="stylesheet" href="noestilo.css?v=3">
 </head>
 <body>
 
@@ -174,16 +174,6 @@ function dibujar() {
     menus.appendChild(etiqueta);
   }
   // Paint it (2005): fuera del cruce y del tiempo, siempre en el menú
-  // un menú más, con los 216 colores de la paleta web: elegir uno abre la obra en ese color
-  const pe = document.createElement('label');
-  pe.append('paint it ');
-  const ps = document.createElement('select');
-  ps.add(new Option('', ''));
-  const hx = ['00', '33', '66', '99', 'CC', 'FF'];
-  for (const r of hx) for (const g of hx) for (const b of hx) ps.add(new Option('#' + r + g + b, r + g + b));
-  ps.addEventListener('change', () => { if (ps.value) location.href = 'obra/051222_PaintIt/#' + ps.value; });
-  pe.appendChild(ps);
-  menus.appendChild(pe);
   mostrarCruce();
 }
 
@@ -282,10 +272,16 @@ function mostrarObras() {
           i.addEventListener('mouseleave', () => { i.muted = true; });
           i.addEventListener('click', () => { if (i.muted) sonar(i); else i.muted = true; });
         }
-      } else if (im.endsWith('.html')) { // obra web: vive dentro de su propia página
-        i = document.createElement('iframe');
-        i.src = o.carpeta + '/' + im;
-        i.title = o.titulo; i.loading = 'lazy';
+      } else if (im.endsWith('.html')) { // Paint it: la obra aparece como su menú (paint it + 216 colores); elegir un color la abre
+        i = document.createElement('label');
+        i.className = 'menu-obra';
+        i.append('paint it ');
+        const ps = document.createElement('select');
+        ps.add(new Option('', ''));
+        const hx = ['00', '33', '66', '99', 'CC', 'FF'];
+        for (const r of hx) for (const g of hx) for (const b of hx) ps.add(new Option('#' + r + g + b, r + g + b));
+        ps.addEventListener('change', () => { if (ps.value) location.href = o.carpeta + '/' + im + '#' + ps.value; });
+        i.appendChild(ps);
       } else {
         i = document.createElement('img');
         i.src = o.carpeta + '/' + im;

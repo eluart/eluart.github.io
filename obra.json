@@ -9235,51 +9235,9 @@
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/580184"
  },
  {
-  "id": "211209b",
-  "titulo": "Ciencia Ficción",
-  "serie": "Paintings 2021",
-  "carpeta": "obra/211209b_CienciaFiccion",
-  "imagenes": [
-   "02.jpg"
-  ],
-  "ano": [
-   "2021"
-  ],
-  "color": [
-   "gray",
-   "black"
-  ],
-  "cualidad": [
-   "muted"
-  ],
-  "estilo": [],
-  "motivo": [
-   "abstract"
-  ],
-  "animo": [
-   "calm"
-  ],
-  "formato": [
-   "vertical"
-  ],
-  "procedimiento": [
-   "pintado"
-  ],
-  "destino": [
-   "regalado"
-  ],
-  "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
-  "medidas": "60 × 50 cm",
-  "imagen": "original"
- },
- {
-  "id": "211209a",
+  "id": "211124",
   "titulo": "Letters",
-  "serie": "Paintings 2021",
-  "carpeta": "obra/211209a_Letters",
+  "carpeta": "obra/211124_Letters",
   "imagenes": [
    "01.jpg"
   ],
@@ -9830,6 +9788,46 @@
    "op",
    "paint"
   ]
+ },
+ {
+  "id": "211120b",
+  "titulo": "Ciencia Ficción",
+  "carpeta": "obra/211120b_CienciaFiccion",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "60 × 50 cm",
+  "imagen": "original"
  },
  {
   "id": "211120",
@@ -10458,10 +10456,9 @@
  {
   "id": "210605",
   "titulo": "Rainbow Rivers",
-  "serie": "Paintings 2021",
   "carpeta": "obra/210605_RainbowRivers",
   "imagenes": [
-   "03.jpg"
+   "01.jpg"
   ],
   "ano": [
    "2021"
@@ -11153,10 +11150,127 @@
   "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/534"
  },
  {
-  "id": "210104",
+  "ano": [
+   "2021"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "id": "210201",
+  "titulo": "Sin título",
+  "carpeta": "obra/210201_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "color": [
+   "red",
+   "orange"
+  ]
+ },
+ {
+  "ano": [
+   "2021"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "id": "210124",
+  "titulo": "Sin título",
+  "carpeta": "obra/210124_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "color": [
+   "red",
+   "blush"
+  ]
+ },
+ {
+  "ano": [
+   "2021"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "id": "210117",
+  "titulo": "Sin título",
+  "carpeta": "obra/210117_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "destino": [
+   "regalado"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "color": [
+   "lemon-lime",
+   "yellow",
+   "blue"
+  ]
+ },
+ {
+  "id": "210103",
   "titulo": "Bulimian Paradox",
-  "serie": "Paintings 2021",
-  "carpeta": "obra/210104_BulimianParadox",
+  "carpeta": "obra/210103_BulimianParadox",
   "imagenes": [
    "01.jpg"
   ],
@@ -11196,7 +11310,6 @@
  {
   "id": "210102",
   "titulo": "Unwritten",
-  "serie": "Paintings 2021",
   "carpeta": "obra/210102_Unwritten",
   "imagenes": [
    "01.jpg"
@@ -11238,7 +11351,6 @@
  {
   "id": "210101",
   "titulo": "Baby Boomer",
-  "serie": "Paintings 2021",
   "carpeta": "obra/210101_BabyBoomer",
   "imagenes": [
    "01.jpg"

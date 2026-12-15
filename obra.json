@@ -8828,6 +8828,94 @@
   "estilo": []
  },
  {
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "rescate": "2026",
+  "imagen": "original",
+  "id": "220321",
+  "titulo": "Heart of Stone",
+  "carpeta": "obra/220321_HeartofStone",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "red",
+   "green"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
+  "medidas": "1000 × 1000 px",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/hicetnunc/702402"
+ },
+ {
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "rescate": "2026",
+  "imagen": "original",
+  "id": "220319",
+  "titulo": "Universal Rythm",
+  "carpeta": "obra/220319_UniversalRythm",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "blue",
+   "red"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
+  "medidas": "1000 × 1000 px",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/hicetnunc/700820"
+ },
+ {
   "id": "220308",
   "titulo": "Clip City",
   "serie": "Mythologies",
@@ -9233,6 +9321,49 @@
   "imagen": "original",
   "edicion": "22",
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/580184"
+ },
+ {
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "rescate": "2026",
+  "imagen": "original",
+  "id": "211205",
+  "titulo": "A Framed Affaire",
+  "carpeta": "obra/211205_AFramedAffaire",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "red",
+   "yellow"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1417 × 1417 px",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/hicetnunc/572140"
  },
  {
   "id": "211124",
@@ -10325,6 +10456,48 @@
   ]
  },
  {
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "rescate": "2026",
+  "imagen": "provisional",
+  "id": "211021",
+  "titulo": "nonosono",
+  "carpeta": "obra/211021_nonosono",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "yellow",
+   "magenta"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/hicetnunc/460408"
+ },
+ {
   "id": "211019",
   "titulo": "BARROQUE",
   "carpeta": "obra/211019_BARROQUE",
@@ -11059,6 +11232,49 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/535"
+ },
+ {
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "rescate": "2026",
+  "imagen": "original",
+  "id": "210519b",
+  "titulo": "Hammer Head",
+  "carpeta": "obra/210519b_HammerHead",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2021"
+  ],
+  "color": [
+   "yellow",
+   "cyan"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "tecnica": "estudio, pintura digital",
+  "tecnica_en": "study, digital painting",
+  "tecnica_fr": "étude, peinture numérique",
+  "medidas": "5315 × 4134 px",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/hicetnunc/89030"
  },
  {
   "id": "210519a",

@@ -6336,6 +6336,53 @@
   ]
  },
  {
+  "id": "240425",
+  "titulo": "No Dreams for Joe",
+  "serie": "Intro",
+  "carpeta": "obra/240425_NoDreamsForJoe",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "cyan",
+   "green",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "construido",
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, 3D y pintura digital",
+  "tecnica_en": "GIF, 3D and digital painting",
+  "tecnica_fr": "GIF, 3D et peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/1"
+ },
+ {
   "id": "240409",
   "titulo": "Simple and Cube",
   "serie": "3DDOSIS",

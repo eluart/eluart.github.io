@@ -8738,6 +8738,162 @@
   ]
  },
  {
+  "id": "220902",
+  "titulo": "Sin título",
+  "carpeta": "obra/220902_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "lemon-lime",
+   "blue"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
+ },
+ {
+  "id": "220901",
+  "titulo": "Sin título",
+  "carpeta": "obra/220901_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "blue",
+   "pink"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
+ },
+ {
+  "id": "220830b",
+  "titulo": "Sin título",
+  "carpeta": "obra/220830b_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "orange",
+   "cyan"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
+ },
+ {
+  "id": "220830a",
+  "titulo": "Sin título",
+  "carpeta": "obra/220830a_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "orange",
+   "pink"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
+ },
+ {
   "id": "220825",
   "titulo": "So Oil",
   "carpeta": "obra/220825_SoOil",
@@ -8779,6 +8935,45 @@
   "imagen": "original",
   "edicion": "6",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/5"
+ },
+ {
+  "id": "220824",
+  "titulo": "Sin título",
+  "carpeta": "obra/220824_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "lemon-lime",
+   "yellow"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
  },
  {
   "id": "220823",
@@ -8992,6 +9187,85 @@
   "imagen": "provisional",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/0"
+ },
+ {
+  "id": "220514",
+  "titulo": "Sin título",
+  "carpeta": "obra/220514_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "orange",
+   "cyan",
+   "red"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
+ },
+ {
+  "id": "220430",
+  "titulo": "Sin título",
+  "carpeta": "obra/220430_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "red",
+   "cyan"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
  },
  {
   "id": "220411",
@@ -9931,6 +10205,46 @@
   "serie": "Proof of Work",
   "edicion": "6",
   "estilo": []
+ },
+ {
+  "id": "220006",
+  "titulo": "Sin título",
+  "carpeta": "obra/220006_SinTitulo",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "orange",
+   "magenta",
+   "blue"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
  },
  {
   "id": "211220",

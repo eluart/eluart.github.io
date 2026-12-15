@@ -7389,9 +7389,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "664 × 664 px",
   "imagen": "original",
   "edicion": "10",
@@ -7521,9 +7521,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "664 × 664 px",
   "imagen": "original",
   "edicion": "1",
@@ -7609,9 +7609,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "664 × 664 px",
   "imagen": "original",
   "edicion": "1",
@@ -7653,9 +7653,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "664 × 664 px",
   "imagen": "original",
   "edicion": "2",
@@ -7698,9 +7698,9 @@
    "rescatado"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1180 × 664 px",
   "imagen": "rescatada",
   "edicion": "3",
@@ -7922,9 +7922,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "664 × 1416 px",
   "imagen": "original",
   "edicion": "10",
@@ -7967,9 +7967,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "664 × 1416 px",
   "imagen": "original",
   "edicion": "5",
@@ -8738,6 +8738,307 @@
   ]
  },
  {
+  "id": "220825",
+  "titulo": "So Oil",
+  "carpeta": "obra/220825_SoOil",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "green",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura en MS Paint",
+  "tecnica_en": "MS Paint painting",
+  "tecnica_fr": "peinture sur MS Paint",
+  "medidas": "800 × 1039 px",
+  "imagen": "original",
+  "edicion": "6",
+  "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/5"
+ },
+ {
+  "id": "220823",
+  "titulo": "Bonito",
+  "carpeta": "obra/220823_Bonito",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "orange",
+   "red",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura en MS Paint",
+  "tecnica_en": "MS Paint painting",
+  "tecnica_fr": "peinture sur MS Paint",
+  "medidas": "800 × 1039 px",
+  "imagen": "provisional",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/4"
+ },
+ {
+  "id": "220819d",
+  "titulo": "Front Page",
+  "carpeta": "obra/220819d_FrontPage",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "black"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura en MS Paint",
+  "tecnica_en": "MS Paint painting",
+  "tecnica_fr": "peinture sur MS Paint",
+  "medidas": "758 × 552 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/3"
+ },
+ {
+  "id": "220819c",
+  "titulo": "Any Country",
+  "carpeta": "obra/220819c_AnyCountry",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura en MS Paint",
+  "tecnica_en": "MS Paint painting",
+  "tecnica_fr": "peinture sur MS Paint",
+  "medidas": "758 × 1206 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/2"
+ },
+ {
+  "id": "220819b",
+  "titulo": "Sides",
+  "carpeta": "obra/220819b_Sides",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "pink",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura en MS Paint",
+  "tecnica_en": "MS Paint painting",
+  "tecnica_fr": "peinture sur MS Paint",
+  "medidas": "758 × 576 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/1"
+ },
+ {
+  "id": "220819a",
+  "titulo": "Pink Landscape",
+  "carpeta": "obra/220819a_PinkLandscape",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "cyan"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura en MS Paint",
+  "tecnica_en": "MS Paint painting",
+  "tecnica_fr": "peinture sur MS Paint",
+  "medidas": "758 × 1261 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/0"
+ },
+ {
+  "id": "220411",
+  "titulo": "Fools",
+  "carpeta": "obra/220411_Fools",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "gray",
+   "black",
+   "white"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1500 × 1500 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/5",
+  "serie": "Suspended Animation"
+ },
+ {
   "id": "220406b",
   "titulo": "Door in E minor",
   "serie": "Mythologies",
@@ -8965,6 +9266,48 @@
   ]
  },
  {
+  "id": "220301",
+  "titulo": "Malvinas",
+  "carpeta": "obra/220301_Malvinas",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1300 × 1300 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/4",
+  "serie": "Suspended Animation"
+ },
+ {
   "id": "220224",
   "titulo": "Tools",
   "serie": "Popular Mechanics",
@@ -9009,6 +9352,51 @@
   "estilo": []
  },
  {
+  "id": "220223",
+  "titulo": "Two Solutions",
+  "carpeta": "obra/220223_TwoSolutions",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "yellow",
+   "orange",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/3",
+  "serie": "Suspended Animation"
+ },
+ {
   "id": "220218",
   "titulo": "Horse in the City",
   "serie": "Mythologies",
@@ -9043,9 +9431,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "100",
@@ -9098,6 +9486,274 @@
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/1",
   "estilo": []
+ },
+ {
+  "id": "220214",
+  "titulo": "Carbon Footprints Hut Hunt",
+  "carpeta": "obra/220214_CarbonFootprintsHutHunt",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "red",
+   "orange",
+   "pink"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF",
+  "tecnica_en": "GIF",
+  "tecnica_fr": "GIF",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "4",
+  "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/4",
+  "serie": "Proof of Work"
+ },
+ {
+  "id": "220212",
+  "titulo": "Impossible Mission II",
+  "carpeta": "obra/220212_ImpossibleMissionII",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/1",
+  "serie": "Suspended Animation"
+ },
+ {
+  "id": "220206b",
+  "titulo": "The Brown Brick Wall Court-circuit",
+  "carpeta": "obra/220206b_TheBrownBrickWallCourtCircuit",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, Paint y Photoshop",
+  "tecnica_en": "GIF, Paint and Photoshop",
+  "tecnica_fr": "GIF, Paint et Photoshop",
+  "medidas": "1300 × 1000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DbN1vibBnanVt71tFJt7rdRoRuWCbPpgF/1",
+  "serie": "Quantum Leap"
+ },
+ {
+  "id": "220206a",
+  "titulo": "Court-circuit Over Gray Brick Wall",
+  "carpeta": "obra/220206a_CourtCircuitOverGrayBrickWall",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "orange",
+   "blush"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, Paint y Photoshop",
+  "tecnica_en": "GIF, Paint and Photoshop",
+  "tecnica_fr": "GIF, Paint et Photoshop",
+  "medidas": "1300 × 1000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DbN1vibBnanVt71tFJt7rdRoRuWCbPpgF/0",
+  "serie": "Quantum Leap"
+ },
+ {
+  "id": "220203",
+  "titulo": "Aping Apes",
+  "carpeta": "obra/220203_ApingApes",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "orange",
+   "yellow",
+   "blush"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF",
+  "tecnica_en": "GIF",
+  "tecnica_fr": "GIF",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "6",
+  "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/3",
+  "serie": "Proof of Work"
+ },
+ {
+  "id": "220129b",
+  "titulo": "Mid-Urban Haiku",
+  "carpeta": "obra/220129b_MidUrbanHaiku",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF sobre pintura digital",
+  "tecnica_en": "GIF over digital painting",
+  "tecnica_fr": "GIF sur peinture numérique",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/1",
+  "serie": "Proof of Work"
  },
  {
   "id": "220129",
@@ -9187,6 +9843,50 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://rarible.com/ethereum/items/0x11acee72aec6121261add601ffd6de12589c5624:1"
+ },
+ {
+  "id": "220111",
+  "titulo": "The Game",
+  "carpeta": "obra/220111_TheGame",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2022"
+  ],
+  "color": [
+   "green",
+   "cyan"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/0",
+  "serie": "Suspended Animation"
  },
  {
   "id": "220106a",
@@ -9445,9 +10145,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9491,9 +10191,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9537,9 +10237,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9584,9 +10284,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9630,9 +10330,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9677,9 +10377,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9723,9 +10423,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9770,9 +10470,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9818,9 +10518,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9865,9 +10565,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9912,9 +10612,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital en Paint 3D",
-  "tecnica_en": "digital painting in Paint 3D",
-  "tecnica_fr": "peinture numérique sur Paint 3D",
+  "tecnica": "pintura en Paint 3D",
+  "tecnica_en": "Paint 3D painting",
+  "tecnica_fr": "peinture sur Paint 3D",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",

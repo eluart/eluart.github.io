@@ -96,9 +96,9 @@ function armarAnos() { // los años salen de las obras: un año sin obra no apar
 }
 
 const TEXTOS = {
-  es: { firma: 'reformateando desde 2026', rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? 'pieza única' : n === 'abierta' ? 'edición abierta' : 'edición de ' + n, proc: 'proceso', sonido: 'sonido', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
-  en: { firma: 'reformatting since 2026', rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', ed: n => n === '1' ? 'unique piece' : n === 'abierta' ? 'open edition' : 'edition of ' + n, proc: 'process', sonido: 'sound', expo: 'exhibited at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { firma: 'reformatage depuis 2026', rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? 'pièce unique' : n === 'abierta' ? 'édition ouverte' : 'édition de ' + n, proc: 'processus', sonido: 'son', expo: 'exposition :', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  es: { firma: 'reformateando desde 2026', rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'ed. abierta' : 'ed. ' + n, proc: 'proceso', sonido: 'sonido', expo: 'exhibida en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { firma: 'reformatting since 2026', rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'open ed.' : 'ed. ' + n, proc: 'process', sonido: 'sound', expo: 'exhibited at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { firma: 'reformatage depuis 2026', rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'éd. ouverte' : 'éd. ' + n, proc: 'processus', sonido: 'son', expo: 'exposition :', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -303,7 +303,7 @@ function mostrarObras() {
     f.appendChild(l1);
     const pal = w => (lang !== 'es' && PALABRAS[w] && PALABRAS[w][lang]) || w;
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;
-    const datos = [tec, o.medidas && trad(o.medidas, lang), o.imagen && (lang === 'en' ? pal(o.imagen) + ' image' : T.imagen + ' ' + pal(o.imagen)), o.edicion && T.ed(o.edicion)].filter(Boolean);
+    const datos = [tec, o.medidas && trad(o.medidas, lang), o.imagen && o.imagen !== 'original' && pal(o.imagen), o.edicion && T.ed(o.edicion)].filter(Boolean);
     if (datos.length) { const l2 = document.createElement('p'); l2.textContent = datos.join(' · '); f.appendChild(l2); }
     if (o.exhibicion && o.exhibicion.length) {
       const lx = document.createElement('p');

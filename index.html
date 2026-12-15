@@ -116,6 +116,10 @@ const FRASES = {
        ['performance colectivo de','performance collective de'],['Tercer Encuentro de Jóvenes Creadores','Troisième Rencontre des Jeunes Créateurs'],
        ['Casa de la Cultura de Morelia','Casa de la Cultura, Morelia'],['Diploma ENSBA','Diplôme ENSBA'],['hojas de','feuilles de'],['desconocidas','inconnues'],['c/u','chacune']],
 };
+function tit(t, lang) { // «Sin título» no es título: se traduce (no toca juegos como untitleduntitled)
+  const U = { es: 'Sin título', en: 'Untitled', fr: 'Sans titre' }, E = { es: 'Estudio para ', en: 'Study for ', fr: 'Étude pour ' };
+  return t.replace(/Sin título|Sans titre/g, U[lang]).replace(/(^|\/ )Estudio para /g, (m, p) => p + E[lang]);
+}
 function trad(t, lang) {
   if (lang === 'es' || !t) return t;
   for (const [a, b] of FRASES[lang]) t = t.split(a).join(b);
@@ -259,13 +263,13 @@ function mostrarObras() {
         if (!window.mvCargado) { window.mvCargado = 1; const sc = document.createElement('script'); sc.type = 'module'; sc.src = 'lib/model-viewer.min.js'; document.head.appendChild(sc); }
         i = document.createElement('model-viewer');
         i.setAttribute('src', o.carpeta + '/' + im);
-        i.setAttribute('alt', o.titulo);
+        i.setAttribute('alt', tit(o.titulo, lang));
         i.setAttribute('camera-controls', ''); i.setAttribute('auto-rotate', '');
       } else if (im.endsWith('.mp4')) { // video: corre solo, en bucle y sin sonido, como un GIF
         i = document.createElement('video');
         i.src = o.carpeta + '/' + im;
         i.autoplay = true; i.loop = true; i.muted = true; i.playsInline = true;
-        i.setAttribute('aria-label', o.titulo);
+        i.setAttribute('aria-label', tit(o.titulo, lang));
         if (o.sonido) { // obra con sonido: suena con el mouse encima (o al tocarla en celular), una a la vez
           d.classList.add('sonora');
           i.addEventListener('mouseenter', () => sonar(i));
@@ -285,7 +289,7 @@ function mostrarObras() {
       } else {
         i = document.createElement('img');
         i.src = o.carpeta + '/' + im;
-        i.alt = o.titulo;
+        i.alt = tit(o.titulo, lang);
         i.loading = 'lazy';
       }
       // nunca más grande que su tamaño real (una imagen chica no se agranda)
@@ -299,7 +303,7 @@ function mostrarObras() {
     const f = document.createElement('div');
     f.className = 'ficha';
     const l1 = document.createElement('p');
-    l1.textContent = o.titulo + (o.serie ? ' (' + o.serie + ')' : '') + ', ' + (o.ano || []).join(', ') + (o.rescate && o.rescate !== '2026' ? ' · ' + T.rescate + ' ' + o.rescate : '') + (o.sonido ? ' (' + T.sonido + ')' : '');
+    l1.textContent = tit(o.titulo, lang) + (o.serie ? ' (' + o.serie + ')' : '') + ', ' + (o.ano || []).join(', ') + (o.rescate && o.rescate !== '2026' ? ' · ' + T.rescate + ' ' + o.rescate : '') + (o.sonido ? ' (' + T.sonido + ')' : '');
     f.appendChild(l1);
     const pal = w => (lang !== 'es' && PALABRAS[w] && PALABRAS[w][lang]) || w;
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;

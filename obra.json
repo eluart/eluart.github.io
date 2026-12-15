@@ -11433,6 +11433,124 @@
   "edicion": "1"
  },
  {
+  "id": "201126c",
+  "titulo": "Estudio para Sin título (210117)",
+  "carpeta": "obra/201126c_EstudioSinTitulo210117",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "gray",
+   "black",
+   "white"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "estudio, óleo sobre papel",
+  "tecnica_en": "study, oil on paper",
+  "tecnica_fr": "étude, huile sur papier",
+  "imagen": "original"
+ },
+ {
+  "id": "201126b",
+  "titulo": "Estudio para Rainbow Rivers",
+  "carpeta": "obra/201126b_EstudioRainbowRivers",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "estudio, óleo sobre papel",
+  "tecnica_en": "study, oil on paper",
+  "tecnica_fr": "étude, huile sur papier",
+  "imagen": "original"
+ },
+ {
+  "id": "201126a",
+  "titulo": "Estudio para Bulimian Paradox",
+  "carpeta": "obra/201126a_EstudioBulimianParadox",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "estudio, óleo sobre papel",
+  "tecnica_en": "study, oil on paper",
+  "tecnica_fr": "étude, huile sur papier",
+  "imagen": "original"
+ },
+ {
   "id": "201116",
   "titulo": "Aftermath",
   "carpeta": "obra/201116_Aftermath",

@@ -33,7 +33,8 @@
   ],
   "destino": [
    "publicado",
-   "vendido"
+   "vendido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -76,7 +77,8 @@
    "pintado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -118,7 +120,8 @@
    "pintado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -161,7 +164,8 @@
    "pintado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -205,7 +209,8 @@
    "pintado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -249,7 +254,8 @@
    "pintado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -292,7 +298,8 @@
    "pintado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -336,7 +343,8 @@
    "pintado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -380,7 +388,8 @@
    "pintado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -424,7 +433,8 @@
    "pintado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -6445,7 +6455,8 @@
   ],
   "destino": [
    "publicado",
-   "destruido"
+   "destruido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "escultura digital 3D, render",
@@ -7683,7 +7694,8 @@
   ],
   "destino": [
    "publicado",
-   "destruido"
+   "destruido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital en Paint 3D",
@@ -8487,7 +8499,8 @@
   ],
   "destino": [
    "publicado",
-   "destruido"
+   "destruido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "pintura digital",
@@ -11212,7 +11225,8 @@
    "pintado"
   ],
   "destino": [
-   "sin destino"
+   "sin destino",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -11253,7 +11267,8 @@
    "pintado"
   ],
   "destino": [
-   "sin destino"
+   "sin destino",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -11335,7 +11350,7 @@
    "pintado"
   ],
   "destino": [
-   "guardado"
+   "sin destino"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -11376,7 +11391,7 @@
    "pintado"
   ],
   "destino": [
-   "guardado"
+   "sin destino"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -11415,7 +11430,7 @@
    "pintado"
   ],
   "destino": [
-   "guardado"
+   "sin destino"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -11455,7 +11470,7 @@
    "pintado"
   ],
   "destino": [
-   "guardado"
+   "sin destino"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -11495,7 +11510,7 @@
    "pintado"
   ],
   "destino": [
-   "guardado"
+   "sin destino"
   ],
   "rescate": "2026",
   "tecnica": "acrílico sobre tela",
@@ -11535,7 +11550,7 @@
    "pintado"
   ],
   "destino": [
-   "guardado"
+   "sin destino"
   ],
   "rescate": "2026",
   "tecnica": "acrílico sobre tela",
@@ -11575,7 +11590,7 @@
    "pintado"
   ],
   "destino": [
-   "guardado"
+   "sin destino"
   ],
   "rescate": "2026",
   "tecnica": "acrílico sobre tela",
@@ -11616,7 +11631,7 @@
    "pintado"
   ],
   "destino": [
-   "guardado"
+   "sin destino"
   ],
   "rescate": "2026",
   "tecnica": "acrílico sobre tela",
@@ -12712,7 +12727,8 @@
   "imagen": "rescatada",
   "medidas": "60 × 45 cm",
   "destino": [
-   "prestado"
+   "prestado",
+   "rescatado"
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
@@ -13091,7 +13107,8 @@
   ],
   "destino": [
    "exhibido",
-   "vendido"
+   "vendido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -13499,7 +13516,8 @@
    "pintado"
   ],
   "destino": [
-   "vendido"
+   "vendido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -14750,7 +14768,8 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "desconocido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -14794,7 +14813,8 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "desconocido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "acrílico y óleo sobre tela",
@@ -14837,7 +14857,8 @@
    "pintado"
   ],
   "destino": [
-   "desconocido"
+   "desconocido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "acrílico y óleo sobre tela",
@@ -15073,7 +15094,8 @@
   ],
   "destino": [
    "exhibido",
-   "destruido"
+   "destruido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "acción-dibujo, gis sobre pizarrón",
@@ -15116,7 +15138,8 @@
   ],
   "destino": [
    "exhibido",
-   "vendido"
+   "vendido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "díptico, óleo sobre tela",
@@ -15198,7 +15221,8 @@
    "pintado"
   ],
   "destino": [
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "formato": [
    "square"
@@ -15242,7 +15266,8 @@
    "pintado"
   ],
   "destino": [
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "rescate": "2026",
   "medidas": "43,5 × 169 cm",
@@ -15280,7 +15305,8 @@
    "pintado"
   ],
   "destino": [
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "formato": [
    "vertical"
@@ -15360,7 +15386,8 @@
    "pintado"
   ],
   "destino": [
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "formato": [
    "horizontal"
@@ -15399,7 +15426,8 @@
    "pintado"
   ],
   "destino": [
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "formato": [
    "vertical"
@@ -15437,7 +15465,8 @@
    "pintado"
   ],
   "destino": [
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "formato": [
    "vertical"
@@ -15566,7 +15595,8 @@
    "pintado"
   ],
   "destino": [
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "formato": [
    "horizontal"
@@ -15608,7 +15638,8 @@
    "pintado"
   ],
   "destino": [
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "rescate": "2026",
   "medidas": "50 × 100 cm",
@@ -15650,7 +15681,8 @@
   ],
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "rescate": "2026",
   "medidas": "91 × 120 cm",
@@ -15694,7 +15726,8 @@
    "pintado"
   ],
   "destino": [
-   "vendido"
+   "vendido",
+   "rescatado"
   ],
   "rescate": "2026",
   "imagen": "rescatada",
@@ -15738,7 +15771,8 @@
    "fotografiado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "foto tomada con teléfono celular Nokia",
@@ -15780,7 +15814,8 @@
   "serie": "Paris Dakar",
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
@@ -15826,7 +15861,8 @@
   "serie": "Paris Dakar",
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
@@ -15869,7 +15905,8 @@
   "serie": "Paris Dakar",
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
@@ -15913,7 +15950,8 @@
   "serie": "Paris Dakar",
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
@@ -15956,7 +15994,8 @@
   "serie": "Paris Dakar",
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
@@ -15999,7 +16038,8 @@
   "serie": "Paris Dakar",
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
@@ -16045,7 +16085,8 @@
   "serie": "Paris Dakar",
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
@@ -16088,7 +16129,8 @@
   "serie": "Paris Dakar",
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
@@ -16134,7 +16176,8 @@
   "serie": "Paris Dakar",
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
@@ -16176,7 +16219,8 @@
   "serie": "Paris Dakar",
   "destino": [
    "exhibido",
-   "perdido"
+   "perdido",
+   "rescatado"
   ],
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
@@ -16334,7 +16378,8 @@
    "escaneado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "tostada escaneada",
@@ -16463,7 +16508,8 @@
   ],
   "destino": [
    "perdido",
-   "incierto"
+   "incierto",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -16508,7 +16554,8 @@
    "encontrado"
   ],
   "destino": [
-   "desconocido"
+   "desconocido",
+   "rescatado"
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
@@ -16552,7 +16599,8 @@
    "encontrado"
   ],
   "destino": [
-   "desconocido"
+   "desconocido",
+   "rescatado"
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
@@ -16591,7 +16639,8 @@
    "encontrado"
   ],
   "destino": [
-   "desconocido"
+   "desconocido",
+   "rescatado"
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
@@ -16630,7 +16679,8 @@
    "encontrado"
   ],
   "destino": [
-   "desconocido"
+   "desconocido",
+   "rescatado"
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
@@ -16675,7 +16725,8 @@
    "encontrado"
   ],
   "destino": [
-   "desconocido"
+   "desconocido",
+   "rescatado"
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
@@ -16717,7 +16768,8 @@
    "encontrado"
   ],
   "destino": [
-   "desconocido"
+   "desconocido",
+   "rescatado"
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
@@ -16760,7 +16812,8 @@
   "tecnica_fr": "letraset sur carte postale",
   "imagen": "rescatada",
   "destino": [
-   "desconocido"
+   "desconocido",
+   "rescatado"
   ],
   "animo": [
    "bored"
@@ -16886,7 +16939,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -16928,7 +16982,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -16970,7 +17025,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -17012,7 +17068,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -17054,7 +17111,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -17096,7 +17154,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -17138,7 +17197,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -17180,7 +17240,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -17222,7 +17283,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -17264,7 +17326,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -17306,7 +17369,8 @@
    "dibujado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "lápiz sobre papel e impresión láser, dibujo a cuatro manos",
@@ -17353,7 +17417,8 @@
    "construido"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "dibujo interactivo a cuatro manos: lápiz sobre papel e impresión láser, cuerda, muñequeras de hule y metal, mesa redonda",
@@ -17399,7 +17464,8 @@
   ],
   "destino": [
    "perdido",
-   "exhibido"
+   "exhibido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "grabado sobre latas de Coca-Cola",

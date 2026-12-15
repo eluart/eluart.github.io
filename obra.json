@@ -7271,6 +7271,50 @@
   "link": "https://objkt.com/tokens/KT1CVtAkCcBemC2g4MmwB9DaZ8vVX2PV1gxK/1"
  },
  {
+  "id": "240301",
+  "titulo": "Painter and Model",
+  "serie": "Motion Paintings",
+  "carpeta": "obra/240301_PainterandModel",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange",
+   "blush"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, animación",
+  "tecnica_en": "GIF, animation",
+  "tecnica_fr": "GIF, animation",
+  "medidas": "500 × 500 px",
+  "imagen": "original",
+  "edicion": "8",
+  "link": "https://objkt.com/tokens/KT1FAQUiVHpv5hsbPnoWbmFcu4sWtuKueZeG/2"
+ },
+ {
   "id": "240229",
   "titulo": "Activision",
   "carpeta": "obra/240229_Activision",
@@ -7401,6 +7445,95 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/5",
   "serie": "27 X 40"
+ },
+ {
+  "id": "240224",
+  "titulo": "Anxiety",
+  "serie": "Paintings from the Cave",
+  "carpeta": "obra/240224_Anxiety",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange",
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
+  "medidas": "1000 × 1500 px",
+  "imagen": "original",
+  "edicion": "20",
+  "link": "https://objkt.com/tokens/KT1UkSx2TYC3z9KzCZ615KYNohTwdKqLwrvF/2"
+ },
+ {
+  "id": "240219",
+  "titulo": "Into the Void",
+  "serie": "Motion Paintings",
+  "carpeta": "obra/240219_IntotheVoid",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "cyan",
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "construido",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, 3D y animación",
+  "tecnica_en": "video, 3D and animation",
+  "tecnica_fr": "vidéo, 3D et animation",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "25",
+  "link": "https://objkt.com/tokens/KT1FAQUiVHpv5hsbPnoWbmFcu4sWtuKueZeG/0"
  },
  {
   "id": "240202",
@@ -8067,6 +8200,94 @@
   "imagen": "original",
   "edicion": "5",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/9"
+ },
+ {
+  "id": "240126",
+  "titulo": "Epifanio (with Beckmann's mandolin and Van Gogh's hat)",
+  "serie": "Paintings from the Cave",
+  "carpeta": "obra/240126_Epifanio",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1UkSx2TYC3z9KzCZ615KYNohTwdKqLwrvF/1"
+ },
+ {
+  "id": "240124b",
+  "titulo": "Painter with Guitar",
+  "serie": "Paintings from the Cave",
+  "carpeta": "obra/240124b_PainterwithGuitar",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1UkSx2TYC3z9KzCZ615KYNohTwdKqLwrvF/0"
  },
  {
   "id": "240124",

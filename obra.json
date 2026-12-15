@@ -8869,7 +8869,8 @@
   "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "edicion": "1",
-  "link": "https://objkt.com/tokens/hicetnunc/702402"
+  "link": "https://objkt.com/tokens/hicetnunc/702402",
+  "serie": "hic et nunc"
  },
  {
   "cualidad": [
@@ -8913,7 +8914,8 @@
   "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "edicion": "1",
-  "link": "https://objkt.com/tokens/hicetnunc/700820"
+  "link": "https://objkt.com/tokens/hicetnunc/700820",
+  "serie": "hic et nunc"
  },
  {
   "id": "220308",
@@ -9274,7 +9276,8 @@
   "estilo": [
    "glitcheado",
    "pixeleado"
-  ]
+  ],
+  "serie": "hic et nunc"
  },
  {
   "id": "211210",
@@ -9363,7 +9366,8 @@
   "tecnica_fr": "peinture numérique",
   "medidas": "1417 × 1417 px",
   "edicion": "3",
-  "link": "https://objkt.com/tokens/hicetnunc/572140"
+  "link": "https://objkt.com/tokens/hicetnunc/572140",
+  "serie": "hic et nunc"
  },
  {
   "id": "211124",
@@ -10495,7 +10499,8 @@
   "tecnica_en": "digital painting",
   "tecnica_fr": "peinture numérique",
   "edicion": "10",
-  "link": "https://objkt.com/tokens/hicetnunc/460408"
+  "link": "https://objkt.com/tokens/hicetnunc/460408",
+  "serie": "hic et nunc"
  },
  {
   "id": "211019",
@@ -11192,7 +11197,7 @@
  {
   "id": "210521",
   "titulo": "Totem",
-  "serie": "Digital Fix",
+  "serie": "hic et nunc",
   "carpeta": "obra/210521_Totem",
   "imagenes": [
    "01.jpg"
@@ -11274,7 +11279,8 @@
   "tecnica_fr": "étude, peinture numérique",
   "medidas": "5315 × 4134 px",
   "edicion": "1",
-  "link": "https://objkt.com/tokens/hicetnunc/89030"
+  "link": "https://objkt.com/tokens/hicetnunc/89030",
+  "serie": "hic et nunc"
  },
  {
   "id": "210519a",

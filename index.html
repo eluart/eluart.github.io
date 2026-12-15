@@ -323,7 +323,7 @@ function mostrarObras() {
       const l5 = document.createElement('p');
       const a = document.createElement('a');
       a.href = o.link; a.target = '_blank';
-      const sitio = o.link.includes('singulart') ? 'Singulart' : o.link.includes('objkt') ? 'objkt' : new URL(o.link).hostname.replace('www.', '');
+      const sitio = new URL(o.link).hostname.replace('www.', '').split('.')[0];
       a.textContent = sitio;
       l5.appendChild(a);
       f.appendChild(l5);

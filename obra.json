@@ -11546,6 +11546,47 @@
   "imagen": "original"
  },
  {
+  "id": "200323",
+  "titulo": "Eye-Oh",
+  "carpeta": "obra/200323_EyeOh",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "yellow",
+   "blue",
+   "cyan"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "acrílico sobre tela",
+  "tecnica_en": "acrylic on canvas",
+  "tecnica_fr": "acrylique sur toile",
+  "medidas": "80 × 50 cm",
+  "imagen": "original"
+ },
+ {
   "id": "200318",
   "titulo": "Conquistador",
   "carpeta": "obra/200318_Conquistador",

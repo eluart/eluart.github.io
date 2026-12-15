@@ -11306,6 +11306,287 @@
   "edicion": "1"
  },
  {
+  "id": "201116",
+  "titulo": "Aftermath",
+  "carpeta": "obra/201116_Aftermath",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "130 × 100 cm",
+  "imagen": "original"
+ },
+ {
+  "id": "201028",
+  "titulo": "The Other and The Order",
+  "carpeta": "obra/201028_TheOtherandTheOrder",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "cyan",
+   "blue",
+   "blush"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "80 × 100 cm",
+  "imagen": "original"
+ },
+ {
+  "id": "200605",
+  "titulo": "La Société des Femmes Perdues",
+  "carpeta": "obra/200605_LaSocietedesFemmesPerdues",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "100 × 150 cm",
+  "imagen": "original"
+ },
+ {
+  "id": "200503",
+  "titulo": "Modern Thoughts",
+  "carpeta": "obra/200503_ModernThoughts",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "pink",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "acrílico sobre tela",
+  "tecnica_en": "acrylic on canvas",
+  "tecnica_fr": "acrylique sur toile",
+  "medidas": "100 × 150 cm",
+  "imagen": "original"
+ },
+ {
+  "id": "200422",
+  "titulo": "Venice Bungalow",
+  "carpeta": "obra/200422_VeniceBungalow",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "blue",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "acrílico sobre tela",
+  "tecnica_en": "acrylic on canvas",
+  "tecnica_fr": "acrylique sur toile",
+  "medidas": "120 × 80 cm",
+  "imagen": "original"
+ },
+ {
+  "id": "200404",
+  "titulo": "Hidden Holes",
+  "carpeta": "obra/200404_HiddenHoles",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "red",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "acrílico sobre tela",
+  "tecnica_en": "acrylic on canvas",
+  "tecnica_fr": "acrylique sur toile",
+  "medidas": "160 × 100 cm",
+  "imagen": "original"
+ },
+ {
+  "id": "200318",
+  "titulo": "Conquistador",
+  "carpeta": "obra/200318_Conquistador",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "white",
+   "gray",
+   "black"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "abstract"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "díptico, acrílico sobre tela",
+  "tecnica_en": "diptych, acrylic on canvas",
+  "tecnica_fr": "diptyque, acrylique sur toile",
+  "medidas": "80 × 80 cm c/u",
+  "imagen": "original"
+ },
+ {
   "id": "200130b",
   "titulo": "Growing square until then",
   "carpeta": "obra/200130b_Growingsquareuntilthen",

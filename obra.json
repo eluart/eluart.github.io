@@ -11386,6 +11386,46 @@
   "imagen": "original"
  },
  {
+  "id": "200622",
+  "titulo": "Ataraxia (Rocas de Rügen)",
+  "carpeta": "obra/200622_Ataraxia",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2020"
+  ],
+  "color": [
+   "blue",
+   "cyan"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "140 × 100 cm",
+  "imagen": "original"
+ },
+ {
   "id": "200605",
   "titulo": "La Société des Femmes Perdues",
   "carpeta": "obra/200605_LaSocietedesFemmesPerdues",

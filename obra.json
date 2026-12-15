@@ -11813,6 +11813,45 @@
   "medidas": "100 × 80 cm"
  },
  {
+  "id": "190112",
+  "titulo": "Calavera con flores",
+  "carpeta": "obra/190112_Calaveraconflores",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2019"
+  ],
+  "color": [
+   "cyan",
+   "blue"
+  ],
+  "cualidad": [
+   "dark"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "nostalgic"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela, encargo",
+  "tecnica_en": "oil on canvas, commission",
+  "tecnica_fr": "huile sur toile, commande",
+  "imagen": "provisional"
+ },
+ {
   "cualidad": [
    "pale"
   ],

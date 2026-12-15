@@ -11478,6 +11478,132 @@
   ]
  },
  {
+  "id": "190420",
+  "titulo": "Man Seated on the Grass Smoking",
+  "carpeta": "obra/190420_ManSeatedontheGrassSmoking",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2019"
+  ],
+  "color": [
+   "orange",
+   "red"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [
+   "gustoniano"
+  ],
+  "motivo": [
+   "figure",
+   "landscape"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "100 × 120 cm"
+ },
+ {
+  "id": "190323b",
+  "titulo": "Sequía",
+  "carpeta": "obra/190323b_Sequia",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2019"
+  ],
+  "color": [
+   "orange",
+   "blush"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [
+   "gustoniano"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "sad"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "120 × 140 cm"
+ },
+ {
+  "id": "190323a",
+  "titulo": "Ensayo para Pancho / Estudio para Pancho",
+  "carpeta": "obra/190323a_EnsayoparaPancho",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2019"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [
+   "gustoniano"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "bored"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original"
+ },
+ {
   "id": "190312",
   "titulo": "Strange Magritte Bad Chirico",
   "carpeta": "obra/190312_StrangeMagritteBadChirico",
@@ -11519,6 +11645,45 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "100 × 80 cm",
+  "imagen": "original"
+ },
+ {
+  "id": "190224",
+  "titulo": "Alegoría",
+  "carpeta": "obra/190224_Alegoria",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2019"
+  ],
+  "color": [
+   "orange",
+   "blush"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "bored"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "acrílico y óleo sobre tela",
+  "tecnica_en": "acrylic and oil on canvas",
+  "tecnica_fr": "acrylique et huile sur toile",
   "imagen": "original"
  },
  {
@@ -11564,6 +11729,88 @@
   "estilo": [
    "gustoniano"
   ]
+ },
+ {
+  "id": "190203",
+  "titulo": "Composición con maceta",
+  "carpeta": "obra/190203_Composicionmaceta",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2019"
+  ],
+  "color": [
+   "yellow",
+   "orange"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [
+   "expressionistic"
+  ],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "100 × 80 cm"
+ },
+ {
+  "id": "190116",
+  "titulo": "Composición con cuerda y maceta",
+  "carpeta": "obra/190116_Composicioncuerdamaceta",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2019"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "imagen": "original",
+  "medidas": "100 × 80 cm"
  },
  {
   "cualidad": [

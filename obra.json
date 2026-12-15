@@ -11386,9 +11386,9 @@
   "imagen": "original"
  },
  {
-  "id": "200622",
+  "id": "200808",
   "titulo": "Ataraxia (Rocas de Rügen)",
-  "carpeta": "obra/200622_Ataraxia",
+  "carpeta": "obra/200808_Ataraxia",
   "imagenes": [
    "01.jpg"
   ],
@@ -11396,8 +11396,7 @@
    "2020"
   ],
   "color": [
-   "blue",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "bright"

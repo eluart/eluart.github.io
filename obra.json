@@ -3733,6 +3733,53 @@
   "sonido": true
  },
  {
+  "id": "250528d",
+  "titulo": "a stone that is not a stone",
+  "serie": "GIFs 700x700px",
+  "carpeta": "obra/250528d_AStoneThatIsNotAStone",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [
+   "conceptualized"
+  ],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "still life"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen escaneada",
+  "tecnica_en": "GIF, scanned image",
+  "tecnica_fr": "GIF, image scannée",
+  "medidas": "700 × 700 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/16"
+ },
+ {
   "id": "250528c",
   "titulo": "Ambre Solaire",
   "serie": "GIFs_fORMATOs_vARIABLEs",
@@ -4597,7 +4644,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "conceptualized"
+  ],
   "animo": [
    "nervous"
   ],
@@ -6945,7 +6994,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "conceptualized"
+  ],
   "motivo": [
    "animal"
   ],

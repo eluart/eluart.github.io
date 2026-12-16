@@ -2158,6 +2158,52 @@
   ]
  },
  {
+  "serie": "Las Bellas Artes",
+  "ano": [
+   "2025"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "rescate": "2026",
+  "id": "250718",
+  "titulo": "Piano",
+  "carpeta": "obra/250718_Piano",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "color": [
+   "lemon-lime",
+   "green",
+   "yellow"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "panoramic"
+  ],
+  "procedimiento": [
+   "pintado",
+   "generado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "2500 × 4794 px",
+  "imagen": "provisional",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1DGDKJAjqR6e32RKzVNzaEVnVnCTZJ1Bvh/3"
+ },
+ {
   "id": "250715b",
   "titulo": "Bleed",
   "serie": "Fast and Cheap",
@@ -7073,6 +7119,52 @@
   "edicion": "6",
   "link": "https://objkt.com/tokens/KT1MsaCNkqGRquc2WETUHjNR8rmuQLRhXBDx/2",
   "sonido": true
+ },
+ {
+  "serie": "Las Bellas Artes",
+  "ano": [
+   "2025"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "rescate": "2026",
+  "id": "250213d",
+  "titulo": "That Girl From Lugano",
+  "carpeta": "obra/250213d_ThatGirlFromLugano",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "color": [
+   "red",
+   "pink",
+   "orange"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
+  "medidas": "2000 × 2000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1DGDKJAjqR6e32RKzVNzaEVnVnCTZJ1Bvh/1"
  },
  {
   "id": "250213c",

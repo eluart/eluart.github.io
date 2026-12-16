@@ -3781,6 +3781,53 @@
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/3"
  },
  {
+  "id": "250505",
+  "titulo": "Very Short Phenomena",
+  "serie": "Intermezzo",
+  "carpeta": "obra/250505_VeryShortPhenomena",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "green",
+   "blush"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "construido",
+   "filmado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video de escultura de barro",
+  "tecnica_en": "video of a clay sculpture",
+  "tecnica_fr": "vidéo d’une sculpture en argile",
+  "medidas": "1080 × 1920 px, 0,4 s",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/6",
+  "sonido": true
+ },
+ {
   "id": "250503",
   "titulo": "Probably a Sphinx",
   "serie": "Not Sculptures",
@@ -4566,6 +4613,144 @@
   ]
  },
  {
+  "id": "250404",
+  "titulo": "This is really happening",
+  "serie": "Intermezzo",
+  "carpeta": "obra/250404_ThisIsReallyHappening",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "black"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "construido",
+   "filmado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video de escultura de barro",
+  "tecnica_en": "video of a clay sculpture",
+  "tecnica_fr": "vidéo d’une sculpture en argile",
+  "medidas": "1080 × 1920 px, 22 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/4",
+  "sonido": true
+ },
+ {
+  "id": "250403",
+  "titulo": "Compra ya! Tu tierra y libertad",
+  "serie": "Intermezzo",
+  "carpeta": "obra/250403_CompraYaTuTierrayLibertad",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "construido",
+   "filmado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video de escultura de barro",
+  "tecnica_en": "video of a clay sculpture",
+  "tecnica_fr": "vidéo d’une sculpture en argile",
+  "medidas": "1080 × 1920 px, 28 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/3",
+  "sonido": true
+ },
+ {
+  "id": "250401",
+  "titulo": "Scream Contest",
+  "serie": "Intermezzo",
+  "carpeta": "obra/250401_ScreamContest",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "gray"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "construido",
+   "filmado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video de escultura de barro",
+  "tecnica_en": "video of a clay sculpture",
+  "tecnica_fr": "vidéo d’une sculpture en argile",
+  "medidas": "1080 × 1920 px, 9 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/2",
+  "sonido": true
+ },
+ {
   "id": "250327",
   "titulo": "La música entra por los pies",
   "carpeta": "obra/250327_LaMusicaEntraPorLosPies",
@@ -4609,7 +4794,9 @@
   "medidas": "1080 × 1920 px, 19 s",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/1",
-  "sonido": true
+  "sonido": true,
+  "serie": "Intermezzo",
+  "edicion": "3"
  },
  {
   "id": "250326i",

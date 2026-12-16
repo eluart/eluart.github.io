@@ -446,6 +446,49 @@
   "link": "https://objkt.com/tokens/KT1PfMZz4rCdfKGpUUGyMfK3UosWX5YaQcqn/0"
  },
  {
+  "id": "260419",
+  "titulo": "La IA contra mí",
+  "serie": "Miss Alignment",
+  "carpeta": "obra/260419_LaIAContraMi",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2026"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [
+   "smooth"
+  ],
+  "estilo": [],
+  "animo": [
+   "calm"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
+  "medidas": "2048 × 2048 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Q113yqFpJWQUgvowuvdXHy7p9MvuDzDPY/0"
+ },
+ {
   "id": "260322",
   "titulo": "Ganó la institución",
   "serie": "Mouse Paintings Vol. 2",

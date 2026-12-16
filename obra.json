@@ -3208,6 +3208,50 @@
   "sonido": true
  },
  {
+  "id": "250528c",
+  "titulo": "Ambre Solaire",
+  "serie": "GIFs_fORMATOs_vARIABLEs",
+  "carpeta": "obra/250528c_AmbreSolaire",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen escaneada",
+  "tecnica_en": "GIF, scanned image",
+  "tecnica_fr": "GIF, image scannée",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/2"
+ },
+ {
   "id": "250528b",
   "titulo": "diamonds_ARE_forever_and_TEETH_TOO",
   "serie": "GIFs 700x700px",
@@ -3346,6 +3390,53 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/14"
+ },
+ {
+  "id": "250525c",
+  "titulo": "La modernidad en tiempos de hambre",
+  "serie": "VIDEOGIF's 720x480 px",
+  "carpeta": "obra/250525c_LaModernidadEnTiemposDeHambre",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "green",
+   "cyan",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "escaneado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video",
+  "tecnica_en": "video",
+  "tecnica_fr": "vidéo",
+  "medidas": "482 × 720 px, 14 s",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/7",
+  "sonido": true
  },
  {
   "id": "250525b",
@@ -3492,6 +3583,52 @@
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/11"
  },
  {
+  "id": "250520b",
+  "titulo": "Philosophy_had_broken",
+  "serie": "GIFs_fORMATOs_vARIABLEs",
+  "carpeta": "obra/250520b_PhilosophyHadBroken",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blue",
+   "magenta",
+   "cyan"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF",
+  "tecnica_en": "GIF",
+  "tecnica_fr": "GIF",
+  "medidas": "1556 × 2048 px",
+  "imagen": "provisional",
+  "edicion": "5",
+  "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/0"
+ },
+ {
   "id": "250520",
   "titulo": "Todos queremos ver",
   "carpeta": "obra/250520_Todosqueremosver",
@@ -3519,7 +3656,8 @@
   "rescate": "2026",
   "imagen": "original",
   "destino": [
-   "publicado"
+   "publicado",
+   "vendido"
   ],
   "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/1",
   "serie": "GIFs_fORMATOs_vARIABLEs",
@@ -3872,6 +4010,54 @@
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/4"
  },
  {
+  "id": "250514b",
+  "titulo": "OOO_pera (Object-Oriented Ontolgy)",
+  "serie": "VIDEOGIF's 720x480 px",
+  "carpeta": "obra/250514b_OOOpera",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "blush"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "fotografiado",
+   "generado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video",
+  "tecnica_en": "video",
+  "tecnica_fr": "vidéo",
+  "medidas": "480 × 740 px, 3 s",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/6",
+  "sonido": true
+ },
+ {
   "id": "250514",
   "titulo": "Sacerdote",
   "serie": "GIFs 700x700px",
@@ -3917,6 +4103,280 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/3"
+ },
+ {
+  "id": "250513",
+  "titulo": "artista_superficial",
+  "serie": "VIDEOGIF's 720x480 px",
+  "carpeta": "obra/250513_ArtistaSuperficial",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blue",
+   "cyan"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video",
+  "tecnica_en": "video",
+  "tecnica_fr": "vidéo",
+  "medidas": "480 × 720 px, 20 s",
+  "imagen": "original",
+  "edicion": "6",
+  "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/5",
+  "sonido": true
+ },
+ {
+  "id": "250512",
+  "titulo": "Already merit / Ya merito",
+  "serie": "VIDEOGIF's 720x480 px",
+  "carpeta": "obra/250512_YaMerito",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video",
+  "tecnica_en": "video",
+  "tecnica_fr": "vidéo",
+  "medidas": "480 × 720 px, 2 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/4",
+  "sonido": true
+ },
+ {
+  "id": "250509b",
+  "titulo": "Canales Hypersensualizados",
+  "serie": "VIDEOGIF's 720x480 px",
+  "carpeta": "obra/250509b_CanalesHypersensualizados",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "pink",
+   "magenta",
+   "cyan"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video",
+  "tecnica_en": "video",
+  "tecnica_fr": "vidéo",
+  "medidas": "480 × 720 px, 12 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/3",
+  "sonido": true
+ },
+ {
+  "id": "250509",
+  "titulo": "happysad",
+  "serie": "GIFs 600x600px",
+  "carpeta": "obra/250509_Happysad",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "portrait"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF",
+  "tecnica_en": "GIF",
+  "tecnica_fr": "GIF",
+  "medidas": "600 × 600 px",
+  "imagen": "provisional",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1EPn3h2UWoSEbhnC1qwcQVMyYopJLW9Nab/2"
+ },
+ {
+  "id": "250508",
+  "titulo": "La clave del éxito",
+  "serie": "GIFs 600x600px",
+  "carpeta": "obra/250508_LaClaveDelExito",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blush"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF",
+  "tecnica_en": "GIF",
+  "tecnica_fr": "GIF",
+  "medidas": "600 × 600 px",
+  "imagen": "provisional",
+  "edicion": "20",
+  "link": "https://objkt.com/tokens/KT1EPn3h2UWoSEbhnC1qwcQVMyYopJLW9Nab/1"
+ },
+ {
+  "id": "250507",
+  "titulo": "Machine Rose",
+  "serie": "VIDEOGIF's 720x480 px",
+  "carpeta": "obra/250507_MachineRose",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "still life"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "fotografiado",
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video",
+  "tecnica_en": "video",
+  "tecnica_fr": "vidéo",
+  "medidas": "480 × 740 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/2",
+  "sonido": true
  },
  {
   "id": "250505",
@@ -4052,6 +4512,49 @@
   "exhibicion": [
    "«Ruido Influencia», Galería Espacio Libre, CDMX, 2025"
   ]
+ },
+ {
+  "id": "250427e",
+  "titulo": "La quijada mueve al mundo",
+  "serie": "FrictionFiction",
+  "carpeta": "obra/250427e_LaQuijadaMueveAlMundo",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "white",
+   "gray"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF",
+  "tecnica_en": "GIF",
+  "tecnica_fr": "GIF",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1G7RqPosEG7NEoCZVE8cv17qfdZiq5sB4U/3"
  },
  {
   "id": "250427d",
@@ -4225,6 +4728,93 @@
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/1",
   "edicion": "abierta"
+ },
+ {
+  "id": "250424",
+  "titulo": "I want to be 3D",
+  "serie": "FrictionFiction",
+  "carpeta": "obra/250424_IWantToBe3D",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "lemon-lime",
+   "magenta"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF",
+  "tecnica_en": "GIF",
+  "tecnica_fr": "GIF",
+  "medidas": "500 × 500 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1G7RqPosEG7NEoCZVE8cv17qfdZiq5sB4U/2"
+ },
+ {
+  "id": "250422",
+  "titulo": "Need for Screen",
+  "serie": "FrictionFiction",
+  "carpeta": "obra/250422_NeedForScreen",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "gray",
+   "white"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF",
+  "tecnica_en": "GIF",
+  "tecnica_fr": "GIF",
+  "medidas": "1000 × 1000 px",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1G7RqPosEG7NEoCZVE8cv17qfdZiq5sB4U/1"
  },
  {
   "id": "250419b11",

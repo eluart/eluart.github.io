@@ -2158,6 +2158,51 @@
   ]
  },
  {
+  "id": "250715",
+  "titulo": "Opacidades y otros desafíos",
+  "serie": "Intro",
+  "carpeta": "obra/250715_OpacidadesyOtrosDesafios",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "green"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "landscape"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "construido",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, 3D y collage",
+  "tecnica_en": "video, 3D and collage",
+  "tecnica_fr": "vidéo, 3D et collage",
+  "medidas": "1304 × 1096 px, 5 s",
+  "imagen": "provisional",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/13"
+ },
+ {
   "id": "250713",
   "titulo": "Beggar",
   "serie": "Museo",
@@ -5022,6 +5067,53 @@
   "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/5"
  },
  {
+  "id": "250319",
+  "titulo": "The Invisible Body",
+  "serie": "Intro",
+  "carpeta": "obra/250319_TheInvisibleBody",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "black",
+   "gray"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "dibujado",
+   "animado",
+   "recortado o pegado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, dibujo con mouse y collage",
+  "tecnica_en": "video, mouse drawing and collage",
+  "tecnica_fr": "vidéo, dessin à la souris et collage",
+  "medidas": "576 × 768 px, 45 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/12",
+  "sonido": true
+ },
+ {
   "id": "250317",
   "titulo": "Arma Personal Para Ratones / Personal Weapon for Mice",
   "serie": "I might be a rat",
@@ -5156,6 +5248,426 @@
   "imagen": "provisional",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/6"
+ },
+ {
+  "id": "250305",
+  "titulo": "Are You Weird Enough?",
+  "serie": "Intro",
+  "carpeta": "obra/250305_AreYouWeirdEnough",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura con mouse",
+  "tecnica_en": "video, mouse painting",
+  "tecnica_fr": "vidéo, peinture à la souris",
+  "medidas": "1556 × 2048 px, 14 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/11",
+  "sonido": true
+ },
+ {
+  "id": "250302",
+  "titulo": "Spell",
+  "serie": "Intro",
+  "carpeta": "obra/250302_Spell",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "green"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "interior"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura con mouse",
+  "tecnica_en": "video, mouse painting",
+  "tecnica_fr": "vidéo, peinture à la souris",
+  "medidas": "1556 × 2048 px, 7 s",
+  "imagen": "original",
+  "edicion": "2",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/10",
+  "sonido": true
+ },
+ {
+  "id": "250301",
+  "titulo": "Your Host",
+  "serie": "Intro",
+  "carpeta": "obra/250301_YourHost",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "interior"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura con mouse",
+  "tecnica_en": "video, mouse painting",
+  "tecnica_fr": "vidéo, peinture à la souris",
+  "medidas": "1556 × 2048 px, 20 s",
+  "imagen": "original",
+  "edicion": "6",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/9",
+  "sonido": true
+ },
+ {
+  "id": "250227",
+  "titulo": "Cheap Hotel Bed",
+  "serie": "Intro",
+  "carpeta": "obra/250227_CheapHotelBed",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "green",
+   "yellow",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "interior"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura con mouse",
+  "tecnica_en": "video, mouse painting",
+  "tecnica_fr": "vidéo, peinture à la souris",
+  "medidas": "1556 × 2048 px, 20 s",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/8",
+  "sonido": true
+ },
+ {
+  "id": "250226",
+  "titulo": "Analog Dub VR",
+  "serie": "Intro",
+  "carpeta": "obra/250226_AnalogDubVR",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "magenta",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura con mouse",
+  "tecnica_en": "video, mouse painting",
+  "tecnica_fr": "vidéo, peinture à la souris",
+  "medidas": "1556 × 2048 px, 10 s",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/7",
+  "sonido": true
+ },
+ {
+  "id": "250224",
+  "titulo": "Electric Foot Massager",
+  "serie": "Intro",
+  "carpeta": "obra/250224_ElectricFootMassager",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "green",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "interior"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura con mouse",
+  "tecnica_en": "video, mouse painting",
+  "tecnica_fr": "vidéo, peinture à la souris",
+  "medidas": "1556 × 2048 px, 20 s",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/6",
+  "sonido": true
+ },
+ {
+  "id": "250223",
+  "titulo": "I Need You Back Alexa",
+  "serie": "Intro",
+  "carpeta": "obra/250223_INeedYouBackAlexa",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "lemon-lime",
+   "cyan"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura con mouse",
+  "tecnica_en": "video, mouse painting",
+  "tecnica_fr": "vidéo, peinture à la souris",
+  "medidas": "1556 × 2048 px, 20 s",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/5",
+  "sonido": true
+ },
+ {
+  "id": "250222h",
+  "titulo": "Go To Hell",
+  "serie": "Intro",
+  "carpeta": "obra/250222h_GoToHell",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "black"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "interior"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura con mouse",
+  "tecnica_en": "video, mouse painting",
+  "tecnica_fr": "vidéo, peinture à la souris",
+  "medidas": "1556 × 2048 px, 2 s",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/4",
+  "sonido": true
+ },
+ {
+  "id": "250222g",
+  "titulo": "Trump",
+  "serie": "Intro",
+  "carpeta": "obra/250222g_Trump",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blue",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "interior"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, pintura con mouse",
+  "tecnica_en": "video, mouse painting",
+  "tecnica_fr": "vidéo, peinture à la souris",
+  "medidas": "1556 × 2048 px, 2 s",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/3",
+  "sonido": true
  },
  {
   "serie": "Fast and Cheap",
@@ -6289,6 +6801,50 @@
   "tecnica_fr": "GIF, peinture numérique animée",
   "medidas": "2200 × 2200 px",
   "imagen": "original"
+ },
+ {
+  "id": "250105",
+  "titulo": "Modern Playground",
+  "serie": "Intro",
+  "carpeta": "obra/250105_ModernPlayground",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "motivo": [
+   "architecture"
+  ],
+  "animo": [
+   "nervous"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "construido",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, 3D",
+  "tecnica_en": "GIF, 3D",
+  "tecnica_fr": "GIF, 3D",
+  "medidas": "540 × 960 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/2"
  },
  {
   "id": "241227",

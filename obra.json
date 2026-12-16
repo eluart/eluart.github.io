@@ -3099,6 +3099,52 @@
   ]
  },
  {
+  "id": "250620",
+  "titulo": "Arquitectura Degenerativa",
+  "carpeta": "obra/250620_ArquitecturaDegenerativa",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blue",
+   "cyan"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video",
+  "tecnica_en": "video",
+  "tecnica_fr": "vidéo",
+  "medidas": "1080 × 1920 px, 4 s",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1FpQuD7kThCEoXjFAoPpNF34UJiS4UFdRJ/23",
+  "sonido": true
+ },
+ {
   "id": "250613",
   "titulo": "Euronation",
   "serie": "16:9",

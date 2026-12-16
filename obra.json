@@ -3070,6 +3070,99 @@
   "link": "https://objkt.com/tokens/KT1UGcSGsKhPRQK2zVxFsQUDHz8WNpqVWB4Z/1"
  },
  {
+  "id": "250531",
+  "titulo": "I can't recall her butt but she was a horse",
+  "serie": "Souvenirs",
+  "carpeta": "obra/250531_ICantRecallHerButt",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "gray"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "animo": [
+   "nostalgic"
+  ],
+  "motivo": [
+   "figure",
+   "landscape"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "escaneado",
+   "recortado o pegado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen escaneada",
+  "tecnica_en": "GIF, scanned image",
+  "tecnica_fr": "GIF, image scannée",
+  "medidas": "959 × 622 px, 8 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1Gt3b5e1E7ZBYb6SUTazEorZzLjcFn1ygq/3"
+ },
+ {
+  "id": "250530",
+  "titulo": "vivid memories on Saint-Denis Street",
+  "serie": "Souvenirs",
+  "carpeta": "obra/250530_VividMemoriesOnSaintDenisStreet",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "red",
+   "lemon-lime"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "animo": [
+   "nostalgic"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "escaneado",
+   "generado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, fotografía escaneada e imágenes con IA",
+  "tecnica_en": "video, scanned photograph and AI images",
+  "tecnica_fr": "vidéo, photographie scannée et images IA",
+  "medidas": "1212 × 1802 px, 15 s",
+  "imagen": "original",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1Gt3b5e1E7ZBYb6SUTazEorZzLjcFn1ygq/1",
+  "sonido": true
+ },
+ {
   "id": "250528b",
   "titulo": "diamonds_ARE_forever_and_TEETH_TOO",
   "serie": "GIFs 700x700px",
@@ -4611,6 +4704,53 @@
   "estilo": [
    "popesque"
   ]
+ },
+ {
+  "id": "250418",
+  "titulo": "Eustache",
+  "serie": "Souvenirs",
+  "carpeta": "obra/250418_Eustache",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blush",
+   "orange",
+   "red"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "animo": [
+   "nostalgic"
+  ],
+  "motivo": [
+   "architecture"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "fotografiado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, fotografía quemada y escaneo",
+  "tecnica_en": "GIF, burned photograph and scan",
+  "tecnica_fr": "GIF, photographie brûlée et scan",
+  "medidas": "432 × 648 px, 5 s",
+  "imagen": "original",
+  "edicion": "7",
+  "link": "https://objkt.com/tokens/KT1Gt3b5e1E7ZBYb6SUTazEorZzLjcFn1ygq/0"
  },
  {
   "id": "250404",

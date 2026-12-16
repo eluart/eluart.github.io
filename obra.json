@@ -5692,6 +5692,98 @@
   "sonido": true
  },
  {
+  "id": "250403c",
+  "titulo": "Dress Code",
+  "serie": "Born Again",
+  "carpeta": "obra/250403c_DressCode",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "green",
+   "orange"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "construido",
+   "fotografiado",
+   "generado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "títere de barro e IA",
+  "tecnica_en": "clay puppet and AI",
+  "tecnica_fr": "marionnette en argile et IA",
+  "medidas": "917 × 688 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1GvcdmVooBgskV6iUAGpRq8HacrTydMjQx/1"
+ },
+ {
+  "id": "250403b",
+  "titulo": "momento dramático antes de ganar un billetito",
+  "serie": "Born Again",
+  "carpeta": "obra/250403b_MomentoDramatico",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "yellow",
+   "blue"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "construido",
+   "fotografiado",
+   "pintado",
+   "generado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "escultura en barro, pintura con mouse e IA",
+  "tecnica_en": "clay sculpture, mouse painting and AI",
+  "tecnica_fr": "sculpture en argile, peinture à la souris et IA",
+  "medidas": "3684 × 3024 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1GvcdmVooBgskV6iUAGpRq8HacrTydMjQx/2"
+ },
+ {
   "id": "250403",
   "titulo": "Compra ya! Tu tierra y libertad",
   "serie": "Intermezzo",

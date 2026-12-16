@@ -1465,6 +1465,173 @@
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/1"
  },
  {
+  "id": "250907",
+  "titulo": "Bully and Friends",
+  "carpeta": "obra/250907_BullyAndFriends",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "cyan",
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura con mouse",
+  "tecnica_en": "mouse painting",
+  "tecnica_fr": "peinture à la souris",
+  "medidas": "2000 × 2000 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/15723"
+ },
+ {
+  "id": "250902",
+  "titulo": "Glued",
+  "carpeta": "obra/250902_Glued",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "yellow"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura con mouse",
+  "tecnica_en": "mouse painting",
+  "tecnica_fr": "peinture à la souris",
+  "medidas": "2000 × 2000 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/15108"
+ },
+ {
+  "id": "250827b",
+  "titulo": "Romantic Fervor",
+  "carpeta": "obra/250827b_RomanticFervor",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "pink",
+   "blush"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura con mouse",
+  "tecnica_en": "mouse painting",
+  "tecnica_fr": "peinture à la souris",
+  "medidas": "2000 × 2000 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/14438"
+ },
+ {
+  "id": "250827",
+  "titulo": "Levi's",
+  "carpeta": "obra/250827_Levis",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "blush",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura con mouse",
+  "tecnica_en": "mouse painting",
+  "tecnica_fr": "peinture à la souris",
+  "medidas": "2000 × 2000 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/14347"
+ },
+ {
   "serie": "Exteriores",
   "ano": [
    "2025"
@@ -3766,6 +3933,51 @@
   "imagen": "original",
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/10"
+ },
+ {
+  "id": "250517c",
+  "titulo": "[M] + [C] + ∞[A]",
+  "carpeta": "obra/250517c_MCA",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "magenta",
+   "blue"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado",
+   "destruido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, imagen escaneada",
+  "tecnica_en": "GIF, scanned image",
+  "tecnica_fr": "GIF, image scannée",
+  "medidas": "700 × 700 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/1530",
+  "serie": "GIFs 700x700px"
  },
  {
   "id": "250517b",

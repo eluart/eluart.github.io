@@ -1507,6 +1507,49 @@
   "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/15723"
  },
  {
+  "id": "250905",
+  "titulo": "Sharp Cloud",
+  "carpeta": "obra/250905_SharpCloud",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "pink",
+   "magenta"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura con mouse",
+  "tecnica_en": "mouse painting",
+  "tecnica_fr": "peinture à la souris",
+  "medidas": "2000 × 2000 px",
+  "imagen": "provisional",
+  "edicion": "1",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/15536"
+ },
+ {
   "id": "250902",
   "titulo": "Glued",
   "carpeta": "obra/250902_Glued",
@@ -1546,6 +1589,138 @@
   "imagen": "provisional",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/15108"
+ },
+ {
+  "id": "250831",
+  "titulo": "Mood Mode",
+  "carpeta": "obra/250831_MoodMode",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "yellow",
+   "red",
+   "orange"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura con mouse",
+  "tecnica_en": "mouse painting",
+  "tecnica_fr": "peinture à la souris",
+  "medidas": "2000 × 2000 px",
+  "imagen": "provisional",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/14880"
+ },
+ {
+  "id": "250830",
+  "titulo": "Soft Hard and Blurry",
+  "carpeta": "obra/250830_SoftHardAndBlurry",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "yellow",
+   "orange",
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura con mouse",
+  "tecnica_en": "mouse painting",
+  "tecnica_fr": "peinture à la souris",
+  "medidas": "2000 × 2000 px",
+  "imagen": "provisional",
+  "edicion": "3",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/14723"
+ },
+ {
+  "id": "250828",
+  "titulo": "This is Really Serious",
+  "carpeta": "obra/250828_ThisIsReallySerious",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "green",
+   "red"
+  ],
+  "cualidad": [
+   "bright"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pintura con mouse",
+  "tecnica_en": "mouse painting",
+  "tecnica_fr": "peinture à la souris",
+  "medidas": "2000 × 2000 px",
+  "imagen": "provisional",
+  "edicion": "4",
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/14558"
  },
  {
   "id": "250827b",
@@ -3374,6 +3549,54 @@
   "link": "https://objkt.com/tokens/KT1UGcSGsKhPRQK2zVxFsQUDHz8WNpqVWB4Z/1"
  },
  {
+  "id": "250604",
+  "titulo": "Rotated Accident Manipulation",
+  "serie": "Polaroids",
+  "carpeta": "obra/250604_RotatedAccidentManipulation",
+  "imagenes": [
+   "01.gif"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "black",
+   "white",
+   "gray"
+  ],
+  "cualidad": [
+   "dark"
+  ],
+  "estilo": [],
+  "motivo": [
+   "still life"
+  ],
+  "animo": [
+   "nostalgic"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "fotografiado",
+   "escaneado",
+   "animado",
+   "generado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "GIF, polaroid escaneada y animada",
+  "tecnica_en": "GIF, animated scanned polaroid",
+  "tecnica_fr": "GIF, polaroïd scanné et animé",
+  "medidas": "630 × 520 px",
+  "imagen": "original",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1UGcSGsKhPRQK2zVxFsQUDHz8WNpqVWB4Z/4"
+ },
+ {
   "id": "250531",
   "titulo": "I can't recall her butt but she was a horse",
   "serie": "Souvenirs",
@@ -4730,6 +4953,54 @@
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/2",
   "sonido": true
+ },
+ {
+  "id": "250506",
+  "titulo": "sooner_than_later",
+  "carpeta": "obra/250506_SoonerThanLater",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "blush",
+   "green"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "estilo": [],
+  "animo": [
+   "nervous"
+  ],
+  "motivo": [
+   "abstract"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "fotografiado",
+   "pintado",
+   "animado",
+   "sonorizado"
+  ],
+  "destino": [
+   "publicado",
+   "vendido"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, fotografía y pintura digital",
+  "tecnica_en": "video, photography and digital painting",
+  "tecnica_fr": "vidéo, photographie et peinture numérique",
+  "medidas": "480 × 720 px, 9 s",
+  "imagen": "original",
+  "edicion": "10",
+  "sonido": true,
+  "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/102"
  },
  {
   "id": "250505",

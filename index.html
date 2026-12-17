@@ -390,7 +390,24 @@ function armarExposiciones() {
   c.v = [...todas].sort((a, b) => ano(b) - ano(a) || a.localeCompare(b)).map(e => [e, corto(e), trad(corto(e), 'en'), trad(corto(e), 'fr')]);
 }
 fetch('exposiciones.json', { cache: 'no-store' }).then(r => r.json()).then(j => { SALAS = j; if (OBRAS) mostrarObras(); }).catch(() => {});
-fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); escribirDireccion(); dibujar(); });
+// Entrada sin link: un cruce al azar que dé pocas obras (máx. 4), para que la primera carga sea ligera y cambie cada visita (17/12/2026).
+// No se escribe en la dirección: recargar da otro cruce. Al tocar un menú, la dirección vuelve a escribirse.
+function cruceAlAzar() {
+  const cuenta = e => OBRAS.filter(o => CATEGORIAS.every(c => !e[c.k] || (o[c.k] || []).includes(e[c.k]))).length;
+  let mejor = null, n = Infinity;
+  for (let intento = 0; intento < 30 && n > 4; intento++) {
+    const o = OBRAS[Math.floor(Math.random() * OBRAS.length)], e = {};
+    for (const c of CATEGORIAS.filter(c => (o[c.k] || []).length).sort(() => Math.random() - .5)) {
+      const vs = o[c.k].filter(v => c.v.some(x => x[0] === v)); if (!vs.length) continue;
+      e[c.k] = vs[Math.floor(Math.random() * vs.length)];
+      if (Object.keys(e).length >= 2 && cuenta(e) <= 4) break;
+    }
+    const m = cuenta(e); if (m < n) { mejor = e; n = m; }
+  }
+  Object.assign(estado, mejor);
+}
+
+fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); if (!CATEGORIAS.some(c => estado[c.k])) cruceAlAzar(); else escribirDireccion(); dibujar(); });
 </script>
 <script>
 // Favicon que gira: Chrome/Safari no animan GIF en la pestaña, así que se cambia cuadro por cuadro (17/12/2026).

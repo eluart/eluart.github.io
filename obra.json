@@ -20896,7 +20896,8 @@
   ],
   "procedimiento": [
    "pintado",
-   "encontrado"
+   "encontrado",
+   "enmarcado"
   ],
   "destino": [
    "vendido",
@@ -21777,14 +21778,14 @@
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
-  "tecnica": "collage sobre papel",
-  "tecnica_en": "collage on paper",
-  "tecnica_fr": "collage sur papier",
+  "tecnica": "postal sobre tarjeta publicitaria",
+  "tecnica_en": "postcard on an advertising card",
+  "tecnica_fr": "carte postale sur carte publicitaire",
   "imagen": "rescatada"
  },
  {
   "id": "050003d",
-  "titulo": "Sin título (cuerpo en fondo negro)",
+  "titulo": "Renoma",
   "carpeta": "obra/050003d_SinTítuloCuerpoEnFondoNegro",
   "imagenes": [
    "01.jpg"
@@ -21809,7 +21810,8 @@
   ],
   "procedimiento": [
    "recortado o pegado",
-   "encontrado"
+   "encontrado",
+   "enmarcado"
   ],
   "destino": [
    "desconocido",
@@ -21817,9 +21819,9 @@
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
-  "tecnica": "collage sobre papel",
-  "tecnica_en": "collage on paper",
-  "tecnica_fr": "collage sur papier",
+  "tecnica": "publicidad con hueco sobre tarjeta postal",
+  "tecnica_en": "ad with a hole over a postcard",
+  "tecnica_fr": "publicité trouée sur carte postale",
   "imagen": "rescatada"
  },
  {
@@ -21849,7 +21851,8 @@
   ],
   "procedimiento": [
    "recortado o pegado",
-   "encontrado"
+   "encontrado",
+   "enmarcado"
   ],
   "destino": [
    "desconocido",
@@ -21857,9 +21860,9 @@
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
-  "tecnica": "collage sobre papel",
-  "tecnica_en": "collage on paper",
-  "tecnica_fr": "collage sur papier",
+  "tecnica": "Jeune fille de Picabia sobre tarjeta postal",
+  "tecnica_en": "Picabia's Jeune fille over a postcard",
+  "tecnica_fr": "Jeune fille de Picabia sur carte postale",
   "medidas": "14,8 × 10,5 cm",
   "imagen": "rescatada"
  },
@@ -21938,7 +21941,8 @@
   ],
   "procedimiento": [
    "recortado o pegado",
-   "encontrado"
+   "encontrado",
+   "enmarcado"
   ],
   "destino": [
    "desconocido",
@@ -21946,9 +21950,9 @@
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
-  "tecnica": "collage sobre papel",
-  "tecnica_en": "collage on paper",
-  "tecnica_fr": "collage sur papier",
+  "tecnica": "publicidad con hueco sobre tarjeta postal",
+  "tecnica_en": "ad with a hole over a postcard",
+  "tecnica_fr": "publicité trouée sur carte postale",
   "medidas": "20,4 × 14,8 cm",
   "imagen": "rescatada"
  },

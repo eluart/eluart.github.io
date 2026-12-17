@@ -332,7 +332,8 @@ function mostrarObras() {
     const l1 = document.createElement('p');
     // Como las fichas de Jonathan Lasker (17/12/2026): título en itálica / técnica / año / medidas.
     const it = document.createElement('i'); it.textContent = tit(o.titulo, lang);
-    l1.append(it, o.serie ? ' (' + o.serie + ')' : '', o.sonido ? ' (' + T.sonido + ')' : '');
+    l1.append(it, o.serie ? ' (' + o.serie.replace(/\(/g, '[').replace(/\)/g, ']') + ')' : '', // paréntesis dentro de paréntesis → corchetes (RAE, Chicago)
+      o.sonido ? ' (' + T.sonido + ')' : '');
     f.appendChild(l1);
     const pal = w => (lang !== 'es' && PALABRAS[w] && PALABRAS[w][lang]) || w;
     const tec = (lang !== 'es' && o['tecnica_' + lang]) || o.tecnica;

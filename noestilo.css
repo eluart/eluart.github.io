@@ -27,3 +27,6 @@ body { background: #f2efe8; }
   .sola .obra > iframe { width: calc(100vw - 16px); height: 60vh; }
 }
 .menu-obra { display: block; white-space: nowrap; }
+
+/* hover: rojo puro (17/12/2026) */
+a:hover { color: #ff0000; }

@@ -392,5 +392,14 @@ function armarExposiciones() {
 fetch('exposiciones.json', { cache: 'no-store' }).then(r => r.json()).then(j => { SALAS = j; if (OBRAS) mostrarObras(); }).catch(() => {});
 fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); escribirDireccion(); dibujar(); });
 </script>
+<script>
+// Favicon que gira: Chrome/Safari no animan GIF en la pestaña, así que se cambia cuadro por cuadro (17/12/2026).
+(() => { const img = new Image(); img.src = 'favicon-giro.png';
+  img.onload = () => { const n = img.width / 64, c = document.createElement('canvas'); c.width = c.height = 64;
+    const g = c.getContext('2d'), urls = [];
+    for (let i = 0; i < n; i++) { g.clearRect(0, 0, 64, 64); g.drawImage(img, i * 64, 0, 64, 64, 0, 0, 64, 64); urls.push(c.toDataURL()); }
+    const link = document.querySelector('link[rel=icon]'); let i = 0;
+    setInterval(() => { if (!document.hidden) link.href = urls[i = (i + 1) % n]; }, 90); }; })();
+</script>
 </body>
 </html>

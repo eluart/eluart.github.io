@@ -6406,18 +6406,18 @@
    "horizontal"
   ],
   "procedimiento": [
-   "construido",
-   "filmado",
-   "sonorizado"
+   "dibujado",
+   "sonorizado",
+   "generado"
   ],
   "destino": [
    "publicado",
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video de escultura de barro",
-  "tecnica_en": "video of clay sculpture",
-  "tecnica_fr": "vidéo d’une sculpture en argile",
+  "tecnica": "video, dibujo digital sobre foto alterada con IA",
+  "tecnica_en": "video, digital drawing on AI-altered photo",
+  "tecnica_fr": "vidéo, dessin numérique sur photo modifiée par IA",
   "medidas": "1080 × 1920 px, 19 s",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/1",

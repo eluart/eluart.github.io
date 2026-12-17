@@ -10114,7 +10114,8 @@
    "bored"
   ],
   "motivo": [
-   "figure"
+   "figure",
+   "landscape"
   ],
   "formato": [
    "horizontal"
@@ -10129,9 +10130,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "dibujo digital sobre foto encontrada",
-  "tecnica_en": "digital drawing on found photo",
-  "tecnica_fr": "dessin numérique sur photo trouvée",
+  "tecnica": "dibujo digital sobre foto",
+  "tecnica_en": "digital drawing on photo",
+  "tecnica_fr": "dessin numérique sur photo",
   "medidas": "1473 × 882 px",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/8",

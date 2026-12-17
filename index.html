@@ -197,6 +197,8 @@ function dibujar() {
     s.addEventListener('change', () => {
       if (s.value) estado[c.k] = s.value; else delete estado[c.k];
       escribirDireccion();
+      // Vaciar todo es barajar de nuevo: el sitio nunca queda vacío (17/12/2026).
+      if (!CATEGORIAS.some(k => estado[k.k])) { cruceAlAzar(); dibujar(); return; }
       mostrarCruce();
     });
     etiqueta.appendChild(s);

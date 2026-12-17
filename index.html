@@ -136,21 +136,35 @@ const OSCUROS = ['black', 'blue'];
 let lang = 'es';
 const estado = {};
 
+// Dirección legible: las opciones elegidas, en inglés, como en la línea del cruce (17/12/2026).
+// eluart.github.io/?white+2025+animated · el idioma va primero si no es español (?en+white…).
+// Las direcciones viejas (?color=white&ano=2025) se siguen leyendo.
+const slug = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 function leerDireccion() {
-  const p = new URLSearchParams(location.search);
-  if (COL[p.get('lang')]) lang = p.get('lang');
-  for (const c of CATEGORIAS) {
-    const v = p.get(c.k);
-    if (v && c.v.some(x => x[0] === v)) estado[c.k] = v;
+  const raw = decodeURIComponent(location.search.slice(1));
+  if (raw.includes('=')) {
+    const p = new URLSearchParams(location.search);
+    if (COL[p.get('lang')]) lang = p.get('lang');
+    for (const c of CATEGORIAS) {
+      const v = p.get(c.k);
+      if (v && c.v.some(x => x[0] === v)) estado[c.k] = v;
+    }
+    return;
+  }
+  for (const t of raw.split(/[+ ]/).filter(Boolean)) {
+    if (COL[t]) { lang = t; continue; }
+    for (const c of CATEGORIAS) {
+      const x = c.v.find(x => slug(x[2]) === t || slug(x[0]) === t);
+      if (x) { estado[c.k] = x[0]; break; }
+    }
   }
 }
 
 function escribirDireccion() {
-  const p = new URLSearchParams();
-  if (lang !== 'es') p.set('lang', lang);
-  for (const c of CATEGORIAS) if (estado[c.k]) p.set(c.k, estado[c.k]);
-  const q = p.toString();
-  history.replaceState(null, '', q ? '?' + q : location.pathname);
+  const t = [];
+  if (lang !== 'es') t.push(lang);
+  for (const c of CATEGORIAS) if (estado[c.k]) { const x = c.v.find(x => x[0] === estado[c.k]); t.push(slug(x ? x[2] : estado[c.k])); }
+  history.replaceState(null, '', t.length ? '?' + t.join('+') : location.pathname);
 }
 
 function dibujar() {
@@ -374,7 +388,7 @@ function armarExposiciones() {
   c.v = [...todas].sort((a, b) => ano(b) - ano(a) || a.localeCompare(b)).map(e => [e, corto(e), trad(corto(e), 'en'), trad(corto(e), 'fr')]);
 }
 fetch('exposiciones.json', { cache: 'no-store' }).then(r => r.json()).then(j => { SALAS = j; if (OBRAS) mostrarObras(); }).catch(() => {});
-fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); dibujar(); });
+fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); escribirDireccion(); dibujar(); });
 </script>
 </body>
 </html>

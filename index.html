@@ -21,7 +21,7 @@
 
 <div id="obras"></div>
 
-<div id="firma">Eluart · <a id="reformat" href="https://objkt.com/profile/tz1cdyYpsF7ukWPKNPWBJrBQMEuPNX7qdHRA/created" target="_blank" rel="noopener">reformateando desde 2026</a> · <a href="mailto:eluart@gmail.com">eluart@gmail.com</a></div>
+<div id="firma"><span id="libre">ⓕ</span> 2003–2026 Eluart · <a id="reformat" href="https://objkt.com/profile/tz1cdyYpsF7ukWPKNPWBJrBQMEuPNX7qdHRA/created" target="_blank" rel="noopener">reformateando desde 2026</a> · <a href="mailto:eluart@gmail.com">eluart@gmail.com</a></div>
 <script>
 // Cada categoría: clave en la dirección, nombre en 3 idiomas, valores.
 // Cada valor: [clave, es, en, fr]. La clave es el nombre que tiene en Figma.
@@ -179,6 +179,8 @@ function escribirDireccion() {
 function dibujar() {
   document.documentElement.lang = lang;
   document.getElementById('reformat').textContent = TEXTOS[lang].firma;
+  // ⓕ: libre para reformatear (17/12/2026). Ni © ni (ɔ): que reformateen la obra es un honor.
+  document.getElementById('libre').title = { es: 'libre para reformatear', en: 'free to reformat', fr: 'libre de reformater' }[lang];
   document.querySelectorAll('#idiomas a').forEach(a => a.classList.toggle('activo', a.dataset.l === lang));
 
   const menus = document.getElementById('menus');

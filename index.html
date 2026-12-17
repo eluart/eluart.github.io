@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -135,11 +135,11 @@ const FONDOS = { green:'#33cc33', pink:'#ff99cc', blush:'#f2d1c4', orange:'#ff66
   'lemon-lime':'#ccf226', cyan:'#00ffff', blue:'#3333ff', gray:'#999999', black:'#000000', white:'#ffffff', magenta:'#e500b2' };
 const OSCUROS = ['black', 'blue'];
 
-let lang = 'es';
+let lang = 'en';
 const estado = {};
 
 // Dirección legible: las opciones elegidas, en inglés, como en la línea del cruce (17/12/2026).
-// eluart.github.io/?white+2025+animated · el idioma va primero si no es español (?en+white…).
+// eluart.github.io/?white+2025+animated · el idioma base es inglés; es o fr van primero (?es+white…).
 // Las direcciones viejas (?color=white&ano=2025) se siguen leyendo.
 const slug = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 function leerDireccion() {
@@ -164,7 +164,7 @@ function leerDireccion() {
 
 function escribirDireccion() {
   const t = [];
-  if (lang !== 'es') t.push(lang);
+  if (lang !== 'en') t.push(lang);
   for (const c of CATEGORIAS) if (estado[c.k]) { const x = c.v.find(x => x[0] === estado[c.k]); t.push(slug(x ? x[2] : estado[c.k])); }
   history.replaceState(null, '', t.length ? '?' + t.join('+') : location.pathname);
 }

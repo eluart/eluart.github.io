@@ -10135,9 +10135,7 @@
   "medidas": "1473 × 882 px",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/8",
-  "estilo": [
-   "mspaint"
-  ]
+  "estilo": []
  },
  {
   "id": "240327",
@@ -14020,7 +14018,8 @@
    "cyan"
   ],
   "cualidad": [
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "animo": [
    "calm"
@@ -14048,8 +14047,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/hicetnunc/604363",
   "estilo": [
-   "glitcheado",
-   "pixeleado"
+   "glitcheado"
   ],
   "serie": "hic et nunc"
  },
@@ -14227,8 +14225,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/12",
   "estilo": [
-   "matissiano",
-   "mspaint"
+   "matissiano"
   ]
  },
  {
@@ -14273,8 +14270,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/11",
   "estilo": [
-   "matissiano",
-   "mspaint"
+   "matissiano"
   ]
  },
  {
@@ -14292,7 +14288,8 @@
    "blue"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -14318,10 +14315,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/10",
-  "estilo": [
-   "pixeleado",
-   "mspaint"
-  ]
+  "estilo": []
  },
  {
   "id": "211122h",
@@ -14366,8 +14360,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/9",
   "estilo": [
-   "matissiano",
-   "mspaint"
+   "matissiano"
   ]
  },
  {
@@ -14385,7 +14378,8 @@
    "red"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -14411,10 +14405,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/8",
-  "estilo": [
-   "pixeleado",
-   "mspaint"
-  ]
+  "estilo": []
  },
  {
   "id": "211122f",
@@ -14459,8 +14450,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/7",
   "estilo": [
-   "matissiano",
-   "mspaint"
+   "matissiano"
   ]
  },
  {
@@ -14505,8 +14495,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/6",
   "estilo": [
-   "matissiano",
-   "mspaint"
+   "matissiano"
   ]
  },
  {
@@ -14552,8 +14541,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/5",
   "estilo": [
-   "matissiano",
-   "mspaint"
+   "matissiano"
   ]
  },
  {
@@ -14600,8 +14588,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/4",
   "estilo": [
-   "matissiano",
-   "mspaint"
+   "matissiano"
   ]
  },
  {
@@ -14620,7 +14607,8 @@
    "cyan"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -14646,10 +14634,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/3",
-  "estilo": [
-   "pixeleado",
-   "mspaint"
-  ]
+  "estilo": []
  },
  {
   "id": "211122a",
@@ -14694,8 +14679,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/1",
   "estilo": [
-   "op",
-   "mspaint"
+   "op"
   ]
  },
  {

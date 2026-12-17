@@ -11303,7 +11303,10 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "cartoonesque",
+   "expressionistic"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -11314,7 +11317,10 @@
    "square"
   ],
   "procedimiento": [
-   "pintado"
+   "dibujado",
+   "pintado",
+   "recortado o pegado",
+   "encontrado"
   ],
   "destino": [
    "publicado",

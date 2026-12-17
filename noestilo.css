@@ -30,3 +30,7 @@ body { background: #f2efe8; }
 
 /* hover: rojo puro (17/12/2026) */
 a:hover { color: #ff0000; }
+
+/* fondos oscuros (black, blue): texto y links en blanco; el hover sigue rojo (17/12/2026) */
+body.oscuro, body.oscuro a { color: #fff; }
+body.oscuro a:hover { color: #ff0000; }

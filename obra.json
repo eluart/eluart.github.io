@@ -564,7 +564,9 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "magrittiano"
+  ],
   "animo": [
    "sad"
   ],
@@ -839,7 +841,10 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "magrittiano",
+   "gustoniano"
+  ],
   "animo": [
    "sad"
   ],
@@ -1028,7 +1033,9 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "magrittiano"
+  ],
   "animo": [
    "sad"
   ],
@@ -1051,7 +1058,9 @@
   "medidas": "2000 × 2000 px",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/11",
-  "corriente": []
+  "corriente": [
+   "cartoonesque"
+  ]
  },
  {
   "id": "260111",
@@ -1162,7 +1171,9 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "magrittiano"
+  ],
   "animo": [
    "sad"
   ],
@@ -1251,7 +1262,10 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "magrittiano",
+   "gustoniano"
+  ],
   "animo": [
    "calm"
   ],
@@ -1294,7 +1308,10 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "magrittiano",
+   "gustoniano"
+  ],
   "animo": [
    "nervous"
   ],
@@ -1337,7 +1354,10 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "magrittiano",
+   "gustoniano"
+  ],
   "animo": [
    "calm"
   ],
@@ -1582,7 +1602,9 @@
   "imagen": "provisional",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/15723",
-  "corriente": []
+  "corriente": [
+   "popesque"
+  ]
  },
  {
   "id": "250905",
@@ -2759,7 +2781,9 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "gustoniano"
+  ],
   "motivo": [
    "figure",
    "genre scene"
@@ -2807,7 +2831,9 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "gustoniano"
+  ],
   "motivo": [
    "figure",
    "genre scene"
@@ -2880,7 +2906,9 @@
   "imagen": "original",
   "edicion": "20",
   "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/8",
-  "corriente": []
+  "corriente": [
+   "popesque"
+  ]
  },
  {
   "id": "250709",
@@ -2926,7 +2954,9 @@
   "edicion": "4",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/5",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "popesque"
+  ]
  },
  {
   "id": "250708b",
@@ -2971,7 +3001,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/4",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "popesque"
+  ]
  },
  {
   "id": "250708a",
@@ -3019,7 +3051,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/3",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "expressionistic"
+  ]
  },
  {
   "id": "250707b",
@@ -3382,7 +3416,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/1",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "glitcheado"
+  ]
  },
  {
   "id": "250620",
@@ -3520,7 +3556,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/18",
   "corriente": [
-   "glitcheado"
+   "glitcheado",
+   "expressionistic"
   ]
  },
  {
@@ -4089,7 +4126,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/7",
   "sonido": true,
-  "corriente": []
+  "corriente": [
+   "glitcheado"
+  ]
  },
  {
   "id": "250525b",
@@ -4136,7 +4175,9 @@
   "imagen": "original",
   "edicion": "6",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/13",
-  "corriente": []
+  "corriente": [
+   "popesque"
+  ]
  },
  {
   "id": "250525a",
@@ -4279,7 +4320,9 @@
   "imagen": "provisional",
   "edicion": "5",
   "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/0",
-  "corriente": []
+  "corriente": [
+   "popesque"
+  ]
  },
  {
   "id": "250520",
@@ -4416,7 +4459,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/1530",
   "serie": "GIFs 700x700px",
-  "corriente": []
+  "corriente": [
+   "popesque"
+  ]
  },
  {
   "id": "250517b",
@@ -4513,7 +4558,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/6",
   "corriente": [
-   "glitcheado"
+   "glitcheado",
+   "expressionistic"
   ]
  },
  {
@@ -4660,7 +4706,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/1",
   "corriente": [
-   "glitcheado"
+   "glitcheado",
+   "expressionistic"
   ]
  },
  {
@@ -4808,7 +4855,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/3",
   "corriente": [
-   "glitcheado"
+   "glitcheado",
+   "expressionistic"
   ]
  },
  {
@@ -6334,7 +6382,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "gustoniano"
+  ],
   "animo": [
    "nervous"
   ],
@@ -6502,7 +6552,10 @@
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/2",
   "sonido": true,
-  "corriente": []
+  "corriente": [
+   "expressionistic",
+   "minimalistic"
+  ]
  },
  {
   "id": "250327",
@@ -7016,7 +7069,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/5",
-  "corriente": []
+  "corriente": [
+   "popesque"
+  ]
  },
  {
   "id": "250319",
@@ -7539,7 +7594,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/5",
   "sonido": true,
-  "corriente": []
+  "corriente": [
+   "expressionistic"
+  ]
  },
  {
   "id": "250222h",
@@ -8874,7 +8931,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/4",
-  "corriente": []
+  "corriente": [
+   "minimalistic"
+  ]
  },
  {
   "id": "250125d",
@@ -9105,7 +9164,9 @@
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/6",
   "sonido": true,
-  "corriente": []
+  "corriente": [
+   "cartoonesque"
+  ]
  },
  {
   "id": "250123",
@@ -9547,7 +9608,9 @@
   "tecnica_fr": "GIF, peinture numérique animée",
   "medidas": "1001 × 904 px",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "minimalistic"
+  ]
  },
  {
   "id": "250113a",
@@ -9869,7 +9932,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "gustoniano"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -10810,7 +10875,9 @@
   "medidas": "560 × 560 px",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x918d0f6e209813470d84ea6a6cd61a7880c4a8e1/1",
-  "corriente": []
+  "corriente": [
+   "cartoonesque"
+  ]
  },
  {
   "serie": "Fait divers",
@@ -10943,7 +11010,9 @@
   "medidas": "1000 × 1000 px, 26 s",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/1",
-  "corriente": []
+  "corriente": [
+   "expressionistic"
+  ]
  },
  {
   "serie": "Fait divers",
@@ -12452,7 +12521,9 @@
   "imagen": "rescatada",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/0",
-  "corriente": []
+  "corriente": [
+   "op"
+  ]
  },
  {
   "id": "240103a",
@@ -12749,7 +12820,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -14188,7 +14261,9 @@
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/0",
   "serie": "Suspended Animation",
-  "corriente": []
+  "corriente": [
+   "popesque"
+  ]
  },
  {
   "id": "220106a",
@@ -14458,7 +14533,9 @@
   "edicion": "3",
   "link": "https://objkt.com/tokens/hicetnunc/572140",
   "serie": "hic et nunc",
-  "corriente": []
+  "corriente": [
+   "op"
+  ]
  },
  {
   "id": "211124",
@@ -14593,7 +14670,9 @@
   "estilo": [
    "matissiano"
   ],
-  "corriente": []
+  "corriente": [
+   "op"
+  ]
  },
  {
   "id": "211122i",
@@ -14918,7 +14997,9 @@
   "estilo": [
    "matissiano"
   ],
-  "corriente": []
+  "corriente": [
+   "cartoonesque"
+  ]
  },
  {
   "id": "211122b",
@@ -14963,7 +15044,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/3",
-  "estilo": [],
+  "estilo": [
+   "matissiano"
+  ],
   "corriente": []
  },
  {
@@ -16916,7 +16999,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "gustoniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -17019,7 +17104,9 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "100 × 150 cm",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "popesque"
+  ]
  },
  {
   "id": "200503",
@@ -17038,7 +17125,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "picassiano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -17142,7 +17231,9 @@
   "tecnica_fr": "acrylique sur toile",
   "medidas": "160 × 100 cm",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "op"
+  ]
  },
  {
   "id": "200323",
@@ -17827,7 +17918,8 @@
   "imagen": "original",
   "medidas": "180 × 160 cm",
   "corriente": [
-   "expressionistic"
+   "expressionistic",
+   "cartoonesque"
   ]
  },
  {
@@ -18089,7 +18181,9 @@
   "estilo": [
    "richteriano"
   ],
-  "corriente": []
+  "corriente": [
+   "cartoonesque"
+  ]
  },
  {
   "id": "100414",
@@ -18131,7 +18225,8 @@
   "medidas": "280 × 400 cm",
   "imagen": "original",
   "corriente": [
-   "expressionistic"
+   "expressionistic",
+   "cartoonesque"
   ]
  },
  {
@@ -18173,7 +18268,8 @@
   "imagen": "original",
   "medidas": "107 × 170 cm",
   "corriente": [
-   "expressionistic"
+   "expressionistic",
+   "cartoonesque"
   ]
  },
  {
@@ -19133,7 +19229,9 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "rescatada",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "expressionistic"
+  ]
  },
  {
   "id": "070708m",
@@ -19470,8 +19568,12 @@
   "tecnica_fr": "technique mixte",
   "imagen": "original",
   "medidas": "tríptico, 20 × 20 × 5 cm c/u",
-  "estilo": [],
-  "corriente": []
+  "estilo": [
+   "richteriano"
+  ],
+  "corriente": [
+   "cartoonesque"
+  ]
  },
  {
   "id": "070708c",
@@ -20084,7 +20186,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": []
  },
  {
@@ -21086,7 +21190,9 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "36 × 46 cm",
   "imagen": "rescatada",
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": []
  },
  {
@@ -21128,7 +21234,9 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "35 × 27 cm",
   "imagen": "rescatada",
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": []
  },
  {
@@ -21303,7 +21411,9 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "50 × 100 cm",
   "imagen": "rescatada",
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": []
  },
  {
@@ -21579,7 +21689,9 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": []
  },
  {
@@ -21718,8 +21830,12 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [],
-  "corriente": []
+  "estilo": [
+   "richteriano"
+  ],
+  "corriente": [
+   "cartoonesque"
+  ]
  },
  {
   "id": "060001e",
@@ -22340,7 +22456,8 @@
   "tecnica_fr": "carte postale sur carte publicitaire",
   "imagen": "rescatada",
   "corriente": [
-   "popesque"
+   "popesque",
+   "cartoonesque"
   ]
  },
  {

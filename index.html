@@ -204,7 +204,8 @@ function dibujar() {
       dibujar();
     });
     const m = document.createElement('span'); m.className = 'muestra'; m.style.background = FONDOS[x[0]];
-    l.append(r, m, ' ' + x[COL[lang]]);
+    r.setAttribute('aria-label', x[COL[lang]]); // el nombre no se ve: solo aparece en el cruce y en el link
+    l.append(r, m);
     pal.appendChild(l);
   }
   for (const c of CATEGORIAS) {

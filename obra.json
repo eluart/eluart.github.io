@@ -1134,7 +1134,9 @@
    "muted",
    "matte"
   ],
-  "estilo": [],
+  "estilo": [
+   "davidiano"
+  ],
   "animo": [],
   "motivo": [
    "portrait"
@@ -7571,7 +7573,9 @@
    "cyan"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "davidiano"
+  ],
   "motivo": [
    "figure"
   ],

@@ -2538,9 +2538,7 @@
   "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/6",
-  "estilo": [
-   "glitcheado"
-  ]
+  "estilo": []
  },
  {
   "serie": "Las Bellas Artes",
@@ -2860,9 +2858,7 @@
   "imagen": "original",
   "edicion": "4",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/5",
-  "estilo": [
-   "glitcheado"
-  ]
+  "estilo": []
  },
  {
   "id": "250708b",
@@ -2906,9 +2902,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/4",
-  "estilo": [
-   "glitcheado"
-  ]
+  "estilo": []
  },
  {
   "id": "250708a",
@@ -2955,9 +2949,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/3",
-  "estilo": [
-   "glitcheado"
-  ]
+  "estilo": []
  },
  {
   "id": "250707b",
@@ -3312,9 +3304,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/1",
-  "estilo": [
-   "glitcheado"
-  ]
+  "estilo": []
  },
  {
   "id": "250620",
@@ -3796,7 +3786,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "glitcheado"
+  ],
   "animo": [
    "nervous"
   ],
@@ -3840,9 +3832,7 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [
-   "glitcheado"
-  ],
+  "estilo": [],
   "motivo": [
    "still life"
   ],
@@ -3934,9 +3924,7 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [
-   "glitcheado"
-  ],
+  "estilo": [],
   "motivo": [
    "architecture"
   ],
@@ -4028,9 +4016,7 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [
-   "glitcheado"
-  ],
+  "estilo": [],
   "motivo": [
    "abstract"
   ],
@@ -4124,9 +4110,7 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [
-   "glitcheado"
-  ],
+  "estilo": [],
   "motivo": [
    "figure"
   ],
@@ -4241,9 +4225,7 @@
   "tecnica": "GIF",
   "tecnica_en": "GIF",
   "tecnica_fr": "GIF",
-  "estilo": [
-   "glitcheado"
-  ]
+  "estilo": []
  },
  {
   "id": "250518",
@@ -4263,9 +4245,7 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [
-   "glitcheado"
-  ],
+  "estilo": [],
   "motivo": [
    "abstract"
   ],
@@ -5314,7 +5294,8 @@
   "medidas": "3504 × 2544 px",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/4",
-  "edicion": "1"
+  "edicion": "1",
+  "estilo": []
  },
  {
   "id": "250427c",
@@ -5357,7 +5338,8 @@
   "medidas": "3504 × 2544 px",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/3",
-  "edicion": "abierta"
+  "edicion": "abierta",
+  "estilo": []
  },
  {
   "id": "250427b",
@@ -5400,7 +5382,8 @@
   "medidas": "3504 × 2544 px",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/2",
-  "edicion": "abierta"
+  "edicion": "abierta",
+  "estilo": []
  },
  {
   "id": "250427a",
@@ -5443,7 +5426,8 @@
   "medidas": "3408 × 2512 px",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/1",
-  "edicion": "abierta"
+  "edicion": "abierta",
+  "estilo": []
  },
  {
   "id": "250424",
@@ -5854,9 +5838,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/5",
-  "estilo": [
-   "glitcheado"
-  ]
+  "estilo": []
  },
  {
   "id": "250419b04",
@@ -5904,7 +5886,8 @@
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/4",
   "estilo": [
-   "expressionistic"
+   "expressionistic",
+   "glitcheado"
   ]
  },
  {
@@ -7994,7 +7977,8 @@
    "dark"
   ],
   "estilo": [
-   "picassiano"
+   "picassiano",
+   "glitcheado"
   ],
   "animo": [
    "sad"
@@ -8026,7 +8010,9 @@
   "ano": [
    "2025"
   ],
-  "estilo": [],
+  "estilo": [
+   "glitcheado"
+  ],
   "destino": [
    "publicado",
    "vendido"
@@ -8441,7 +8427,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "glitcheado"
+  ],
   "animo": [
    "calm"
   ],
@@ -8486,7 +8474,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "glitcheado"
+  ],
   "animo": [
    "calm"
   ],
@@ -8530,7 +8520,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "glitcheado"
+  ],
   "animo": [
    "calm"
   ],
@@ -10332,7 +10324,9 @@
   "cualidad": [
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "glitcheado"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -13126,7 +13120,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "glitcheado"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -13255,9 +13251,7 @@
   "imagen": "original",
   "edicion": "18",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/16",
-  "estilo": [
-   "glitcheado"
-  ]
+  "estilo": []
  },
  {
   "id": "220301",
@@ -14053,9 +14047,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/hicetnunc/604363",
-  "estilo": [
-   "glitcheado"
-  ],
+  "estilo": [],
   "serie": "hic et nunc"
  },
  {
@@ -17953,7 +17945,8 @@
   "exhibicion": [
    "Mobileye, Uzice (Serbia), 2007"
   ],
-  "link": "https://www.youtube.com/watch?v=7rJdmAPb8IA"
+  "link": "https://www.youtube.com/watch?v=7rJdmAPb8IA",
+  "estilo": []
  },
  {
   "id": "070808b",
@@ -17998,7 +17991,8 @@
   "exhibicion": [
    "Mobileye, Uzice (Serbia), 2007"
   ],
-  "link": "https://www.youtube.com/watch?v=bak9JHrGR28"
+  "link": "https://www.youtube.com/watch?v=bak9JHrGR28",
+  "estilo": []
  },
  {
   "id": "070808",
@@ -18042,7 +18036,8 @@
   "exhibicion": [
    "Mobileye, Uzice (Serbia), 2007"
   ],
-  "link": "https://www.youtube.com/watch?v=NJwuTSLXDws"
+  "link": "https://www.youtube.com/watch?v=NJwuTSLXDws",
+  "estilo": []
  },
  {
   "id": "070715h",
@@ -18083,7 +18078,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070715g",
@@ -18124,7 +18120,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070715f",
@@ -18165,7 +18162,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070715e",
@@ -18207,7 +18205,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070715d",
@@ -18247,7 +18246,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070715c",
@@ -18288,7 +18288,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "rescatada",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070715b",
@@ -18329,7 +18330,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070715a",
@@ -18370,7 +18372,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070713b",
@@ -18411,7 +18414,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070713a",
@@ -18452,7 +18456,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070709f",
@@ -18493,7 +18498,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070709e",
@@ -18534,7 +18540,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070709d",
@@ -18574,7 +18581,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070709c",
@@ -18614,7 +18622,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070709b",
@@ -18655,7 +18664,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "20 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070708n",
@@ -18695,7 +18705,8 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "estilo": []
  },
  {
   "id": "070708m",
@@ -18733,7 +18744,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "150 × 50 cm"
+  "medidas": "150 × 50 cm",
+  "estilo": []
  },
  {
   "id": "070708l",
@@ -18772,7 +18784,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "150 × 50 cm"
+  "medidas": "150 × 50 cm",
+  "estilo": []
  },
  {
   "id": "070708k",
@@ -18809,7 +18822,8 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "imagen": "original"
+  "imagen": "original",
+  "estilo": []
  },
  {
   "id": "070708i",
@@ -18852,7 +18866,8 @@
   "medidas": "tríptico, 22 × 14 cm c/u",
   "exhibicion": [
    "Novembre à Vitry, Vitry-sur-Seine, 2007"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070708h",
@@ -18895,7 +18910,8 @@
   "medidas": "díptico, 18 × 12 cm c/u",
   "exhibicion": [
    "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070708g",
@@ -18933,7 +18949,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "50 × 150 cm"
+  "medidas": "50 × 150 cm",
+  "estilo": []
  },
  {
   "id": "070708e",
@@ -19018,7 +19035,8 @@
   "tecnica_en": "mixed media",
   "tecnica_fr": "technique mixte",
   "imagen": "original",
-  "medidas": "tríptico, 20 × 20 × 5 cm c/u"
+  "medidas": "tríptico, 20 × 20 × 5 cm c/u",
+  "estilo": []
  },
  {
   "id": "070708c",
@@ -19057,7 +19075,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "130 × 195 cm"
+  "medidas": "130 × 195 cm",
+  "estilo": []
  },
  {
   "id": "070708b",
@@ -19098,7 +19117,8 @@
   "medidas": "100 × 30 cm",
   "exhibicion": [
    "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070708a",
@@ -19139,7 +19159,8 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "18 × 12 cm",
-  "serie": "Standards"
+  "serie": "Standards",
+  "estilo": []
  },
  {
   "id": "070705b",
@@ -19180,7 +19201,8 @@
   "medidas": "21 × 18,5 cm",
   "exhibicion": [
    "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070705a",
@@ -19221,7 +19243,8 @@
   "medidas": "21 × 18,5 cm",
   "exhibicion": [
    "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070703",
@@ -19259,7 +19282,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "40 × 100 cm"
+  "medidas": "40 × 100 cm",
+  "estilo": []
  },
  {
   "id": "070213a5",
@@ -19305,9 +19329,7 @@
   "exhibicion": [
    "Mobileye, Uzice (Serbia), 2007"
   ],
-  "estilo": [
-   "glitcheado"
-  ]
+  "estilo": []
  },
  {
   "id": "070213a15",
@@ -19351,7 +19373,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a14",
@@ -19393,7 +19416,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a13",
@@ -19436,7 +19460,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a12",
@@ -19480,7 +19505,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a11",
@@ -19522,7 +19548,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a10",
@@ -19564,7 +19591,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a09",
@@ -19607,7 +19635,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a08",
@@ -19649,7 +19678,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a07",
@@ -19693,7 +19723,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a06",
@@ -19736,7 +19767,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a05",
@@ -19779,7 +19811,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a03",
@@ -19822,7 +19855,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a02",
@@ -19864,7 +19898,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070213a01",
@@ -19906,7 +19941,8 @@
   ],
   "cualidad": [
    "muted"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "070009",
@@ -20075,7 +20111,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "21 × 18,5 cm"
+  "medidas": "21 × 18,5 cm",
+  "estilo": []
  },
  {
   "id": "070004",
@@ -20113,7 +20150,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "21 × 18,5 cm"
+  "medidas": "21 × 18,5 cm",
+  "estilo": []
  },
  {
   "id": "070003",
@@ -20152,7 +20190,8 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "imagen": "original"
+  "imagen": "original",
+  "estilo": []
  },
  {
   "id": "070002",
@@ -20191,7 +20230,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "21 × 18,5 cm"
+  "medidas": "21 × 18,5 cm",
+  "estilo": []
  },
  {
   "id": "070001",
@@ -20229,7 +20269,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "21 × 18,5 cm"
+  "medidas": "21 × 18,5 cm",
+  "estilo": []
  },
  {
   "id": "060921",
@@ -20276,7 +20317,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "L'école de Stéphanie, performance colectivo de Claude Closky, La Force de l'art, Grand Palais, París, 2006"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "060018",
@@ -20364,7 +20406,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "18 × 12 cm",
-  "imagen": "original"
+  "imagen": "original",
+  "estilo": []
  },
  {
   "id": "060016",
@@ -20404,7 +20447,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "100 × 100 cm",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "estilo": []
  },
  {
   "id": "060014",
@@ -20488,7 +20532,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "85 × 60 cm",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "estilo": []
  },
  {
   "id": "060012",
@@ -20569,7 +20614,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "36 × 46 cm",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "estilo": []
  },
  {
   "id": "060010",
@@ -20609,7 +20655,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "35 × 27 cm",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "estilo": []
  },
  {
   "id": "060009",
@@ -20651,7 +20698,8 @@
   "imagen": "rescatada",
   "sola": [
    "02.jpg"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "060008",
@@ -20778,7 +20826,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "50 × 100 cm",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "estilo": []
  },
  {
   "id": "060005",
@@ -21002,7 +21051,8 @@
   "tecnica_fr": "huile sur toile",
   "sola": [
    "10_sala.jpg"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "060001i",
@@ -21046,7 +21096,8 @@
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
+  "tecnica_fr": "huile sur toile",
+  "estilo": []
  },
  {
   "id": "060001h",
@@ -21090,7 +21141,8 @@
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
+  "tecnica_fr": "huile sur toile",
+  "estilo": []
  },
  {
   "id": "060001g",
@@ -21135,7 +21187,8 @@
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
+  "tecnica_fr": "huile sur toile",
+  "estilo": []
  },
  {
   "id": "060001f",
@@ -21179,7 +21232,8 @@
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
+  "tecnica_fr": "huile sur toile",
+  "estilo": []
  },
  {
   "id": "060001e",
@@ -21226,7 +21280,8 @@
   "tecnica_fr": "huile sur toile",
   "sola": [
    "05_sala.jpg"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "060001d",
@@ -21270,7 +21325,8 @@
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
+  "tecnica_fr": "huile sur toile",
+  "estilo": []
  },
  {
   "id": "060001c",
@@ -21317,7 +21373,8 @@
   "tecnica_fr": "huile sur toile",
   "sola": [
    "03_sala.jpg"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "060001b",
@@ -21361,7 +21418,8 @@
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile"
+  "tecnica_fr": "huile sur toile",
+  "estilo": []
  },
  {
   "id": "060001a",
@@ -21464,7 +21522,8 @@
   "imagen": "original",
   "tecnica": "instalación: diez pinturas colgadas en relación a obras del MAC VAL",
   "tecnica_en": "installation: ten paintings hung in relation to MAC VAL works",
-  "tecnica_fr": "installation : dix peintures accrochées en relation avec des œuvres du MAC VAL"
+  "tecnica_fr": "installation : dix peintures accrochées en relation avec des œuvres du MAC VAL",
+  "estilo": []
  },
  {
   "id": "051222",
@@ -21606,7 +21665,8 @@
   "imagen": "original",
   "exhibicion": [
    "Portes Ouvertes, École nationale supérieure des Beaux-Arts, París, 2005"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "050005",
@@ -21690,7 +21750,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "medidas": "60 × 80 cm",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "estilo": []
  },
  {
   "id": "050003f",
@@ -21822,7 +21883,8 @@
   "tecnica": "publicidad con hueco sobre tarjeta postal",
   "tecnica_en": "ad with a hole on postcard",
   "tecnica_fr": "publicité trouée sur carte postale",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "estilo": []
  },
  {
   "id": "050003c",
@@ -21864,7 +21926,8 @@
   "tecnica_en": "Picabia's Jeune fille on postcard",
   "tecnica_fr": "Jeune fille de Picabia sur carte postale",
   "medidas": "14,8 × 10,5 cm",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "estilo": []
  },
  {
   "id": "050003b",
@@ -21954,7 +22017,8 @@
   "tecnica_en": "ad with a hole on postcard",
   "tecnica_fr": "publicité trouée sur carte postale",
   "medidas": "20,4 × 14,8 cm",
-  "imagen": "rescatada"
+  "imagen": "rescatada",
+  "estilo": []
  },
  {
   "id": "050003",
@@ -22127,7 +22191,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002j",
@@ -22170,7 +22235,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002i",
@@ -22213,7 +22279,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002h",
@@ -22256,7 +22323,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002g",
@@ -22299,7 +22367,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002f",
@@ -22342,7 +22411,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002e",
@@ -22385,7 +22455,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002d",
@@ -22428,7 +22499,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002c",
@@ -22471,7 +22543,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002b",
@@ -22514,7 +22587,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002a",
@@ -22557,7 +22631,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030002",
@@ -22605,7 +22680,8 @@
   "imagen": "rescatada",
   "exhibicion": [
    "École d'Arts de Rueil-Malmaison, 2003"
-  ]
+  ],
+  "estilo": []
  },
  {
   "id": "030001",

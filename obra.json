@@ -12686,7 +12686,9 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "serie": "A little bit Sally",
-  "estilo": [],
+  "estilo": [
+   "sally"
+  ],
   "corriente": [
    "popesque"
   ]
@@ -12732,7 +12734,9 @@
   "animo": [
    "nervous"
   ],
-  "estilo": [],
+  "estilo": [
+   "sally"
+  ],
   "corriente": [
    "popesque"
   ]
@@ -12780,7 +12784,9 @@
   "animo": [
    "happy"
   ],
-  "estilo": [],
+  "estilo": [
+   "sally"
+  ],
   "corriente": [
    "expressionistic"
   ]
@@ -13044,7 +13050,9 @@
    "glossy",
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -13127,7 +13135,9 @@
    "bright",
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -13170,7 +13180,9 @@
    "bright",
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -13212,7 +13224,9 @@
    "bright",
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -13504,7 +13518,9 @@
    "smooth",
    "pixelated"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -14594,7 +14610,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/12",
   "estilo": [
-   "matissiano"
+   "matissiano",
+   "laskeriano"
   ],
   "corriente": []
  },
@@ -14639,7 +14656,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/11",
   "estilo": [
-   "matissiano"
+   "matissiano",
+   "laskeriano"
   ],
   "corriente": [
    "op"
@@ -14730,7 +14748,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/9",
   "estilo": [
-   "matissiano"
+   "matissiano",
+   "laskeriano"
   ],
   "corriente": []
  },
@@ -14819,7 +14838,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/7",
   "estilo": [
-   "matissiano"
+   "matissiano",
+   "laskeriano"
   ],
   "corriente": []
  },
@@ -14912,7 +14932,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/5",
   "estilo": [
-   "matissiano"
+   "matissiano",
+   "laskeriano"
   ],
   "corriente": []
  },
@@ -14962,7 +14983,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/4",
   "estilo": [
-   "matissiano"
+   "matissiano",
+   "laskeriano"
   ],
   "corriente": [
    "cartoonesque"
@@ -15010,7 +15032,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/3",
   "estilo": [
-   "matissiano"
+   "matissiano",
+   "laskeriano"
   ],
   "corriente": []
  },
@@ -15596,7 +15619,9 @@
    "glossy",
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15672,7 +15697,9 @@
   "animo": [
    "calm"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "corriente": [
    "popesque"
   ]
@@ -15692,7 +15719,9 @@
    "red"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15739,7 +15768,9 @@
    "bright",
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15783,7 +15814,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16378,7 +16411,9 @@
   "cualidad": [
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16469,7 +16504,9 @@
    "2021"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16505,7 +16542,9 @@
    "2021"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16544,7 +16583,9 @@
    "muted",
    "matte"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16594,7 +16635,9 @@
    "muted",
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16631,7 +16674,9 @@
    "lemon-lime"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16762,7 +16807,9 @@
    "glossy",
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16800,7 +16847,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16842,7 +16891,9 @@
    "glossy",
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],

@@ -27,11 +27,11 @@
 // Cada valor: [clave, es, en, fr]. La clave es el nombre que tiene en Figma.
 const CATEGORIAS = [
   { k: 'color', n: { es: 'color', en: 'color', fr: 'couleur' }, v: [
-    ['green','verdoso','greenish','verdâtre'], ['pink','rosa','pink','rose'], ['blush','rosa carne','blush','rose chair'],
-    ['orange','naranjoso','orangish','orangesque'], ['red','rojo','red','rouge'], ['yellow','amarillento','yellowish','jaunâtre'],
-    ['lemon-lime','lima limón','lemon-lime','citron vert'], ['cyan','cian','cyan','cyan'], ['blue','azulado','bluish','bleuté'],
-    ['gray','gris','gray','gris'], ['black','negro','black','noir'], ['white','blanco','white','blanc'],
-    ['magenta','magenta','magenta','magenta'] ] },
+    ['green','verdoso','greenish','verdâtre'], ['pink','rosáceo','pinkish','rosâtre'], ['blush','rosa carne','blush','rose chair'],
+    ['orange','naranjoso','orangish','orangesque'], ['red','rojizo','reddish','rougeâtre'], ['yellow','amarillento','yellowish','jaunâtre'],
+    ['lemon-lime','alimonado','limy','citronné'], ['cyan','cianoso','cyanish','cyanesque'], ['blue','azulado','bluish','bleuté'],
+    ['gray','grisáceo','grayish','grisâtre'], ['black','negruzco','blackish','noirâtre'], ['white','blanquecino','whitish','blanchâtre'],
+    ['magenta','amagentado','magentish','magentesque'] ] },
   { k: 'cualidad', n: { es: 'cualidad', en: 'quality', fr: 'qualité' }, v: [
     ['bright','vivo','bright','vif'], ['pale','pálido','pale','pâle'], ['dark','oscuro','dark','sombre'],
     ['muted','apagado','muted','sourd'], ['glossy','brillante','glossy','brillant'], ['matte','mate','matte','mat'],
@@ -141,8 +141,8 @@ function trad(t, lang) {
 const COL = { es: 1, en: 2, fr: 3 };
 
 // Fondos: los mismos colores de los cajones en Figma.
-const FONDOS = { green:'#1bb01b', pink:'#ff99cc', blush:'#f2d1c4', orange:'#a36634', red:'#ff0000', yellow:'#b49c2d',
-  'lemon-lime':'#ccf226', cyan:'#00ffff', blue:'#1c47a4', gray:'#999999', black:'#000000', white:'#ffffff', magenta:'#e500b2' };
+const FONDOS = { green:'#1bb01b', pink:'#d8658e', blush:'#ceab95', orange:'#a36634', red:'#ce1515', yellow:'#b49c2d',
+  'lemon-lime':'#849b27', cyan:'#11b7c2', blue:'#1c47a4', gray:'#8e8d8d', black:'#0e0e0e', white:'#f7f7f7', magenta:'#c824bc' }; // tonos sacados de las obras (mediana de sus píxeles de ese color, 20/12/2026)
 const OSCUROS = ['black', 'blue'];
 
 let lang = 'en';

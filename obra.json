@@ -654,7 +654,9 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "davidiano"
+  ],
   "animo": [],
   "motivo": [
    "portrait",
@@ -5298,7 +5300,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "davidiano"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -5344,7 +5348,9 @@
    "muted",
    "matte"
   ],
-  "estilo": [],
+  "estilo": [
+   "davidiano"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -6723,7 +6729,9 @@
    "muted",
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "davidiano"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -6767,7 +6775,9 @@
    "blush"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "davidiano"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -9923,7 +9933,8 @@
   ],
   "cualidad": [],
   "estilo": [
-   "gustoniano"
+   "gustoniano",
+   "davidiano"
   ],
   "motivo": [
    "portrait"
@@ -11607,7 +11618,9 @@
    "yellow"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -11654,7 +11667,9 @@
    "cyan"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "figure"
   ],
@@ -11698,7 +11713,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -11745,7 +11762,9 @@
    "pale",
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "figure"
   ],
@@ -11880,7 +11899,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "davidiano"
+  ],
   "motivo": [
    "figure"
   ],
@@ -11923,7 +11944,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "davidiano"
+  ],
   "motivo": [
    "figure"
   ],
@@ -15236,7 +15259,9 @@
    "blush"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15323,7 +15348,9 @@
    "bright",
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15367,7 +15394,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15411,7 +15440,9 @@
    "matte",
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15499,7 +15530,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "landscape"
   ],
@@ -15541,7 +15574,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "landscape"
   ],
@@ -15857,7 +15892,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15901,7 +15938,9 @@
    "muted",
    "matte"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15945,7 +15984,9 @@
    "muted",
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15989,7 +16030,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16033,7 +16076,9 @@
    "glossy",
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16079,7 +16124,9 @@
    "glossy",
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16123,7 +16170,9 @@
    "muted",
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16166,7 +16215,9 @@
    "muted",
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16209,7 +16260,9 @@
    "muted",
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16252,7 +16305,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16296,7 +16351,9 @@
    "muted",
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16339,7 +16396,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -16383,7 +16442,9 @@
    "muted",
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "abstract"
   ],

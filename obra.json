@@ -19492,7 +19492,7 @@
   "titulo": "Serpiente",
   "carpeta": "obra/070708k_Serpiente",
   "imagenes": [
-   "01.jpg"
+   "02.jpg"
   ],
   "ano": [
    "2007"
@@ -19511,7 +19511,7 @@
    "abstract"
   ],
   "formato": [
-   "horizontal"
+   "vertical"
   ],
   "procedimiento": [
    "pintado"
@@ -19623,7 +19623,7 @@
   "titulo": "Morado",
   "carpeta": "obra/070708g_Morado",
   "imagenes": [
-   "01.jpg"
+   "02.jpg"
   ],
   "ano": [
    "2007"
@@ -19643,7 +19643,7 @@
    "abstract"
   ],
   "formato": [
-   "panoramic"
+   "vertical"
   ],
   "procedimiento": [
    "pintado"
@@ -19656,7 +19656,7 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "50 × 150 cm",
+  "medidas": "150 × 50 cm",
   "estilo": [],
   "corriente": []
  },

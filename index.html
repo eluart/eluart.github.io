@@ -82,7 +82,7 @@ const CATEGORIAS = [
 // Orden de cada categoría según su naturaleza
 const ORDEN_CATEGORIAS = ['color', 'ano', 'procedimiento', 'formato', 'estilo', 'corriente', 'cualidad', 'motivo', 'animo', 'destino', 'exposicion'];
 const ORDEN_VALORES = {
-  color: ['white','gray','black','blue','cyan','green','lemon-lime','yellow','orange','red','magenta','pink','blush'], // neutros y espectro
+  color: ['white','gray','black','blue','cyan','green','lemon-lime','yellow','orange','red','magenta','pink','blush'], // neutros y espectro: la paleta lateral se lee como carta de color
   cualidad: ['bright','dark','pale','muted','glossy','matte','rough','smooth','pixelated'],                                       // pares opuestos
   formato: ['horizontal','vertical','square','panoramic','irregular'],                                                // de lo común a lo raro
   procedimiento: ['dibujado','pintado','recortado o pegado','construido','transferido','fotografiado','escaneado','filmado','animado','sonorizado','programado','generado','encontrado','enmarcado'], // de la mano a la máquina
@@ -417,7 +417,7 @@ function mostrarObras() {
 leerDireccion();
 dibujar();
 // Orden de los valores: del más común al más raro (cuántas obras tiene cada uno). Color y año guardan su orden propio.
-const ORDEN_FIJO = ['exposicion']; // color y año también van de más a menos obras (14/12/2026)
+const ORDEN_FIJO = ['color', 'exposicion']; // color y año también van de más a menos obras (14/12/2026)
 function ordenarPorObras() {
   for (const c of CATEGORIAS) {
     if (ORDEN_FIJO.includes(c.k)) continue;

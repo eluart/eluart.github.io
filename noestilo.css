@@ -37,7 +37,7 @@ body.oscuro a:hover { color: #ff0000; }
 
 /* paleta lateral (20/12/2026): botones de opción, muestra del tono y nombre; el resto del sitio a la derecha */
 #paleta label { display: block; white-space: nowrap; }
-#paleta .muestra { display: inline-block; width: .8em; height: .8em; border: 1px solid #000; vertical-align: -.05em; margin-left: .2em; }
+#paleta .muestra { display: inline-block; width: .8em; height: .8em; border: 1px solid currentColor; vertical-align: -.05em; margin-left: .2em; }
 #paleta .apagado { opacity: .35; }
 @media (min-width: 601px) {
   body { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 2em; align-items: start; }

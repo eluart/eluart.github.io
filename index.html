@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eluart</title>
-<link rel="stylesheet" href="noestilo.css?v=5">
+<link rel="stylesheet" href="noestilo.css?v=6">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 
 <div id="idiomas">
-  <a href="#" data-l="en">en</a> / <a href="#" data-l="fr">fr</a> / <a href="#" data-l="es">es</a>
+  <a href="#" data-l="en">en</a> / <a href="#" data-l="fr">fr</a> / <a href="#" data-l="es">es</a> · <span id="paleta"></span>
 </div>
   
 <div id="menus"></div>
@@ -188,7 +188,23 @@ function dibujar() {
 
   const menus = document.getElementById('menus');
   menus.innerHTML = '';
+  // La paleta sale del menú y se escribe junto al idioma (20/12/2026): palabras, sin color; el activo subrayado.
+  const pal = document.getElementById('paleta'); pal.innerHTML = '';
+  const cc = CATEGORIAS.find(c => c.k === 'color');
+  cc.v.forEach((x, i) => {
+    const a = document.createElement('a'); a.href = '#'; a.dataset.c = x[0]; a.textContent = x[COL[lang]];
+    a.classList.toggle('activo', estado.color === x[0]);
+    a.addEventListener('click', e => {
+      e.preventDefault(); if (a.classList.contains('apagado')) return;
+      if (estado.color === x[0]) delete estado.color; else estado.color = x[0];
+      escribirDireccion();
+      if (!CATEGORIAS.some(k => estado[k.k])) cruceAlAzar();
+      dibujar();
+    });
+    if (i) pal.append(' '); pal.appendChild(a);
+  });
   for (const c of CATEGORIAS) {
+    if (c.k === 'color') continue;
     const etiqueta = document.createElement('label');
     etiqueta.append(c.n[lang] + ' ');
     const s = document.createElement('select');
@@ -245,6 +261,10 @@ function apagar() {
       op.disabled = !hay;
     }
   }
+  document.querySelectorAll('#paleta a').forEach(a => {
+    const prueba = Object.assign({}, estado, { color: a.dataset.c });
+    a.classList.toggle('apagado', !OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k]))));
+  });
 }
 
 function sonar(v) {

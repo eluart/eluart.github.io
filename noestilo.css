@@ -34,3 +34,8 @@ a:hover { color: #ff0000; }
 /* fondos oscuros (black, blue): texto y links en blanco; el hover sigue rojo (17/12/2026) */
 body.oscuro, body.oscuro a { color: #fff; }
 body.oscuro a:hover { color: #ff0000; }
+
+/* paleta escrita (20/12/2026): sin subrayado; el color activo subrayado; los que no darían obra, tenues */
+#paleta a { text-decoration: none; }
+#paleta a.activo { text-decoration: underline; }
+#paleta a.apagado { opacity: .35; cursor: default; }

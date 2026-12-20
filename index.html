@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eluart</title>
-<link rel="stylesheet" href="noestilo.css?v=6">
+<link rel="stylesheet" href="noestilo.css?v=7">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 
 <div id="idiomas">
-  <a href="#" data-l="en">en</a> / <a href="#" data-l="fr">fr</a> / <a href="#" data-l="es">es</a> · <span id="paleta"></span>
+  <a href="#" data-l="en">en</a> / <a href="#" data-l="fr">fr</a> / <a href="#" data-l="es">es</a>
 </div>
   
+<div id="paleta"></div>
 <div id="menus"></div>
   
 
@@ -188,21 +189,24 @@ function dibujar() {
 
   const menus = document.getElementById('menus');
   menus.innerHTML = '';
-  // La paleta sale del menú y se escribe junto al idioma (20/12/2026): palabras, sin color; el activo subrayado.
+  // Paleta como menú lateral (20/12/2026): opción única con botones, una muestra del tono en HTML puro y el nombre.
+  // Clic otra vez sobre el color elegido lo quita.
   const pal = document.getElementById('paleta'); pal.innerHTML = '';
   const cc = CATEGORIAS.find(c => c.k === 'color');
-  cc.v.forEach((x, i) => {
-    const a = document.createElement('a'); a.href = '#'; a.dataset.c = x[0]; a.textContent = x[COL[lang]];
-    a.classList.toggle('activo', estado.color === x[0]);
-    a.addEventListener('click', e => {
-      e.preventDefault(); if (a.classList.contains('apagado')) return;
-      if (estado.color === x[0]) delete estado.color; else estado.color = x[0];
+  for (const x of cc.v) {
+    const l = document.createElement('label');
+    const r = document.createElement('input'); r.type = 'radio'; r.name = 'color'; r.value = x[0];
+    r.checked = estado.color === x[0];
+    r.addEventListener('click', () => {
+      if (estado.color === x[0]) { delete estado.color; r.checked = false; } else estado.color = x[0];
       escribirDireccion();
       if (!CATEGORIAS.some(k => estado[k.k])) cruceAlAzar();
       dibujar();
     });
-    if (i) pal.append(' '); pal.appendChild(a);
-  });
+    const m = document.createElement('span'); m.className = 'muestra'; m.style.background = FONDOS[x[0]];
+    l.append(r, m, ' ' + x[COL[lang]]);
+    pal.appendChild(l);
+  }
   for (const c of CATEGORIAS) {
     if (c.k === 'color') continue;
     const etiqueta = document.createElement('label');
@@ -261,9 +265,10 @@ function apagar() {
       op.disabled = !hay;
     }
   }
-  document.querySelectorAll('#paleta a').forEach(a => {
-    const prueba = Object.assign({}, estado, { color: a.dataset.c });
-    a.classList.toggle('apagado', !OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k]))));
+  document.querySelectorAll('#paleta input').forEach(r => {
+    const prueba = Object.assign({}, estado, { color: r.value });
+    r.disabled = !OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
+    r.parentNode.classList.toggle('apagado', r.disabled);
   });
 }
 
@@ -277,7 +282,7 @@ let cuantas = 0;
 function medir(n) {
   if (n !== undefined) cuantas = n;
   const caja = document.getElementById('obras');
-  const h = Math.max(60, Math.floor(0.8 * Math.sqrt(innerWidth * innerHeight / Math.max(cuantas, 1))));
+  const h = Math.max(60, Math.floor(0.8 * Math.sqrt(document.getElementById('obras').clientWidth * innerHeight / Math.max(cuantas, 1))));
   caja.style.setProperty('--h', h + 'px');
   caja.classList.toggle('sola', cuantas === 1);
   caja.classList.toggle('mini', cuantas > 1 && h < 150);

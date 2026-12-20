@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eluart</title>
-<link rel="stylesheet" href="noestilo.css?v=9">
+<link rel="stylesheet" href="noestilo.css?v=10">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -180,6 +180,7 @@ function escribirDireccion() {
   history.replaceState(null, '', t.length ? '?' + t.join('+') : location.pathname);
 }
 
+const VISTOS = ['color', 'formato']; // lo que se ve: en la columna lateral, sin nombre
 function dibujar() {
   document.documentElement.lang = lang;
   document.getElementById('reformat').textContent = TEXTOS[lang].firma;
@@ -189,27 +190,29 @@ function dibujar() {
 
   const menus = document.getElementById('menus');
   menus.innerHTML = '';
-  // Paleta como menú lateral (20/12/2026): opción única con botones, una muestra del tono en HTML puro y el nombre.
-  // Clic otra vez sobre el color elegido lo quita.
+  // Columna lateral (20/12/2026): el menú de lo que se ve (color y formato), sin palabras.
+  // Botón de opción + muestra en HTML puro. Clic otra vez sobre lo elegido lo quita. Los selects de arriba: lo que se lee.
   const pal = document.getElementById('paleta'); pal.innerHTML = '';
-  const cc = CATEGORIAS.find(c => c.k === 'color');
-  for (const x of cc.v) {
-    const l = document.createElement('label');
-    const r = document.createElement('input'); r.type = 'radio'; r.name = 'color'; r.value = x[0];
-    r.checked = estado.color === x[0];
-    r.addEventListener('click', () => {
-      if (estado.color === x[0]) { delete estado.color; r.checked = false; } else estado.color = x[0];
-      escribirDireccion();
-      if (!CATEGORIAS.some(k => estado[k.k])) cruceAlAzar();
-      dibujar();
-    });
-    const m = document.createElement('span'); m.className = 'muestra'; m.style.background = FONDOS[x[0]];
-    r.setAttribute('aria-label', x[COL[lang]]); // el nombre no se ve: solo aparece en el cruce y en el link
-    l.append(r, m);
-    pal.appendChild(l);
+  for (const k of VISTOS) {
+    const grupo = document.createElement('div'); grupo.className = 'grupo';
+    for (const x of CATEGORIAS.find(c => c.k === k).v) {
+      const l = document.createElement('label');
+      const r = document.createElement('input'); r.type = 'radio'; r.name = k; r.value = x[0];
+      r.checked = estado[k] === x[0]; r.setAttribute('aria-label', x[COL[lang]]);
+      r.addEventListener('click', () => {
+        if (estado[k] === x[0]) { delete estado[k]; r.checked = false; } else estado[k] = x[0];
+        escribirDireccion();
+        if (!CATEGORIAS.some(c => estado[c.k])) cruceAlAzar();
+        dibujar();
+      });
+      const m = document.createElement('span'); m.className = 'muestra ' + k + ' ' + x[0];
+      if (k === 'color') m.style.background = FONDOS[x[0]];
+      l.append(r, m); grupo.appendChild(l);
+    }
+    pal.appendChild(grupo);
   }
   for (const c of CATEGORIAS) {
-    if (c.k === 'color') continue;
+    if (VISTOS.includes(c.k)) continue;
     const etiqueta = document.createElement('label');
     etiqueta.append(c.n[lang] + ' ');
     const s = document.createElement('select');
@@ -267,7 +270,7 @@ function apagar() {
     }
   }
   document.querySelectorAll('#paleta input').forEach(r => {
-    const prueba = Object.assign({}, estado, { color: r.value });
+    const prueba = Object.assign({}, estado, { [r.name]: r.value });
     r.disabled = !OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
     r.parentNode.classList.toggle('apagado', r.disabled);
   });

@@ -37,6 +37,7 @@ body.oscuro a:hover { color: #ff0000; }
 
 /* paleta lateral (20/12/2026): botones de opción, muestra del tono y nombre; el resto del sitio a la derecha */
 #paleta label { display: block; white-space: nowrap; }
+#paleta .grupo + .grupo { margin-top: 1em; }
 #paleta .muestra { display: inline-block; width: .8em; height: .8em; border: 1px solid currentColor; vertical-align: -.05em; margin-left: .2em; }
 #paleta .apagado { opacity: .35; }
 @media (min-width: 601px) {
@@ -47,3 +48,10 @@ body.oscuro a:hover { color: #ff0000; }
   #obras:not(.sola) .obra > img, #obras:not(.sola) .obra > video { max-width: calc(100vw - 14em); }
 }
 @media (max-width: 600px) { #paleta label { display: inline-block; margin-right: .75em; } #paleta { margin-bottom: 1em; } }
+/* formato: cajas vacías con la proporción de cada uno */
+#paleta .muestra.formato { background: none; height: .8em; }
+#paleta .muestra.horizontal { width: 1.1em; height: .7em; }
+#paleta .muestra.vertical { width: .6em; height: .95em; vertical-align: -.2em; }
+#paleta .muestra.square { width: .8em; height: .8em; }
+#paleta .muestra.panoramic { width: 1.6em; height: .45em; }
+#paleta .muestra.irregular { width: .9em; height: .9em; border-radius: 0 .6em 0 .25em; vertical-align: -.15em; }

@@ -1,0 +1,15 @@
+{
+ "nota": "Ánimo leído por una máquina que mira (Claude, modelo de visión), 20/12/2026. Cada obra vista en miniatura, sin título como criterio, con estas reglas. Máximo uno de los cuatro.",
+ "criterio": {
+  "happy": "alegría evidente en la imagen: celebración, juego, humor ligero, sonrisa, sol, arcoíris, color festivo",
+  "sad": "pérdida, soledad, duelo o abatimiento: figuras caídas, aisladas, sombrías, calaveras como muerte, llanto",
+  "nostalgic": "pasado evocado: foto vieja o polaroid, grabado antiguo, antigüedad clásica, objetos o lugares de otra época, arquitectura moderna desvaída",
+  "bored": "nada pasa: repetición sin evento, espera, rutina, siesta, interiores vacíos, gente frente a una pantalla"
+ },
+ "indices": {
+  "happy": [36,37,38,40,41,44,45,85,104,106,107,169,177,178,204,220,245,246,247,275,308,309,488],
+  "sad": [12,18,20,21,22,23,42,58,60,61,119,161,166,208,215,252,304,383,492],
+  "nostalgic": [52,57,76,77,78,79,80,81,82,84,87,90,97,99,100,101,103,113,114,133,140,143,144,151,165,173,213,260,261,262,263,390,391,392,393,396,397,398,399,395,402,475,489,495,496],
+  "bored": [49,122,123,124,125,126,127,155,158,163,179,181,183,205,221,222,234,236,238,249,326,381,382,384,386,436,438,439,440,441,442,443,444,445,446,447,448,449,450,499,501,502,503,504,505,506,507,508,509,510,511]
+ }
+}

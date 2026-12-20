@@ -205,9 +205,7 @@
   "motivo": [
    "figure"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -251,9 +249,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -435,9 +431,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -522,9 +516,7 @@
   "cualidad": [
    "matte"
   ],
-  "animo": [
-   "happy"
-  ],
+  "animo": [],
   "motivo": [
    "figure",
    "interior"
@@ -575,6 +567,7 @@
    "magrittiano"
   ],
   "animo": [
+   "calm",
    "sad"
   ],
   "motivo": [
@@ -618,7 +611,7 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "motivo": [
    "figure",
@@ -662,9 +655,7 @@
    "dark"
   ],
   "estilo": [],
-  "animo": [
-   "bored"
-  ],
+  "animo": [],
   "motivo": [
    "portrait",
    "interior"
@@ -707,9 +698,7 @@
   "cualidad": [
    "dark"
   ],
-  "animo": [
-   "happy"
-  ],
+  "animo": [],
   "motivo": [
    "figure",
    "portrait",
@@ -759,9 +748,7 @@
   "estilo": [
    "picassiano"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "figure"
   ],
@@ -804,9 +791,7 @@
    "dark"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "portrait"
   ],
@@ -855,6 +840,7 @@
    "gustoniano"
   ],
   "animo": [
+   "calm",
    "sad"
   ],
   "motivo": [
@@ -952,7 +938,8 @@
    "gustoniano"
   ],
   "animo": [
-   "nervous"
+   "calm",
+   "sad"
   ],
   "motivo": [
    "animal",
@@ -999,7 +986,8 @@
    "smooth"
   ],
   "animo": [
-   "bored"
+   "calm",
+   "sad"
   ],
   "motivo": [
    "figure",
@@ -1051,6 +1039,7 @@
    "magrittiano"
   ],
   "animo": [
+   "calm",
    "sad"
   ],
   "motivo": [
@@ -1100,6 +1089,7 @@
    "gustoniano"
   ],
   "animo": [
+   "calm",
    "sad"
   ],
   "motivo": [
@@ -1143,9 +1133,7 @@
    "matte"
   ],
   "estilo": [],
-  "animo": [
-   "bored"
-  ],
+  "animo": [],
   "motivo": [
    "portrait"
   ],
@@ -1192,7 +1180,7 @@
    "magrittiano"
   ],
   "animo": [
-   "sad"
+   "calm"
   ],
   "motivo": [
    "portrait"
@@ -1238,7 +1226,7 @@
   ],
   "estilo": [],
   "animo": [
-   "bored"
+   "calm"
   ],
   "motivo": [
    "portrait"
@@ -1333,7 +1321,7 @@
    "gustoniano"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "motivo": [
    "portrait"
@@ -1423,9 +1411,7 @@
   "cualidad": [
    "muted"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "still life"
   ],
@@ -1469,9 +1455,7 @@
    "muted"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -1513,9 +1497,7 @@
    "muted"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -1557,9 +1539,7 @@
    "muted"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -1692,7 +1672,8 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "nervous",
+   "happy"
   ],
   "motivo": [
    "abstract"
@@ -1736,7 +1717,8 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "nervous",
+   "happy"
   ],
   "motivo": [
    "abstract"
@@ -1782,7 +1764,8 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "nervous",
+   "happy"
   ],
   "motivo": [
    "abstract"
@@ -1874,7 +1857,7 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "happy"
   ],
   "motivo": [
    "abstract"
@@ -1918,7 +1901,7 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "happy"
   ],
   "motivo": [
    "figure"
@@ -1973,7 +1956,8 @@
    "landscape"
   ],
   "animo": [
-   "nostalgic"
+   "nervous",
+   "sad"
   ],
   "procedimiento": [
    "pintado"
@@ -2016,9 +2000,7 @@
    "landscape",
    "figure"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "procedimiento": [
    "pintado"
   ],
@@ -2207,7 +2189,7 @@
    "still life"
   ],
   "animo": [
-   "happy"
+   "calm"
   ],
   "formato": [
    "square"
@@ -2253,9 +2235,7 @@
    "interior",
    "still life"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -2300,7 +2280,7 @@
    "portrait"
   ],
   "animo": [
-   "happy"
+   "bored"
   ],
   "formato": [
    "square"
@@ -2346,9 +2326,7 @@
    "interior",
    "genre scene"
   ],
-  "animo": [
-   "happy"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -2394,9 +2372,7 @@
   "motivo": [
    "portrait"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -2489,9 +2465,7 @@
    "interior",
    "figure"
   ],
-  "animo": [
-   "bored"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -2537,7 +2511,7 @@
    "interior"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "square"
@@ -2585,7 +2559,7 @@
    "figure"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "square"
@@ -2628,9 +2602,7 @@
    "matte",
    "smooth"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -2662,7 +2634,7 @@
   "cualidad": [],
   "estilo": [],
   "animo": [
-   "nervous"
+   "nostalgic"
   ],
   "rescate": "2026",
   "id": "250718",
@@ -2719,7 +2691,7 @@
   ],
   "estilo": [],
   "animo": [
-   "calm"
+   "sad"
   ],
   "motivo": [
    "abstract"
@@ -2764,9 +2736,7 @@
   "motivo": [
    "landscape"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -2816,6 +2786,7 @@
    "genre scene"
   ],
   "animo": [
+   "calm",
    "sad"
   ],
   "formato": [
@@ -2867,6 +2838,7 @@
    "genre scene"
   ],
   "animo": [
+   "calm",
    "sad"
   ],
   "formato": [
@@ -2959,7 +2931,7 @@
    "rough"
   ],
   "animo": [
-   "nostalgic"
+   "nervous"
   ],
   "motivo": [
    "portrait"
@@ -3056,9 +3028,7 @@
    "glossy",
    "rough"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "architecture",
    "figure"
@@ -3204,7 +3174,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "horizontal"
@@ -3250,7 +3220,7 @@
    "landscape"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "horizontal"
@@ -3342,7 +3312,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "horizontal"
@@ -3476,9 +3446,7 @@
    "rough"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "architecture"
   ],
@@ -3568,6 +3536,7 @@
    "figure"
   ],
   "animo": [
+   "nervous",
    "nostalgic"
   ],
   "formato": [
@@ -3894,9 +3863,7 @@
    "rough"
   ],
   "estilo": [],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "still life"
   ],
@@ -3942,7 +3909,8 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "nervous",
+   "nostalgic"
   ],
   "motivo": [
    "figure"
@@ -3992,7 +3960,7 @@
    "still life"
   ],
   "animo": [
-   "nervous"
+   "happy"
   ],
   "formato": [
    "square"
@@ -4040,7 +4008,7 @@
    "portrait"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "square"
@@ -4089,7 +4057,8 @@
    "architecture"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -4237,7 +4206,8 @@
    "portrait"
   ],
   "animo": [
-   "nervous"
+   "nervous",
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -4331,9 +4301,7 @@
    "rough"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "architecture"
   ],
@@ -4570,7 +4538,8 @@
    "portrait"
   ],
   "animo": [
-   "calm"
+   "nervous",
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -4665,7 +4634,8 @@
    "figure"
   ],
   "animo": [
-   "calm"
+   "nervous",
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -4712,7 +4682,8 @@
    "portrait"
   ],
   "animo": [
-   "nervous"
+   "nervous",
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -4760,7 +4731,8 @@
    "portrait"
   ],
   "animo": [
-   "calm"
+   "nervous",
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -4805,9 +4777,7 @@
    "smooth"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "portrait"
   ],
@@ -4857,7 +4827,8 @@
    "portrait"
   ],
   "animo": [
-   "nervous"
+   "nervous",
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -4905,7 +4876,8 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "nervous",
+   "happy"
   ],
   "motivo": [
    "figure"
@@ -5002,7 +4974,8 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "nervous",
+   "happy"
   ],
   "motivo": [
    "abstract"
@@ -5049,7 +5022,7 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "happy"
   ],
   "motivo": [
    "portrait"
@@ -5089,9 +5062,7 @@
   ],
   "cualidad": [],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "figure"
   ],
@@ -5282,9 +5253,7 @@
    "bright"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -5334,7 +5303,7 @@
    "portrait"
   ],
   "animo": [
-   "calm"
+   "nostalgic"
   ],
   "formato": [
    "vertical"
@@ -5380,7 +5349,7 @@
    "portrait"
   ],
   "animo": [
-   "sad"
+   "nostalgic"
   ],
   "formato": [
    "vertical"
@@ -5424,7 +5393,7 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "motivo": [
    "figure"
@@ -5618,7 +5587,8 @@
    "animado"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "sad"
   ],
   "destino": [
    "publicado"
@@ -5700,9 +5670,7 @@
    "rough"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "figure"
   ],
@@ -5744,7 +5712,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "abstract"
@@ -5793,7 +5762,8 @@
    "pale"
   ],
   "animo": [
-   "sad"
+   "nervous",
+   "bored"
   ],
   "motivo": [
    "abstract"
@@ -5840,7 +5810,8 @@
    "pale"
   ],
   "animo": [
-   "sad"
+   "nervous",
+   "bored"
   ],
   "motivo": [
    "abstract"
@@ -5887,7 +5858,8 @@
    "bright"
   ],
   "animo": [
-   "nervous"
+   "nervous",
+   "bored"
   ],
   "motivo": [
    "abstract"
@@ -5935,6 +5907,7 @@
    "bright"
   ],
   "animo": [
+   "nervous",
    "bored"
   ],
   "motivo": [
@@ -5982,7 +5955,8 @@
    "rough"
   ],
   "animo": [
-   "calm"
+   "nervous",
+   "bored"
   ],
   "motivo": [
    "abstract"
@@ -6031,7 +6005,7 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -6130,7 +6104,7 @@
    "rough"
   ],
   "animo": [
-   "happy"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -6230,7 +6204,7 @@
    "rough"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -6314,9 +6288,7 @@
    "2025"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "rescate": "2026",
   "imagenes": [
    "01.mp4"
@@ -6378,9 +6350,7 @@
    "rough"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -6428,9 +6398,7 @@
   "estilo": [
    "gustoniano"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "figure"
   ],
@@ -6475,9 +6443,7 @@
    "dark"
   ],
   "estilo": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "figure"
   ],
@@ -6626,6 +6592,7 @@
    "figure"
   ],
   "animo": [
+   "nervous",
    "nostalgic"
   ],
   "formato": [
@@ -6674,9 +6641,7 @@
   "motivo": [
    "architecture"
   ],
-  "animo": [
-   "happy"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -6719,9 +6684,7 @@
    "interior",
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -6809,7 +6772,7 @@
    "portrait"
   ],
   "animo": [
-   "calm"
+   "nostalgic"
   ],
   "formato": [
    "vertical"
@@ -6854,9 +6817,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "happy"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -6903,7 +6864,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "horizontal"
@@ -6946,9 +6907,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -6993,9 +6952,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -7042,9 +6999,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -7141,7 +7096,8 @@
    "portrait"
   ],
   "animo": [
-   "nervous"
+   "calm",
+   "nostalgic"
   ],
   "formato": [
    "horizontal"
@@ -7237,7 +7193,7 @@
    "animal"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "horizontal"
@@ -7287,9 +7243,7 @@
   "motivo": [
    "portrait"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -7334,7 +7288,7 @@
    "portrait"
   ],
   "animo": [
-   "nervous"
+   "bored"
   ],
   "formato": [
    "horizontal"
@@ -7380,9 +7334,7 @@
   "motivo": [
    "interior"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -7429,9 +7381,7 @@
   "motivo": [
    "interior"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -7479,7 +7429,7 @@
    "interior"
   ],
   "animo": [
-   "nervous"
+   "bored"
   ],
   "formato": [
    "horizontal"
@@ -7571,9 +7521,7 @@
   "motivo": [
    "interior"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -7618,7 +7566,7 @@
    "figure"
   ],
   "animo": [
-   "nervous"
+   "sad"
   ],
   "formato": [
    "horizontal"
@@ -7669,7 +7617,7 @@
    "interior"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "horizontal"
@@ -7717,7 +7665,7 @@
    "interior"
   ],
   "animo": [
-   "nervous"
+   "bored"
   ],
   "formato": [
    "horizontal"
@@ -7770,9 +7718,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -7810,6 +7756,7 @@
    "figure"
   ],
   "animo": [
+   "calm",
    "nostalgic"
   ],
   "formato": [
@@ -7857,6 +7804,7 @@
    "figure"
   ],
   "animo": [
+   "calm",
    "sad"
   ],
   "formato": [
@@ -7989,7 +7937,8 @@
   ],
   "estilo": [],
   "animo": [
-   "nervous"
+   "nervous",
+   "happy"
   ],
   "motivo": [
    "figure"
@@ -8267,7 +8216,7 @@
    "picassiano"
   ],
   "animo": [
-   "sad"
+   "nervous"
   ],
   "motivo": [
    "portrait"
@@ -8323,9 +8272,7 @@
   "motivo": [
    "interior"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "panoramic"
   ],
@@ -8362,7 +8309,7 @@
   ],
   "estilo": [],
   "animo": [
-   "calm"
+   "happy"
   ],
   "motivo": [
    "abstract"
@@ -8410,7 +8357,8 @@
   ],
   "estilo": [],
   "animo": [
-   "calm"
+   "calm",
+   "happy"
   ],
   "motivo": [
    "abstract"
@@ -8456,7 +8404,7 @@
   ],
   "estilo": [],
   "animo": [
-   "calm"
+   "bored"
   ],
   "motivo": [
    "interior"
@@ -8501,9 +8449,7 @@
    "dark"
   ],
   "estilo": [],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "interior"
   ],
@@ -8549,7 +8495,7 @@
   ],
   "estilo": [],
   "animo": [
-   "calm"
+   "bored"
   ],
   "motivo": [
    "interior"
@@ -8594,9 +8540,7 @@
    "dark"
   ],
   "estilo": [],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "interior"
   ],
@@ -8641,7 +8585,7 @@
   ],
   "estilo": [],
   "animo": [
-   "calm"
+   "bored"
   ],
   "motivo": [
    "interior"
@@ -8687,9 +8631,7 @@
    "smooth"
   ],
   "estilo": [],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -8733,7 +8675,7 @@
   ],
   "estilo": [],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -8779,7 +8721,7 @@
   "cualidad": [],
   "estilo": [],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -8826,7 +8768,7 @@
   ],
   "estilo": [],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -8878,9 +8820,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -8921,9 +8861,7 @@
   "motivo": [
    "figure"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -9060,9 +8998,7 @@
    "smooth"
   ],
   "estilo": [],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -9156,9 +9092,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "sad"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -9201,9 +9135,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -9254,7 +9186,7 @@
    "abstract"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "square"
@@ -9300,9 +9232,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -9346,9 +9276,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -9440,7 +9368,7 @@
    "still life"
   ],
   "animo": [
-   "happy"
+   "calm"
   ],
   "formato": [
    "square"
@@ -9481,9 +9409,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -9525,9 +9451,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -9654,7 +9578,7 @@
    "still life"
   ],
   "animo": [
-   "happy"
+   "bored"
   ],
   "formato": [
    "vertical"
@@ -9742,9 +9666,7 @@
   "motivo": [
    "architecture"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -9787,7 +9709,8 @@
    "portrait"
   ],
   "animo": [
-   "happy"
+   "calm",
+   "sad"
   ],
   "formato": [
    "square"
@@ -9874,7 +9797,7 @@
    "still life"
   ],
   "animo": [
-   "happy"
+   "calm"
   ],
   "formato": [
    "square"
@@ -9917,7 +9840,7 @@
    "still life"
   ],
   "animo": [
-   "happy"
+   "calm"
   ],
   "formato": [
    "square"
@@ -10006,7 +9929,8 @@
    "portrait"
   ],
   "animo": [
-   "nervous"
+   "calm",
+   "nostalgic"
   ],
   "formato": [
    "vertical"
@@ -10055,7 +9979,7 @@
    "figure"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "square"
@@ -10102,7 +10026,7 @@
    "architecture"
   ],
   "animo": [
-   "calm"
+   "sad"
   ],
   "formato": [
    "square"
@@ -10148,9 +10072,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -10240,7 +10162,7 @@
    "still life"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "square"
@@ -10287,9 +10209,7 @@
   "motivo": [
    "still life"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -10335,7 +10255,7 @@
    "abstract"
   ],
   "animo": [
-   "nervous"
+   "happy"
   ],
   "formato": [
    "square"
@@ -10379,7 +10299,7 @@
    "figure"
   ],
   "animo": [
-   "nervous"
+   "bored"
   ],
   "formato": [
    "square"
@@ -10422,7 +10342,7 @@
    "figure"
   ],
   "animo": [
-   "nervous"
+   "bored"
   ],
   "formato": [
    "panoramic"
@@ -10463,12 +10383,7 @@
    "glossy",
    "smooth"
   ],
-  "animo": [
-   "sad",
-   "calm",
-   "nervous",
-   "bored"
-  ],
+  "animo": [],
   "motivo": [
    "figure",
    "landscape"
@@ -10561,9 +10476,7 @@
    "landscape",
    "still life"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -10608,7 +10521,7 @@
    "interior"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "square"
@@ -10749,7 +10662,7 @@
    "figure"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "square"
@@ -10796,7 +10709,7 @@
    "interior"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "square"
@@ -10846,7 +10759,7 @@
    "interior"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "square"
@@ -10892,7 +10805,7 @@
    "still life"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "square"
@@ -10932,9 +10845,7 @@
   "motivo": [
    "still life"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -10985,7 +10896,8 @@
    "figure"
   ],
   "animo": [
-   "sad"
+   "nervous",
+   "bored"
   ],
   "procedimiento": [
    "generado",
@@ -11025,9 +10937,7 @@
   "motivo": [
    "figure"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -11069,7 +10979,8 @@
    "figure"
   ],
   "animo": [
-   "nervous"
+   "nervous",
+   "bored"
   ],
   "formato": [
    "square"
@@ -11119,9 +11030,7 @@
   "motivo": [
    "figure"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "procedimiento": [
    "pintado",
    "animado"
@@ -11164,7 +11073,8 @@
    "figure"
   ],
   "animo": [
-   "nervous"
+   "calm",
+   "bored"
   ],
   "formato": [
    "horizontal"
@@ -11256,9 +11166,7 @@
   "motivo": [
    "still life"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -11346,9 +11254,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -11394,7 +11300,7 @@
    "portrait"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "square"
@@ -11435,9 +11341,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -11525,7 +11429,7 @@
    "figure"
   ],
   "animo": [
-   "nervous"
+   "happy"
   ],
   "formato": [
    "square"
@@ -11663,7 +11567,8 @@
    "still life"
   ],
   "animo": [
-   "happy"
+   "calm",
+   "bored"
   ],
   "formato": [
    "horizontal"
@@ -11706,9 +11611,7 @@
   "motivo": [
    "portrait"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -11755,9 +11658,7 @@
   "motivo": [
    "figure"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -11802,7 +11703,7 @@
    "abstract"
   ],
   "animo": [
-   "nervous"
+   "sad"
   ],
   "formato": [
    "square"
@@ -11848,9 +11749,7 @@
   "motivo": [
    "figure"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -11897,7 +11796,7 @@
    "animal"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "panoramic"
@@ -11942,9 +11841,7 @@
    "landscape",
    "animal"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "panoramic"
   ],
@@ -11987,9 +11884,7 @@
   "motivo": [
    "figure"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -12032,9 +11927,7 @@
   "motivo": [
    "figure"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -12077,9 +11970,7 @@
   "motivo": [
    "portrait"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -12124,7 +12015,7 @@
    "landscape"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "horizontal"
@@ -12171,7 +12062,7 @@
    "landscape"
   ],
   "animo": [
-   "calm"
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -12218,7 +12109,8 @@
    "landscape"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -12266,7 +12158,8 @@
    "landscape"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -12314,7 +12207,8 @@
    "landscape"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "nostalgic"
   ],
   "formato": [
    "panoramic"
@@ -12543,9 +12437,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -12638,9 +12530,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -12704,9 +12594,7 @@
   "imagen": "provisional",
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/7",
-  "animo": [
-   "happy"
-  ],
+  "animo": [],
   "estilo": [],
   "corriente": []
  },
@@ -12751,7 +12639,7 @@
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/6",
   "animo": [
-   "happy"
+   "nervous"
   ],
   "estilo": [],
   "corriente": []
@@ -12769,7 +12657,7 @@
    "yellow"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "motivo": [
    "architecture",
@@ -12842,7 +12730,7 @@
   "imagen": "original",
   "serie": "A little bit Sally",
   "animo": [
-   "happy"
+   "nervous"
   ],
   "estilo": [],
   "corriente": [
@@ -12890,7 +12778,7 @@
   "link": "https://www.singulart.com/en/artworks/eluart-barajas-paris-est-une-f%C3%AAte-2350043",
   "serie": "A little bit Sally",
   "animo": [
-   "nostalgic"
+   "happy"
   ],
   "estilo": [],
   "corriente": [
@@ -12921,9 +12809,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -13001,9 +12887,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -13079,9 +12963,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -13166,9 +13048,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -13209,9 +13089,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -13253,9 +13131,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -13298,9 +13174,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -13342,9 +13216,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -13387,9 +13259,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -13427,9 +13297,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -13469,9 +13337,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -13512,9 +13378,7 @@
    "dark",
    "glossy"
   ],
-  "animo": [
-   "sad"
-  ],
+  "animo": [],
   "motivo": [
    "architecture",
    "interior"
@@ -13560,9 +13424,7 @@
    "muted",
    "glossy"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "architecture"
   ],
@@ -13752,9 +13614,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -13794,7 +13654,7 @@
    "bright"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "motivo": [
    "still life"
@@ -13844,7 +13704,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "square"
@@ -13884,9 +13744,7 @@
   "cualidad": [
    "smooth"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "animal",
    "architecture"
@@ -13932,7 +13790,7 @@
    "bright"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "motivo": [
    "architecture",
@@ -14029,7 +13887,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "square"
@@ -14073,7 +13931,7 @@
    "abstract"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "vertical"
@@ -14120,7 +13978,7 @@
    "abstract"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "vertical"
@@ -14167,7 +14025,8 @@
    "abstract"
   ],
   "animo": [
-   "nervous"
+   "nervous",
+   "sad"
   ],
   "formato": [
    "square"
@@ -14211,9 +14070,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -14255,9 +14112,7 @@
   "cualidad": [
    "bright"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "architecture"
   ],
@@ -14352,7 +14207,8 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "nervous",
+   "happy"
   ],
   "formato": [
    "square"
@@ -14414,6 +14270,7 @@
   "medidas": "900 × 750 px",
   "imagen": "original",
   "animo": [
+   "nervous",
    "happy"
   ],
   "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/0",
@@ -14445,9 +14302,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -14530,7 +14385,7 @@
    "pixelated"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -14583,7 +14438,7 @@
    "landscape"
   ],
   "animo": [
-   "sad"
+   "nervous"
   ],
   "formato": [
    "square"
@@ -14677,9 +14532,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -14717,7 +14570,7 @@
    "glossy"
   ],
   "animo": [
-   "happy"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -14763,9 +14616,7 @@
    "bright",
    "smooth"
   ],
-  "animo": [
-   "happy"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -14811,9 +14662,7 @@
   "cualidad": [
    "dark"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -14857,7 +14706,7 @@
    "smooth"
   ],
   "animo": [
-   "happy"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -14903,9 +14752,7 @@
    "dark",
    "smooth"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -14949,9 +14796,7 @@
    "bright",
    "smooth"
   ],
-  "animo": [
-   "happy"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -14996,9 +14841,7 @@
    "bright",
    "smooth"
   ],
-  "animo": [
-   "sad"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -15095,7 +14938,7 @@
    "smooth"
   ],
   "animo": [
-   "happy"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -15144,9 +14987,7 @@
    "glossy",
    "smooth"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -15287,7 +15128,7 @@
    "abstract"
   ],
   "animo": [
-   "happy"
+   "nervous"
   ],
   "formato": [
    "square"
@@ -15333,9 +15174,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -15378,9 +15217,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -15422,9 +15259,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -15469,9 +15304,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -15515,9 +15348,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -15561,9 +15392,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -15607,9 +15436,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -15653,9 +15480,7 @@
   "motivo": [
    "landscape"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -15697,9 +15522,7 @@
   "motivo": [
    "landscape"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -15739,9 +15562,7 @@
    "muted",
    "smooth"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -15779,9 +15600,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "rescate": "2026",
   "imagen": "provisional",
   "id": "211021",
@@ -15851,7 +15670,7 @@
    "desconocido"
   ],
   "animo": [
-   "happy"
+   "calm"
   ],
   "estilo": [],
   "corriente": [
@@ -15968,9 +15787,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -16011,9 +15828,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -16057,9 +15872,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -16147,9 +15960,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -16239,9 +16050,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -16285,9 +16094,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -16330,9 +16137,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -16375,9 +16180,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -16420,9 +16223,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -16466,9 +16267,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -16511,9 +16310,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -16557,9 +16354,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -16587,9 +16382,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "rescate": "2026",
   "imagen": "original",
   "id": "210519b",
@@ -16650,7 +16443,7 @@
    "still life"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "formato": [
    "horizontal"
@@ -16700,9 +16493,7 @@
   "destino": [
    "sin destino"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "color": [
    "red",
    "orange"
@@ -16738,9 +16529,7 @@
   "destino": [
    "sin destino"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "color": [
    "red",
    "blush"
@@ -16779,9 +16568,7 @@
   "destino": [
    "regalado"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "color": [
    "lemon-lime",
    "yellow",
@@ -16811,9 +16598,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -16850,9 +16635,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -16893,9 +16676,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -16934,7 +16715,7 @@
    "pixelated"
   ],
   "animo": [
-   "sad"
+   "calm"
   ],
   "formato": [
    "square"
@@ -16985,9 +16766,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -17026,7 +16805,7 @@
    "abstract"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "horizontal"
@@ -17067,9 +16846,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -17106,9 +16883,7 @@
   "motivo": [
    "still life"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -17150,9 +16925,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -17188,9 +16961,7 @@
   "motivo": [
    "landscape"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -17274,9 +17045,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -17313,9 +17082,7 @@
   "motivo": [
    "architecture"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -17354,9 +17121,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -17398,9 +17163,7 @@
   "motivo": [
    "architecture"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -17440,9 +17203,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "panoramic"
   ],
@@ -17524,9 +17285,7 @@
    "bright",
    "smooth"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "square"
   ],
@@ -17585,9 +17344,7 @@
   "destino": [
    "sin destino"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "tecnica": "acrílico sobre tela",
   "tecnica_en": "acrylic on canvas",
   "tecnica_fr": "acrylique sur toile",
@@ -17612,7 +17369,7 @@
   ],
   "cualidad": [],
   "animo": [
-   "nervous"
+   "bored"
   ],
   "motivo": [
    "figure",
@@ -17664,7 +17421,7 @@
    "landscape"
   ],
   "animo": [
-   "calm"
+   "bored"
   ],
   "formato": [
    "horizontal"
@@ -17789,9 +17546,7 @@
   "motivo": [
    "still life"
   ],
-  "animo": [
-   "sad"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -17865,9 +17620,7 @@
    "lemon-lime"
   ],
   "cualidad": [],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "still life",
    "interior"
@@ -17913,9 +17666,7 @@
   "motivo": [
    "still life"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -17956,9 +17707,7 @@
   "motivo": [
    "still life"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -18042,7 +17791,7 @@
    "blue"
   ],
   "animo": [
-   "nervous"
+   "nostalgic"
   ],
   "formato": [
    "vertical"
@@ -18086,7 +17835,7 @@
    "green"
   ],
   "animo": [
-   "calm"
+   "nostalgic"
   ],
   "formato": [
    "square"
@@ -18119,7 +17868,7 @@
    "matte"
   ],
   "animo": [
-   "calm"
+   "nostalgic"
   ],
   "motivo": [
    "architecture"
@@ -18182,7 +17931,7 @@
   "tecnica_fr": "dessin scanné",
   "imagen": "original",
   "animo": [
-   "nervous"
+   "calm"
   ],
   "estilo": [],
   "corriente": [
@@ -18259,7 +18008,7 @@
    "lemon-lime"
   ],
   "animo": [
-   "happy"
+   "nostalgic"
   ],
   "formato": [
    "horizontal"
@@ -18292,7 +18041,8 @@
    "matte"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "nostalgic"
   ],
   "motivo": [
    "architecture"
@@ -18345,7 +18095,7 @@
    "architecture"
   ],
   "animo": [
-   "calm"
+   "nostalgic"
   ],
   "formato": [
    "panoramic"
@@ -18396,7 +18146,7 @@
    "blue"
   ],
   "animo": [
-   "calm"
+   "nostalgic"
   ],
   "formato": [
    "horizontal"
@@ -18440,9 +18190,7 @@
    "yellow",
    "blush"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -18480,9 +18228,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -18568,7 +18314,7 @@
    "smooth"
   ],
   "animo": [
-   "melancholic"
+   "calm"
   ],
   "motivo": [
    "interior"
@@ -18617,7 +18363,7 @@
    "smooth"
   ],
   "animo": [
-   "joyful"
+   "calm"
   ],
   "motivo": [
    "landscape"
@@ -18665,7 +18411,7 @@
    "smooth"
   ],
   "animo": [
-   "nostalgic"
+   "calm"
   ],
   "motivo": [
    "landscape"
@@ -19204,9 +18950,7 @@
    "dark",
    "matte"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19246,9 +18990,7 @@
   "cualidad": [
    "dark"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19334,9 +19076,7 @@
    "muted",
    "matte"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19378,9 +19118,7 @@
    "matte",
    "rough"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "landscape"
   ],
@@ -19421,9 +19159,7 @@
    "dark",
    "matte"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19463,9 +19199,7 @@
    "dark",
    "smooth"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19545,9 +19279,7 @@
   "cualidad": [
    "dark"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19636,9 +19368,7 @@
    "matte",
    "smooth"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19771,9 +19501,7 @@
   "cualidad": [
    "bright"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19809,9 +19537,7 @@
    "orange"
   ],
   "cualidad": [],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19854,9 +19580,7 @@
    "matte",
    "smooth"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19897,9 +19621,7 @@
    "dark",
    "matte"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -19941,9 +19663,7 @@
    "muted",
    "matte"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -20027,6 +19747,7 @@
   ],
   "cualidad": [],
   "animo": [
+   "nervous",
    "bored"
   ],
   "motivo": [
@@ -20093,7 +19814,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "nervous"
   ],
   "cualidad": [
    "bright",
@@ -20138,7 +19859,8 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "cualidad": [
    "muted",
@@ -20185,7 +19907,8 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "cualidad": [
    "muted",
@@ -20233,7 +19956,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "bored"
   ],
   "cualidad": [
    "rough"
@@ -20277,7 +20000,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "bored"
   ],
   "cualidad": [
    "bright"
@@ -20321,7 +20044,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "bored"
   ],
   "cualidad": [
    "bright",
@@ -20367,7 +20090,8 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "cualidad": [
    "bright",
@@ -20414,7 +20138,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "bored"
   ],
   "cualidad": [
    "rough"
@@ -20460,7 +20184,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "bored"
   ],
   "cualidad": [
    "bright"
@@ -20505,7 +20229,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "bored"
   ],
   "cualidad": [
    "matte",
@@ -20551,7 +20275,8 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "nervous",
+   "bored"
   ],
   "cualidad": [
    "bright",
@@ -20597,7 +20322,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "bored"
   ],
   "cualidad": [
    "dark"
@@ -20641,7 +20366,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "bored"
   ],
   "cualidad": [
    "bright"
@@ -20685,7 +20410,7 @@
    "abstract"
   ],
   "animo": [
-   "calm"
+   "bored"
   ],
   "cualidad": [
    "bright",
@@ -20715,9 +20440,7 @@
   "motivo": [
    "figure"
   ],
-  "animo": [
-   "bored"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -20761,7 +20484,7 @@
    "figure"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "formato": [
    "vertical"
@@ -20805,9 +20528,7 @@
   "motivo": [
    "figure"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "formato": [
    "vertical"
   ],
@@ -21061,7 +20782,7 @@
    "smooth"
   ],
   "animo": [
-   "happy"
+   "nervous"
   ],
   "motivo": [
    "abstract"
@@ -21156,9 +20877,7 @@
    "muted",
    "matte"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "abstract"
   ],
@@ -21199,7 +20918,7 @@
    "matte"
   ],
   "animo": [
-   "nervous"
+   "calm"
   ],
   "motivo": [
    "abstract"
@@ -21240,9 +20959,7 @@
   "cualidad": [
    "rough"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "landscape",
    "panorama"
@@ -21286,9 +21003,7 @@
    "dark",
    "glossy"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "landscape"
   ],
@@ -21328,9 +21043,7 @@
   "cualidad": [
    "matte"
   ],
-  "animo": [
-   "happy"
-  ],
+  "animo": [],
   "motivo": [
    "landscape"
   ],
@@ -21370,9 +21083,7 @@
   "cualidad": [
    "dark"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "landscape"
   ],
@@ -21553,7 +21264,7 @@
    "matte"
   ],
   "animo": [
-   "sad"
+   "calm"
   ],
   "motivo": [
    "landscape"
@@ -21640,9 +21351,7 @@
   "cualidad": [
    "bright"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "landscape",
    "abstract"
@@ -21686,7 +21395,7 @@
    "smooth"
   ],
   "animo": [
-   "nostalgic"
+   "calm"
   ],
   "motivo": [
    "landscape"
@@ -21785,7 +21494,7 @@
    "architecture"
   ],
   "animo": [
-   "calm"
+   "nostalgic"
   ],
   "formato": [
    "horizontal"
@@ -21942,9 +21651,7 @@
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
@@ -21989,9 +21696,7 @@
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
@@ -22035,9 +21740,7 @@
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
@@ -22085,9 +21788,7 @@
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
@@ -22135,9 +21836,7 @@
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
@@ -22182,9 +21881,7 @@
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
@@ -22229,9 +21926,7 @@
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
@@ -22272,9 +21967,7 @@
   "exhibicion": [
    "C'est à côté, MAC VAL, 2006"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
@@ -22374,9 +22067,7 @@
   "motivo": [
    "abstract"
   ],
-  "animo": [
-   "sad"
-  ],
+  "animo": [],
   "formato": [
    "horizontal"
   ],
@@ -22507,9 +22198,7 @@
   "cualidad": [
    "matte"
   ],
-  "animo": [
-   "nostalgic"
-  ],
+  "animo": [],
   "motivo": [
    "portrait",
    "figure"
@@ -22603,7 +22292,7 @@
    "horizontal"
   ],
   "animo": [
-   "nervous"
+   "sad"
   ],
   "estilo": [],
   "procedimiento": [
@@ -22646,9 +22335,7 @@
   "formato": [
    "horizontal"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "estilo": [],
   "procedimiento": [
    "recortado o pegado",
@@ -22693,9 +22380,7 @@
   "formato": [
    "vertical"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "procedimiento": [
    "recortado o pegado",
    "encontrado",
@@ -22738,7 +22423,8 @@
    "vertical"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "nostalgic"
   ],
   "procedimiento": [
    "recortado o pegado",
@@ -22785,7 +22471,7 @@
    "vertical"
   ],
   "animo": [
-   "bored"
+   "nostalgic"
   ],
   "estilo": [],
   "procedimiento": [
@@ -22832,9 +22518,7 @@
   "formato": [
    "vertical"
   ],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "procedimiento": [
    "recortado o pegado",
    "encontrado",
@@ -22891,9 +22575,7 @@
    "desconocido",
    "rescatado"
   ],
-  "animo": [
-   "bored"
-  ],
+  "animo": [],
   "estilo": [
    "gauguiniano"
   ],
@@ -22920,7 +22602,8 @@
    "matte"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "abstract"
@@ -22964,9 +22647,7 @@
    "muted",
    "matte"
   ],
-  "animo": [
-   "nervous"
-  ],
+  "animo": [],
   "motivo": [
    "portrait"
   ],
@@ -23010,7 +22691,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23057,7 +22739,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23104,7 +22787,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23151,7 +22835,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23197,7 +22882,8 @@
    "matte"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23244,7 +22930,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23291,7 +22978,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23338,7 +23026,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23385,7 +23074,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23432,7 +23122,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23479,7 +23170,8 @@
    "smooth"
   ],
   "animo": [
-   "calm"
+   "calm",
+   "bored"
   ],
   "motivo": [
    "still life"
@@ -23524,9 +23216,7 @@
    "orange"
   ],
   "cualidad": [],
-  "animo": [
-   "calm"
-  ],
+  "animo": [],
   "motivo": [
    "still life",
    "genre scene"
@@ -23574,7 +23264,7 @@
    "muted"
   ],
   "animo": [
-   "nostalgic"
+   "calm"
   ],
   "motivo": [
    "portrait"

@@ -2241,7 +2241,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "lichtensteiniano"
+  ],
   "motivo": [
    "interior",
    "portrait"
@@ -2970,7 +2972,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/4",
-  "estilo": [],
+  "estilo": [
+   "lichtensteiniano"
+  ],
   "corriente": []
  },
  {
@@ -6522,7 +6526,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "lichtensteiniano"
+  ],
   "motivo": [
    "figure"
   ],
@@ -8712,7 +8718,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "lichtensteiniano"
+  ],
   "animo": [
    "calm"
   ],
@@ -13364,7 +13372,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/18",
-  "estilo": [],
+  "estilo": [
+   "lichtensteiniano"
+  ],
   "corriente": []
  },
  {
@@ -13777,7 +13787,9 @@
   "imagen": "original",
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/1",
-  "estilo": [],
+  "estilo": [
+   "lichtensteiniano"
+  ],
   "corriente": []
  },
  {
@@ -13887,7 +13899,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "lichtensteiniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -14545,7 +14559,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/12",
   "estilo": [
-   "matissiano"
+   "matissiano",
+   "lichtensteiniano"
   ],
   "corriente": []
  },
@@ -15212,7 +15227,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "lichtensteiniano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -15930,7 +15947,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "lichtensteiniano"
+  ],
   "motivo": [
    "abstract"
   ],

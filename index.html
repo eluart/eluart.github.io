@@ -417,7 +417,7 @@ function mostrarObras() {
 leerDireccion();
 dibujar();
 // Orden de los valores: del más común al más raro (cuántas obras tiene cada uno). Color y año guardan su orden propio.
-const ORDEN_FIJO = ['color', 'exposicion']; // color y año también van de más a menos obras (14/12/2026)
+const ORDEN_FIJO = ['color', 'exposicion']; // año va de más a menos obras; color en espectro desde la paleta lateral (20/12/2026)
 function ordenarPorObras() {
   for (const c of CATEGORIAS) {
     if (ORDEN_FIJO.includes(c.k)) continue;

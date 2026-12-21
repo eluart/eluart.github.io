@@ -46,6 +46,7 @@ body.oscuro a:hover { color: #ff0000; }
   #paleta { grid-column: 1; grid-row: 2 / span 5; position: sticky; top: 8px; }
   #menus, #cruce, #obras, #firma { grid-column: 2; }
   #obras:not(.sola) .obra > img, #obras:not(.sola) .obra > video { max-width: calc(100vw - 14em); }
+  .sola .obra > img, .sola .obra > video { max-width: calc(100vw - 14em); }
 }
 @media (max-width: 600px) { #paleta label { display: inline-block; margin-right: .75em; } #paleta { margin-bottom: 1em; } }
 /* formato: cajas vacías con la proporción de cada uno */

@@ -200,7 +200,7 @@ function dibujar() {
       const r = document.createElement('input'); r.type = 'radio'; r.name = k; r.value = x[0];
       r.checked = estado[k] === x[0]; r.setAttribute('aria-label', x[COL[lang]]);
       r.addEventListener('click', () => {
-        if (estado[k] === x[0]) { delete estado[k]; r.checked = false; } else estado[k] = x[0];
+        if (estado[k] === x[0]) { delete estado[k]; r.checked = false; } else elegir(k, x[0]);
         escribirDireccion();
         if (!CATEGORIAS.some(c => estado[c.k])) cruceAlAzar();
         dibujar();
@@ -222,11 +222,11 @@ function dibujar() {
     for (const x of vals) s.add(new Option(x[COL[lang]], x[0]));
     s.value = estado[c.k] || '';
     s.addEventListener('change', () => {
-      if (s.value) estado[c.k] = s.value; else delete estado[c.k];
+      if (s.value) elegir(c.k, s.value); else delete estado[c.k];
       escribirDireccion();
       // Vaciar todo es barajar de nuevo: el sitio nunca queda vacío (17/12/2026).
       if (!CATEGORIAS.some(k => estado[k.k])) { cruceAlAzar(); dibujar(); return; }
-      mostrarCruce();
+      dibujar();
     });
     etiqueta.appendChild(s);
     menus.appendChild(etiqueta);
@@ -256,7 +256,15 @@ document.querySelectorAll('#idiomas a').forEach(a => a.addEventListener('click',
 let OBRAS = null; // null hasta que llega obra.json
 let SALAS = []; // fotos de sala por exposición (exposiciones.json)
 
-// Los valores que no darían obra se apagan (gris, no se pueden elegir).
+// Elegir nunca se bloquea (20/12/2026): si lo elegido no cruza con lo demás, se sueltan los otros filtros
+// (primero lo que se ve: color, formato) hasta que haya obra. Así Laskian se puede ver sin fondo de color.
+function elegir(k, v) {
+  estado[k] = v;
+  const hay = () => OBRAS.some(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
+  const otros = [...VISTOS, ...CATEGORIAS.map(c => c.k).filter(x => !VISTOS.includes(x))].filter(x => x !== k);
+  for (const x of otros) { if (hay()) break; delete estado[x]; }
+}
+// Los valores que no cruzan con lo elegido se ven en gris, pero se pueden elegir: elegirlos suelta lo que estorba.
 function apagar() {
   if (!OBRAS) return;
   for (const c of CATEGORIAS) {
@@ -266,13 +274,13 @@ function apagar() {
       if (!op.value) continue;
       const prueba = Object.assign({}, estado, { [c.k]: op.value });
       const hay = OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
-      op.disabled = !hay;
+      op.style.color = hay ? '' : '#aaa';
     }
   }
   document.querySelectorAll('#paleta input').forEach(r => {
     const prueba = Object.assign({}, estado, { [r.name]: r.value });
-    r.disabled = !OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
-    r.parentNode.classList.toggle('apagado', r.disabled);
+    const hay = OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
+    r.parentNode.classList.toggle('apagado', !hay);
   });
 }
 

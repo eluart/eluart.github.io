@@ -90,7 +90,7 @@
   ]
  },
  "retiradas_21_12_2026": {
-  "nota": "Los estilos de artista que puso la máquina de píxeles se retiran: aprendió de 1-3 ejemplos y leyó luz/saturación, no estilo (Modern Thoughts salió Picassoesque). Desde ahora los estilos de artista solo por la máquina que mira, con referencias en _REFERENCIAS.",
+  "nota": "Los estilos de artista que puso la máquina de píxeles se retiran: aprendió de 1-3 ejemplos y leyó luz/saturación, no estilo (Modern Thoughts salió Picassoesque). Desde ahora los estilos de artista solo por la máquina que mira, con referencias en _STYLE.",
   "estilos": {
    "estilo:picassiano": [
     "Modern Thoughts"

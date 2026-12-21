@@ -276,6 +276,11 @@ function apagar() {
   });
 }
 
+// Videos: se reproducen solo mientras están en pantalla (ahorra datos en el celular).
+const VISTA = new IntersectionObserver(es => es.forEach(e => {
+  const v = e.target;
+  if (e.isIntersecting) { v.preload = 'auto'; v.play().catch(() => {}); } else v.pause();
+}), { rootMargin: '200px' });
 function sonar(v) {
   document.querySelectorAll('.obra video').forEach(x => { if (x !== v) x.muted = true; });
   v.muted = false; v.play().catch(() => { v.muted = true; });
@@ -327,7 +332,9 @@ function mostrarObras() {
       } else if (im.endsWith('.mp4')) { // video: corre solo, en bucle y sin sonido, como un GIF
         i = document.createElement('video');
         i.src = o.carpeta + '/' + im;
-        i.autoplay = true; i.loop = true; i.muted = true; i.playsInline = true;
+        // Carga diferida (20/12/2026): solo baja el encabezado; corre cuando se ve y se pausa al salir de pantalla.
+        i.preload = 'metadata'; i.loop = true; i.muted = true; i.playsInline = true;
+        VISTA.observe(i);
         i.setAttribute('aria-label', tit(o.titulo, lang));
         if (o.sonido) { // obra con sonido: suena con el mouse encima (o al tocarla en celular), una a la vez
           d.classList.add('sonora');

@@ -62,7 +62,7 @@ body.oscuro a:hover { color: #ff0000; }
 #paleta .muestra.muted { background: #9a9a9a; }
 #paleta .muestra.dark { background: #111; }
 #paleta .muestra.glossy { background: linear-gradient(135deg, #fff 0 28%, #666 34%, #222); }
-#paleta .muestra.matte { background: #5a5a5a; }
+#paleta .muestra.dry { background: #5a5a5a; }
 #paleta .muestra.smooth { background: linear-gradient(#f2f2f2, #333); }
 #paleta .muestra.rough { background: radial-gradient(#000 .7px, #ddd 1.2px) 0 0 / 3px 3px; }
 #paleta .muestra.pixelated { background: conic-gradient(#000 25%, #fff 0 50%, #000 0 75%, #fff 0) 0 0 / 5px 5px; }

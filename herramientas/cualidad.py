@@ -5,7 +5,7 @@
   pale      luz alta (≥ p75) y saturación baja (≤ p35)
   muted     saturación baja (≤ p35), luz media (ni dark ni pale)
   glossy    reflejos: puntos muy blancos más claros que su entorno (≥ p90 y > 0.2 %)
-  matte     sin reflejos (≤ p30) y saturación ≤ p60
+  matte     (reemplazado el 21/12/2026 por dry, lectura visual en dry_vision.json) sin reflejos (≤ p30) y saturación ≤ p60
   rough     textura fina irregular alta (≥ p75), sin trama regular y sin estática de color
   smooth    textura fina baja (≤ p25)
   pixelated bordes duros sin antialias: ≥ 97 % de los píxeles en 8 colores exactos, con bordes (≥ 2 %)

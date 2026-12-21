@@ -36,7 +36,7 @@ const CATEGORIAS = [
   { k: 'cualidad', n: { es: 'cualidad', en: 'quality', fr: 'qualité' }, v: [
     // Columna lateral (21/12/2026): primero el tono (vivo → pálido → apagado → oscuro), luego la superficie.
     ['bright','vivo','bright','vif'], ['pale','pálido','pale','pâle'], ['muted','apagado','muted','sourd'], ['dark','oscuro','dark','sombre'],
-    ['glossy','brillante','glossy','brillant'], ['matte','mate','matte','mat'],
+    ['glossy','brillante','glossy','brillant'], ['dry','seco','dry','sec'],
     ['smooth','liso','smooth','lisse'], ['rough','áspero','rough','rugueux'], ['pixelated','pixeleado','pixelated','pixélisé'] ] },
   { k: 'animo', n: { es: 'ánimo', en: 'mood', fr: 'humeur' }, v: [
     // En espectro, de lo luminoso a lo oscuro (21/12/2026): :) -_- :') ._. :( o_O
@@ -85,7 +85,7 @@ const CATEGORIAS = [
 const ORDEN_CATEGORIAS = ['color', 'ano', 'procedimiento', 'formato', 'estilo', 'corriente', 'cualidad', 'motivo', 'animo', 'destino', 'exposicion'];
 const ORDEN_VALORES = {
   color: ['white','gray','black','blue','cyan','green','lemon-lime','yellow','orange','red','magenta','pink','blush'], // neutros y espectro: la paleta lateral se lee como carta de color
-  cualidad: ['bright','pale','muted','dark','glossy','matte','smooth','rough','pixelated'],                                       // tono (vivo → oscuro), luego superficie
+  cualidad: ['bright','pale','muted','dark','glossy','dry','smooth','rough','pixelated'],                                       // tono (vivo → oscuro), luego superficie
   formato: ['horizontal','vertical','square','panoramic','irregular'],                                                // de lo común a lo raro
   procedimiento: ['dibujado','pintado','recortado o pegado','construido','transferido','fotografiado','escaneado','filmado','animado','sonorizado','programado','generado','encontrado','enmarcado'], // de la mano a la máquina
   estilo: ['davidiano','gauguiniano','matissiano','picassiano','dechiriquiano','magrittiano','dekooniano','gustoniano','lichtensteiniano','richteriano','naumaniano','laskeriano','sally'], // artistas, por nacimiento

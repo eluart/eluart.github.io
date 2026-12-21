@@ -559,9 +559,7 @@
    "smooth",
    "dark"
   ],
-  "estilo": [
-   "magrittiano"
-  ],
+  "estilo": [],
   "animo": [
    "calm",
    "sad"
@@ -832,10 +830,7 @@
    "dry",
    "dark"
   ],
-  "estilo": [
-   "magrittiano",
-   "gustoniano"
-  ],
+  "estilo": [],
   "animo": [
    "calm",
    "sad"
@@ -1030,9 +1025,7 @@
    "smooth",
    "dark"
   ],
-  "estilo": [
-   "magrittiano"
-  ],
+  "estilo": [],
   "animo": [
    "calm",
    "sad"
@@ -1172,9 +1165,7 @@
    "smooth",
    "dark"
   ],
-  "estilo": [
-   "magrittiano"
-  ],
+  "estilo": [],
   "animo": [
    "calm"
   ],
@@ -1262,10 +1253,7 @@
    "smooth",
    "dark"
   ],
-  "estilo": [
-   "magrittiano",
-   "gustoniano"
-  ],
+  "estilo": [],
   "animo": [
    "calm"
   ],
@@ -1309,10 +1297,7 @@
    "smooth",
    "dark"
   ],
-  "estilo": [
-   "magrittiano",
-   "gustoniano"
-  ],
+  "estilo": [],
   "animo": [
    "calm"
   ],
@@ -1356,10 +1341,7 @@
    "smooth",
    "dark"
   ],
-  "estilo": [
-   "magrittiano",
-   "gustoniano"
-  ],
+  "estilo": [],
   "animo": [
    "calm"
   ],
@@ -2749,9 +2731,7 @@
    "rough",
    "muted"
   ],
-  "estilo": [
-   "gustoniano"
-  ],
+  "estilo": [],
   "motivo": [
    "figure",
    "genre scene"
@@ -2801,9 +2781,7 @@
    "rough",
    "dark"
   ],
-  "estilo": [
-   "gustoniano"
-  ],
+  "estilo": [],
   "motivo": [
    "figure",
    "genre scene"
@@ -6321,9 +6299,7 @@
    "orange"
   ],
   "cualidad": [],
-  "estilo": [
-   "gustoniano"
-  ],
+  "estilo": [],
   "animo": [],
   "motivo": [
    "figure"
@@ -9829,7 +9805,6 @@
    "muted"
   ],
   "estilo": [
-   "gustoniano",
    "davidiano"
   ],
   "motivo": [
@@ -12686,9 +12661,7 @@
    "rough",
    "dark"
   ],
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "motivo": [
    "abstract"
   ],
@@ -14881,7 +14854,6 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/3",
   "estilo": [
-   "matissiano",
    "laskeriano"
   ],
   "corriente": []
@@ -16830,9 +16802,7 @@
    "rough",
    "muted"
   ],
-  "estilo": [
-   "gustoniano"
-  ],
+  "estilo": [],
   "motivo": [
    "abstract"
   ],
@@ -16952,9 +16922,7 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [
-   "picassiano"
-  ],
+  "estilo": [],
   "motivo": [
    "abstract"
   ],
@@ -19366,9 +19334,7 @@
   "tecnica_fr": "technique mixte",
   "imagen": "original",
   "medidas": "tríptico, 20 × 20 × 5 cm c/u",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": [
    "cartoonesque"
   ]
@@ -19977,9 +19943,7 @@
   "cualidad": [
    "smooth"
   ],
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": []
  },
  {
@@ -20978,9 +20942,7 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "36 × 46 cm",
   "imagen": "rescatada",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": []
  },
  {
@@ -21024,9 +20986,7 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "35 × 27 cm",
   "imagen": "rescatada",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": []
  },
  {
@@ -21209,9 +21169,7 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "50 × 100 cm",
   "imagen": "rescatada",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": []
  },
  {
@@ -21490,9 +21448,7 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": []
  },
  {
@@ -21628,9 +21584,7 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": [
    "cartoonesque"
   ]
@@ -21861,9 +21815,7 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": []
  },
  {

@@ -5012,7 +5012,7 @@
   "serie": "GIFs 600x600px",
   "carpeta": "obra/250509_Happysad",
   "imagenes": [
-   "01.jpg"
+   "01.gif"
   ],
   "ano": [
    "2025"
@@ -5038,14 +5038,15 @@
    "animado"
   ],
   "destino": [
-   "publicado"
+   "publicado",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "GIF",
   "tecnica_en": "GIF",
   "tecnica_fr": "GIF",
-  "medidas": "600 × 600 px",
-  "imagen": "provisional",
+  "medidas": "600 × 600 px, 3 s",
+  "imagen": "rescatada",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1EPn3h2UWoSEbhnC1qwcQVMyYopJLW9Nab/2",
   "corriente": []
@@ -5056,7 +5057,7 @@
   "serie": "GIFs 600x600px",
   "carpeta": "obra/250508_LaClaveDelExito",
   "imagenes": [
-   "01.jpg"
+   "01.gif"
   ],
   "ano": [
    "2025"
@@ -5081,14 +5082,15 @@
   ],
   "destino": [
    "publicado",
-   "vendido"
+   "vendido",
+   "rescatado"
   ],
   "rescate": "2026",
   "tecnica": "GIF",
   "tecnica_en": "GIF",
   "tecnica_fr": "GIF",
-  "medidas": "600 × 600 px",
-  "imagen": "provisional",
+  "medidas": "600 × 600 px, 2 s",
+  "imagen": "rescatada",
   "edicion": "20",
   "link": "https://objkt.com/tokens/KT1EPn3h2UWoSEbhnC1qwcQVMyYopJLW9Nab/1",
   "corriente": []

@@ -16,8 +16,7 @@
    "red"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "motivo": [
@@ -108,8 +107,7 @@
    "pink"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "motivo": [
@@ -336,8 +334,7 @@
    "magenta"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "motivo": [
@@ -383,8 +380,7 @@
    "cyan"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "motivo": [
@@ -430,8 +426,7 @@
    "red"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "motivo": [
@@ -519,8 +514,7 @@
    "red"
   ],
   "cualidad": [
-   "matte",
-   "rough"
+   "matte"
   ],
   "animo": [],
   "motivo": [
@@ -1137,8 +1131,7 @@
   ],
   "cualidad": [
    "muted",
-   "matte",
-   "rough"
+   "matte"
   ],
   "estilo": [
    "davidiano"
@@ -1633,8 +1626,7 @@
    "magenta"
   ],
   "cualidad": [
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [],
   "animo": [
@@ -1863,8 +1855,7 @@
    "blush"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "animo": [
@@ -1958,8 +1949,7 @@
    "orange"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "motivo": [
    "still life",
@@ -3410,8 +3400,7 @@
    "magenta"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "animo": [
    "nervous"
@@ -3779,8 +3768,7 @@
    "gray"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "estilo": [],
   "animo": [
@@ -4065,8 +4053,7 @@
    "white"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "estilo": [],
   "motivo": [
@@ -4265,9 +4252,7 @@
    "orange",
    "blue"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [],
   "motivo": [
    "figure"
@@ -4602,9 +4587,7 @@
    "magenta",
    "pink"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [],
   "motivo": [
    "portrait"
@@ -5140,9 +5123,7 @@
    "red",
    "orange"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "motivo": [
    "abstract"
   ],
@@ -5182,8 +5163,7 @@
   ],
   "cualidad": [
    "bright",
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [],
   "animo": [
@@ -5327,8 +5307,7 @@
    "blush"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "estilo": [
    "davidiano"
@@ -5376,8 +5355,7 @@
   ],
   "cualidad": [
    "muted",
-   "matte",
-   "rough"
+   "matte"
   ],
   "estilo": [
    "davidiano"
@@ -5425,8 +5403,7 @@
   ],
   "cualidad": [
    "pale",
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [],
   "animo": [
@@ -5699,8 +5676,7 @@
   ],
   "cualidad": [
    "pale",
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [],
   "animo": [],
@@ -6330,8 +6306,7 @@
   ],
   "cualidad": [
    "dark",
-   "matte",
-   "rough"
+   "matte"
   ],
   "motivo": [
    "landscape"
@@ -6417,9 +6392,7 @@
    "green",
    "orange"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [
    "gustoniano"
   ],
@@ -6465,8 +6438,7 @@
    "blue"
   ],
   "cualidad": [
-   "dark",
-   "rough"
+   "dark"
   ],
   "estilo": [],
   "animo": [],
@@ -6612,8 +6584,7 @@
   ],
   "cualidad": [
    "muted",
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [],
   "motivo": [
@@ -6796,9 +6767,7 @@
    "orange",
    "blush"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [
    "davidiano"
   ],
@@ -7071,8 +7040,7 @@
   ],
   "cualidad": [
    "muted",
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [],
   "motivo": [
@@ -7120,8 +7088,7 @@
    "gray"
   ],
   "cualidad": [
-   "dark",
-   "rough"
+   "dark"
   ],
   "estilo": [],
   "motivo": [
@@ -7269,8 +7236,7 @@
    "blue"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "motivo": [
@@ -7591,9 +7557,7 @@
    "lemon-lime",
    "cyan"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [
    "davidiano"
   ],
@@ -8985,8 +8949,7 @@
    "red"
   ],
   "cualidad": [
-   "pale",
-   "rough"
+   "pale"
   ],
   "estilo": [],
   "animo": [
@@ -9075,8 +9038,7 @@
    "red"
   ],
   "cualidad": [
-   "pale",
-   "rough"
+   "pale"
   ],
   "estilo": [],
   "animo": [
@@ -9564,9 +9526,7 @@
    "orange",
    "blue"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [],
   "motivo": [
    "portrait"
@@ -9956,9 +9916,7 @@
    "orange",
    "blush"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [
    "gustoniano",
    "davidiano"
@@ -10872,9 +10830,7 @@
    "green",
    "orange"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [],
   "motivo": [
    "still life"
@@ -11145,8 +11101,7 @@
    "red"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "motivo": [
@@ -11687,9 +11642,7 @@
    "blush",
    "cyan"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [
    "dekooniano"
   ],
@@ -11784,8 +11737,7 @@
   ],
   "cualidad": [
    "pale",
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [
    "dekooniano"
@@ -12972,9 +12924,7 @@
    "orange",
    "pink"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [],
   "motivo": [
    "abstract"
@@ -13055,8 +13005,7 @@
    "yellow"
   ],
   "cualidad": [
-   "matte",
-   "rough"
+   "matte"
   ],
   "estilo": [],
   "motivo": [
@@ -13229,8 +13178,7 @@
    "blue"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [
    "laskeriano"
@@ -13902,8 +13850,7 @@
    "pink"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "motivo": [
@@ -14401,8 +14348,7 @@
    "white"
   ],
   "cualidad": [
-   "pale",
-   "rough"
+   "pale"
   ],
   "estilo": [],
   "animo": [
@@ -15151,8 +15097,7 @@
    "black"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "estilo": [],
   "motivo": [
@@ -15285,9 +15230,7 @@
    "orange",
    "blush"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [
    "dekooniano"
   ],
@@ -15467,8 +15410,7 @@
    "cyan"
   ],
   "cualidad": [
-   "matte",
-   "rough"
+   "matte"
   ],
   "estilo": [
    "dekooniano"
@@ -15557,9 +15499,7 @@
    "orange",
    "blush"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [
    "dekooniano"
   ],
@@ -15648,8 +15588,7 @@
    "orange"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "animo": [],
   "motivo": [
@@ -15875,8 +15814,7 @@
    "orange"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "estilo": [
    "laskeriano"
@@ -16282,8 +16220,7 @@
    "black"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "estilo": [
    "dekooniano"
@@ -16328,8 +16265,7 @@
    "black"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "estilo": [
    "dekooniano"
@@ -16420,8 +16356,7 @@
    "black"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "estilo": [
    "dekooniano"
@@ -16467,8 +16402,7 @@
   ],
   "cualidad": [
    "muted",
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [
    "dekooniano"
@@ -16590,9 +16524,7 @@
   "ano": [
    "2021"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [
    "laskeriano"
   ],
@@ -16672,8 +16604,7 @@
   ],
   "cualidad": [
    "muted",
-   "matte",
-   "rough"
+   "matte"
   ],
   "estilo": [
    "laskeriano"
@@ -16725,8 +16656,7 @@
   ],
   "cualidad": [
    "muted",
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [
    "laskeriano"
@@ -16898,8 +16828,7 @@
   ],
   "cualidad": [
    "muted",
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [
    "laskeriano"
@@ -16939,8 +16868,7 @@
    "black"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "estilo": [
    "laskeriano"
@@ -16983,8 +16911,7 @@
   ],
   "cualidad": [
    "muted",
-   "glossy",
-   "rough"
+   "glossy"
   ],
   "estilo": [
    "laskeriano"
@@ -17023,8 +16950,7 @@
    "blue"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "motivo": [
@@ -17344,8 +17270,7 @@
    "black"
   ],
   "cualidad": [
-   "dark",
-   "rough"
+   "dark"
   ],
   "estilo": [],
   "motivo": [
@@ -17647,9 +17572,7 @@
    "orange",
    "yellow"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [
    "gustoniano"
   ],
@@ -17733,8 +17656,7 @@
    "blush"
   ],
   "cualidad": [
-   "matte",
-   "rough"
+   "matte"
   ],
   "estilo": [],
   "motivo": [
@@ -17774,9 +17696,7 @@
    "orange",
    "lemon-lime"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "animo": [],
   "motivo": [
    "still life",
@@ -17858,8 +17778,7 @@
    "yellow"
   ],
   "cualidad": [
-   "matte",
-   "rough"
+   "matte"
   ],
   "estilo": [],
   "motivo": [
@@ -17897,9 +17816,7 @@
    "cyan",
    "blue"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "estilo": [],
   "motivo": [
    "still life"
@@ -17970,8 +17887,7 @@
  },
  {
   "cualidad": [
-   "matte",
-   "rough"
+   "matte"
   ],
   "motivo": [
    "architecture"
@@ -18028,8 +17944,7 @@
   ],
   "cualidad": [
    "muted",
-   "matte",
-   "rough"
+   "matte"
   ],
   "animo": [
    "nostalgic"
@@ -18145,9 +18060,7 @@
   ]
  },
  {
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "motivo": [
    "architecture"
   ],
@@ -18203,8 +18116,7 @@
   ],
   "cualidad": [
    "muted",
-   "matte",
-   "rough"
+   "matte"
   ],
   "animo": [
    "calm",
@@ -18254,8 +18166,7 @@
   ],
   "cualidad": [
    "muted",
-   "matte",
-   "rough"
+   "matte"
   ],
   "estilo": [],
   "motivo": [
@@ -18287,8 +18198,7 @@
  {
   "cualidad": [
    "muted",
-   "matte",
-   "rough"
+   "matte"
   ],
   "motivo": [
    "architecture"
@@ -20586,8 +20496,7 @@
    "bored"
   ],
   "cualidad": [
-   "bright",
-   "rough"
+   "bright"
   ],
   "estilo": [],
   "corriente": []
@@ -20953,8 +20862,7 @@
    "white"
   ],
   "cualidad": [
-   "muted",
-   "rough"
+   "muted"
   ],
   "animo": [
    "nervous"
@@ -21301,8 +21209,7 @@
    "gray"
   ],
   "cualidad": [
-   "dark",
-   "rough"
+   "dark"
   ],
   "animo": [
    "calm"
@@ -21713,8 +21620,7 @@
    "blue"
   ],
   "cualidad": [
-   "dark",
-   "rough"
+   "dark"
   ],
   "motivo": [
    "landscape"
@@ -22090,9 +21996,7 @@
    "yellow",
    "orange"
   ],
-  "cualidad": [
-   "rough"
-  ],
+  "cualidad": [],
   "motivo": [
    "landscape"
   ],
@@ -22339,8 +22243,7 @@
   ],
   "cualidad": [
    "dark",
-   "matte",
-   "rough"
+   "matte"
   ],
   "motivo": [
    "figure"

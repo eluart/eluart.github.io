@@ -2235,7 +2235,9 @@
    "glossy",
    "pixelated"
   ],
-  "estilo": [],
+  "estilo": [
+   "lichtensteiniano"
+  ],
   "motivo": [
    "interior",
    "still life"

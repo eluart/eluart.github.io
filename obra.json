@@ -9528,15 +9528,16 @@
   ],
   "procedimiento": [
    "pintado",
-   "animado"
+   "animado",
+   "recortado o pegado"
   ],
   "destino": [
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, collage digital y pintura digital animados",
+  "tecnica_en": "GIF, animated digital painting and collage",
+  "tecnica_fr": "GIF, collage et peinture numériques animés",
   "medidas": "1100 × 1000 px",
   "imagen": "original",
   "corriente": [

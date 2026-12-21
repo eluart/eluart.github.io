@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eluart</title>
-<link rel="stylesheet" href="noestilo.css?v=10">
+<link rel="stylesheet" href="noestilo.css?v=11">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -180,7 +180,9 @@ function escribirDireccion() {
   history.replaceState(null, '', t.length ? '?' + t.join('+') : location.pathname);
 }
 
-const VISTOS = ['color', 'formato']; // lo que se ve: en la columna lateral, sin nombre
+const VISTOS = ['color', 'formato', 'animo']; // lo que se ve: en la columna lateral, sin nombre
+// Ánimo como emoticón de texto (21/12/2026): hecho de teclado, igual en todo aparato; nada de emojis del sistema.
+const CARAS = { happy: ':)', sad: ':(', calm: '-_-', nervous: 'o_O', bored: '._.', nostalgic: ":')" };
 function dibujar() {
   document.documentElement.lang = lang;
   document.getElementById('reformat').textContent = TEXTOS[lang].firma;
@@ -207,6 +209,7 @@ function dibujar() {
       });
       const m = document.createElement('span'); m.className = 'muestra ' + k + ' ' + x[0];
       if (k === 'color') m.style.background = FONDOS[x[0]];
+      if (k === 'animo') m.textContent = CARAS[x[0]];
       l.append(r, m); grupo.appendChild(l);
     }
     pal.appendChild(grupo);

@@ -56,3 +56,13 @@ body.oscuro a:hover { color: #ff0000; }
 #paleta .muestra.panoramic { width: 1.6em; height: .45em; }
 #paleta .muestra.irregular { width: .9em; height: .9em; border-radius: 0 .6em 0 .25em; vertical-align: -.15em; }
 #paleta .muestra.animo { width: auto; height: auto; border: none; font-family: monospace; font-size: .9em; vertical-align: 0; }
+/* cualidad (21/12/2026): muestras en gris, para no competir con el color */
+#paleta .muestra.bright { background: linear-gradient(90deg, #000 50%, #fff 50%); }
+#paleta .muestra.pale { background: #e4e4e4; }
+#paleta .muestra.muted { background: #9a9a9a; }
+#paleta .muestra.dark { background: #111; }
+#paleta .muestra.glossy { background: linear-gradient(135deg, #fff 0 28%, #666 34%, #222); }
+#paleta .muestra.matte { background: #5a5a5a; }
+#paleta .muestra.smooth { background: linear-gradient(#f2f2f2, #333); }
+#paleta .muestra.rough { background: radial-gradient(#000 .7px, #ddd 1.2px) 0 0 / 3px 3px; }
+#paleta .muestra.pixelated { background: conic-gradient(#000 25%, #fff 0 50%, #000 0 75%, #fff 0) 0 0 / 5px 5px; }

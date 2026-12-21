@@ -933,7 +933,8 @@
   "cualidad": [
    "dark",
    "matte",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [
    "magrittiano",
@@ -1178,7 +1179,8 @@
   ],
   "cualidad": [
    "dark",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [
    "magrittiano"
@@ -1583,7 +1585,8 @@
   "cualidad": [
    "muted",
    "glossy",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -1628,7 +1631,8 @@
    "magenta"
   ],
   "cualidad": [
-   "glossy"
+   "glossy",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -1672,7 +1676,8 @@
   ],
   "cualidad": [
    "bright",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -1812,7 +1817,8 @@
   "cualidad": [
    "bright",
    "glossy",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -1901,7 +1907,8 @@
   ],
   "cualidad": [
    "matte",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -1953,7 +1960,8 @@
   ],
   "cualidad": [
    "bright",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "motivo": [
    "still life",
@@ -2137,7 +2145,8 @@
    "red"
   ],
   "cualidad": [
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -2232,7 +2241,8 @@
   ],
   "cualidad": [
    "muted",
-   "glossy"
+   "glossy",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -2691,7 +2701,8 @@
    "black"
   ],
   "cualidad": [
-   "dark"
+   "dark",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -2932,7 +2943,8 @@
   ],
   "cualidad": [
    "glossy",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -2980,7 +2992,8 @@
    "red"
   ],
   "cualidad": [
-   "dark"
+   "dark",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -3534,7 +3547,9 @@
   "color": [
    "orange"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "figure"
@@ -3721,7 +3736,9 @@
    "white",
    "gray"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "still life"
@@ -3768,7 +3785,8 @@
   ],
   "cualidad": [
    "muted",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -3909,7 +3927,8 @@
    "yellow"
   ],
   "cualidad": [
-   "glossy"
+   "glossy",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -4005,7 +4024,8 @@
   "cualidad": [
    "dark",
    "glossy",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -4054,7 +4074,8 @@
   ],
   "cualidad": [
    "muted",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -4102,7 +4123,8 @@
    "blue"
   ],
   "cualidad": [
-   "dark"
+   "dark",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -4153,7 +4175,8 @@
   "cualidad": [
    "muted",
    "glossy",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -4347,7 +4370,8 @@
   ],
   "cualidad": [
    "matte",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "motivo": [
    "architecture"
@@ -4393,7 +4417,8 @@
    "red"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -4487,7 +4512,9 @@
    "lemon-lime",
    "green"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "portrait"
@@ -4535,7 +4562,8 @@
    "cyan"
   ],
   "cualidad": [
-   "matte"
+   "matte",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -4632,7 +4660,9 @@
    "white",
    "gray"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "figure"
@@ -4680,7 +4710,9 @@
    "cyan",
    "green"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "portrait"
@@ -4729,7 +4761,9 @@
    "magenta",
    "pink"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "portrait"
@@ -4825,7 +4859,9 @@
   "color": [
    "magenta"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "portrait"
@@ -4876,7 +4912,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -4924,7 +4961,8 @@
    "blue"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -5158,7 +5196,8 @@
   "cualidad": [
    "bright",
    "glossy",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -5397,7 +5436,8 @@
   "cualidad": [
    "pale",
    "glossy",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -5717,7 +5757,8 @@
   ],
   "cualidad": [
    "pale",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [
    "calm",
@@ -6010,7 +6051,8 @@
   "cualidad": [
    "dark",
    "matte",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -6058,7 +6100,8 @@
    "orange"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -7727,7 +7770,8 @@
    "red"
   ],
   "cualidad": [
-   "dark"
+   "dark",
+   "pixelated"
   ],
   "motivo": [
    "abstract"
@@ -7763,7 +7807,8 @@
   ],
   "cualidad": [
    "dark",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -7811,7 +7856,8 @@
   ],
   "cualidad": [
    "dark",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -7857,7 +7903,8 @@
    "cyan"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -7901,7 +7948,8 @@
    "red"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -7947,7 +7995,8 @@
    "magenta"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -8083,7 +8132,8 @@
    "cyan"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -8129,7 +8179,8 @@
   ],
   "cualidad": [
    "dark",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -8166,7 +8217,9 @@
   "ano": [
    "2025"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "animo": [
    "nervous"
@@ -8224,7 +8277,8 @@
   ],
   "cualidad": [
    "dark",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [
    "picassiano"
@@ -8319,7 +8373,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -8642,7 +8697,8 @@
   ],
   "cualidad": [
    "muted",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [],
@@ -8685,7 +8741,8 @@
    "green"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -8732,7 +8789,9 @@
    "cyan",
    "green"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "animo": [
    "nervous"
@@ -8778,7 +8837,8 @@
    "green"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "animo": [
@@ -8869,7 +8929,8 @@
    "orange"
   ],
   "cualidad": [
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -9144,7 +9205,9 @@
    "green",
    "blue"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "abstract"
@@ -9716,7 +9779,8 @@
   ],
   "cualidad": [
    "pale",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -10396,7 +10460,8 @@
   "cualidad": [
    "bright",
    "glossy",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [],
   "motivo": [
@@ -11128,7 +11193,8 @@
    "red"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -11351,7 +11417,9 @@
   "color": [
    "green"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "abstract"
@@ -11394,7 +11462,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -11438,7 +11507,9 @@
    "red",
    "orange"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "figure"
@@ -11529,7 +11600,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -11857,7 +11929,8 @@
    "green"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -11901,7 +11974,8 @@
    "yellow"
   ],
   "cualidad": [
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [
    "davidiano"
@@ -11991,7 +12065,8 @@
    "red"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -13249,7 +13324,8 @@
   ],
   "cualidad": [
    "bright",
-   "glossy"
+   "glossy",
+   "pixelated"
   ],
   "estilo": [
    "laskeriano"
@@ -13463,7 +13539,8 @@
   ],
   "cualidad": [
    "muted",
-   "glossy"
+   "glossy",
+   "pixelated"
   ],
   "animo": [],
   "motivo": [
@@ -13492,7 +13569,8 @@
  },
  {
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -13606,7 +13684,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -13651,7 +13730,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -13785,7 +13865,8 @@
    "cyan"
   ],
   "cualidad": [
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [],
   "motivo": [
@@ -13830,7 +13911,8 @@
    "blue"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -13877,7 +13959,8 @@
    "pink"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -14014,7 +14097,8 @@
   ],
   "cualidad": [
    "muted",
-   "matte"
+   "matte",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -14107,7 +14191,8 @@
    "orange"
   ],
   "cualidad": [
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -14196,7 +14281,8 @@
   ],
   "cualidad": [
    "bright",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -14243,7 +14329,8 @@
   "cualidad": [
    "bright",
    "glossy",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -14291,7 +14378,8 @@
    "cyan"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "motivo": [
    "landscape"
@@ -14610,7 +14698,8 @@
   ],
   "cualidad": [
    "bright",
-   "glossy"
+   "glossy",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -14658,7 +14747,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [],
   "motivo": [
@@ -14705,7 +14795,8 @@
    "blue"
   ],
   "cualidad": [
-   "dark"
+   "dark",
+   "pixelated"
   ],
   "animo": [],
   "motivo": [
@@ -14748,7 +14839,8 @@
    "green"
   ],
   "cualidad": [
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -14796,7 +14888,8 @@
   ],
   "cualidad": [
    "dark",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [],
   "motivo": [
@@ -14840,7 +14933,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [],
   "motivo": [
@@ -14932,7 +15026,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -14983,7 +15078,8 @@
   "cualidad": [
    "dark",
    "matte",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -15034,7 +15130,8 @@
   ],
   "cualidad": [
    "glossy",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [],
   "motivo": [
@@ -15171,7 +15268,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [
@@ -15262,7 +15360,9 @@
    "orange",
    "blush"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [
    "dekooniano"
   ],
@@ -15306,7 +15406,9 @@
    "magenta",
    "pink"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [],
   "motivo": [
    "abstract"
@@ -15656,7 +15758,8 @@
   "cualidad": [
    "muted",
    "glossy",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [
    "laskeriano"
@@ -15757,7 +15860,9 @@
   "color": [
    "red"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "pixelated"
+  ],
   "estilo": [
    "laskeriano"
   ],
@@ -15805,7 +15910,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "estilo": [
    "laskeriano"
@@ -16262,7 +16368,8 @@
   ],
   "cualidad": [
    "muted",
-   "rough"
+   "rough",
+   "pixelated"
   ],
   "estilo": [
    "dekooniano"
@@ -16307,7 +16414,8 @@
    "black"
   ],
   "cualidad": [
-   "muted"
+   "muted",
+   "pixelated"
   ],
   "estilo": [
    "dekooniano"
@@ -17354,7 +17462,8 @@
   "cualidad": [
    "pale",
    "matte",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [
    "calm"
@@ -17399,7 +17508,8 @@
   ],
   "cualidad": [
    "bright",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "animo": [],
   "formato": [
@@ -18027,7 +18137,8 @@
   "cualidad": [
    "pale",
    "glossy",
-   "smooth"
+   "smooth",
+   "pixelated"
   ],
   "motivo": [
    "portrait"
@@ -22221,7 +22332,8 @@
    "yellow"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "pixelated"
   ],
   "estilo": [],
   "motivo": [

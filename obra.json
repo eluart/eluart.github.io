@@ -199,8 +199,7 @@
   ],
   "cualidad": [
    "bright",
-   "smooth",
-   "glossy"
+   "smooth"
   ],
   "estilo": [],
   "motivo": [
@@ -2083,8 +2082,7 @@
    "green"
   ],
   "cualidad": [
-   "bright",
-   "glossy"
+   "bright"
   ],
   "motivo": [
    "landscape",
@@ -2725,9 +2723,7 @@
   "color": [
    "green"
   ],
-  "cualidad": [
-   "glossy"
-  ],
+  "cualidad": [],
   "estilo": [],
   "motivo": [
    "landscape"
@@ -3482,9 +3478,7 @@
   "color": [
    "blue"
   ],
-  "cualidad": [
-   "glossy"
-  ],
+  "cualidad": [],
   "estilo": [],
   "motivo": [
    "interior"
@@ -5065,9 +5059,7 @@
   "color": [
    "blush"
   ],
-  "cualidad": [
-   "glossy"
-  ],
+  "cualidad": [],
   "estilo": [],
   "animo": [],
   "motivo": [
@@ -9486,8 +9478,7 @@
    "yellow"
   ],
   "cualidad": [
-   "bright",
-   "glossy"
+   "bright"
   ],
   "estilo": [],
   "motivo": [
@@ -10104,8 +10095,7 @@
    "orange"
   ],
   "cualidad": [
-   "smooth",
-   "glossy"
+   "smooth"
   ],
   "estilo": [],
   "motivo": [
@@ -10556,8 +10546,7 @@
   ],
   "cualidad": [
    "dark",
-   "smooth",
-   "glossy"
+   "smooth"
   ],
   "estilo": [],
   "motivo": [
@@ -10603,8 +10592,7 @@
   ],
   "cualidad": [
    "dark",
-   "smooth",
-   "glossy"
+   "smooth"
   ],
   "estilo": [],
   "motivo": [
@@ -11009,8 +10997,7 @@
    "square"
   ],
   "cualidad": [
-   "smooth",
-   "glossy"
+   "smooth"
   ],
   "id": "240226b",
   "titulo": "Terminator",
@@ -11197,8 +11184,7 @@
   ],
   "cualidad": [
    "bright",
-   "rough",
-   "glossy"
+   "rough"
   ],
   "estilo": [],
   "motivo": [
@@ -13433,8 +13419,7 @@
    "white"
   ],
   "cualidad": [
-   "muted",
-   "glossy"
+   "muted"
   ],
   "animo": [],
   "motivo": [
@@ -13576,8 +13561,7 @@
   ],
   "cualidad": [
    "bright",
-   "pixelated",
-   "glossy"
+   "pixelated"
   ],
   "animo": [
    "nervous"
@@ -16163,8 +16147,7 @@
    "white"
   ],
   "cualidad": [
-   "muted",
-   "glossy"
+   "muted"
   ],
   "estilo": [
    "dekooniano"

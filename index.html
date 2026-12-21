@@ -38,9 +38,10 @@ const CATEGORIAS = [
     ['muted','apagado','muted','sourd'], ['glossy','brillante','glossy','brillant'], ['matte','mate','matte','mat'],
     ['rough','áspero','rough','rugueux'], ['smooth','liso','smooth','lisse'], ['pixelated','pixeleado','pixelated','pixélisé'] ] },
   { k: 'animo', n: { es: 'ánimo', en: 'mood', fr: 'humeur' }, v: [
-    ['happy','feliz','happy','heureux'], ['sad','triste','sad','triste'], ['calm','tranquilo','calm','calme'],
-    ['nervous','nervioso','nervous','nerveux'], ['bored','aburrido','bored','ennuyé'],
-    ['nostalgic','nostálgico','nostalgic','nostalgique'] ] },
+    // En espectro, de lo luminoso a lo oscuro (21/12/2026): :) -_- :') ._. :( o_O
+    ['happy','feliz','happy','heureux'], ['calm','tranquilo','calm','calme'],
+    ['nostalgic','nostálgico','nostalgic','nostalgique'], ['bored','aburrido','bored','ennuyé'],
+    ['sad','triste','sad','triste'], ['nervous','nervioso','nervous','nerveux'] ] },
   { k: 'motivo', n: { es: 'motivo', en: 'motif', fr: 'motif' }, v: [
     ['landscape','paisaje','landscape','paysage'], ['panorama','panorama','panorama','panorama'],
     ['figure','figura','figure','figure'], ['portrait','retrato','portrait','portrait'],
@@ -438,7 +439,7 @@ function mostrarObras() {
 leerDireccion();
 dibujar();
 // Orden de los valores: del más común al más raro (cuántas obras tiene cada uno). Color y año guardan su orden propio.
-const ORDEN_FIJO = ['color', 'exposicion']; // año va de más a menos obras; color en espectro desde la paleta lateral (20/12/2026)
+const ORDEN_FIJO = ['color', 'exposicion', 'animo']; // año va de más a menos obras; color en espectro desde la paleta lateral (20/12/2026)
 function ordenarPorObras() {
   for (const c of CATEGORIAS) {
     if (ORDEN_FIJO.includes(c.k)) continue;

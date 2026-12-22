@@ -67,3 +67,6 @@ body.oscuro a:hover { color: #ff0000; }
 #paleta .muestra.smooth { background: linear-gradient(#f2f2f2, #333); }
 #paleta .muestra.rough { background: radial-gradient(#000 .7px, #ddd 1.2px) 0 0 / 3px 3px; }
 #paleta .muestra.pixelated { background: conic-gradient(#000 25%, #fff 0 50%, #000 0 75%, #fff 0) 0 0 / 5px 5px; }
+/* motivo (21/12/2026): íconos pixel art web-safe */
+#paleta .muestra.motivo { border: none; width: auto; height: auto; vertical-align: -.25em; }
+#paleta .muestra.motivo svg { display: inline-block; vertical-align: middle; image-rendering: pixelated; }

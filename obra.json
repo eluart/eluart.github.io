@@ -18563,11 +18563,15 @@
    "horizontal"
   ],
   "destino": [
-   "desconocido"
+   "desconocido",
+   "exhibido"
   ],
   "imagen": "original",
   "medidas": "103,5 × 177 cm",
-  "corriente": []
+  "corriente": [],
+  "exhibicion": [
+   "Habitat-art, 2017"
+  ]
  },
  {
   "id": "100415",

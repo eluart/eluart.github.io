@@ -522,7 +522,6 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Q113yqFpJWQUgvowuvdXHy7p9MvuDzDPY/0",
   "corriente": [
-   "minimized",
    "formalized"
   ]
  },
@@ -615,7 +614,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/18",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "260308",
@@ -987,7 +988,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/14",
-  "corriente": []
+  "corriente": [
+   "cartoonized"
+  ]
  },
  {
   "id": "260113",
@@ -1037,7 +1040,9 @@
    "magrittiano",
    "gustoniano"
   ],
-  "corriente": []
+  "corriente": [
+   "cartoonized"
+  ]
  },
  {
   "id": "260111b",
@@ -1082,7 +1087,9 @@
   "medidas": "2000 × 2000 px",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/11",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "260111",
@@ -1131,7 +1138,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/12",
-  "corriente": []
+  "corriente": [
+   "cartoonized"
+  ]
  },
  {
   "id": "260110c",
@@ -1221,7 +1230,9 @@
   "imagen": "original",
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/9",
-  "corriente": []
+  "corriente": [
+   "cartoonized"
+  ]
  },
  {
   "id": "260110a",
@@ -1310,7 +1321,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/6",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "260105",
@@ -1354,7 +1367,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/7",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "260104",
@@ -1398,7 +1413,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/5",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "251229",
@@ -1940,7 +1957,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/14347",
   "corriente": [
-   "cartoonized"
+   "cartoonized",
+   "expressionized"
   ]
  },
  {
@@ -1986,7 +2004,9 @@
   "medidas": "2000 × 2000 px",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1KT7W5x6Fi8YzkgvjAU1kJF8PwWcQJVH9s/3",
-  "corriente": []
+  "corriente": [
+   "cartoonized"
+  ]
  },
  {
   "serie": "Exteriores",
@@ -2175,7 +2195,8 @@
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/9",
   "corriente": [
-   "barroquized"
+   "barroquized",
+   "cartoonized"
   ]
  },
  {
@@ -2268,9 +2289,8 @@
   "edicion": "5",
   "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/5",
   "corriente": [
-   "popized",
-   "opticized",
-   "formalized"
+   "formalized",
+   "popized"
   ]
  },
  {
@@ -2317,6 +2337,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/4",
   "corriente": [
+   "cartoonized",
    "popized"
   ]
  },
@@ -2636,7 +2657,9 @@
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/6",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "serie": "Las Bellas Artes",
@@ -3710,7 +3733,9 @@
   "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1UGcSGsKhPRQK2zVxFsQUDHz8WNpqVWB4Z/1",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250604",
@@ -3759,7 +3784,9 @@
   "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1UGcSGsKhPRQK2zVxFsQUDHz8WNpqVWB4Z/4",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250531",
@@ -4427,7 +4454,8 @@
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/10",
   "corriente": [
-   "glitcheado"
+   "glitcheado",
+   "opticized"
   ]
  },
  {
@@ -4973,7 +5001,6 @@
   "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/4",
   "sonido": true,
   "corriente": [
-   "cartoonized",
    "glitcheado"
   ]
  },
@@ -5492,7 +5519,9 @@
   "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/4",
   "edicion": "1",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250427c",
@@ -5535,7 +5564,9 @@
   "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/3",
   "edicion": "abierta",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250427b",
@@ -5578,7 +5609,9 @@
   "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/2",
   "edicion": "abierta",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250427a",
@@ -5622,7 +5655,9 @@
   "link": "https://objkt.com/tokens/KT1JSWAm8qUT4wwVez4CfunhvH2uD8AXz5WS/1",
   "edicion": "abierta",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250424",
@@ -5753,8 +5788,8 @@
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/11",
   "estilo": [],
   "corriente": [
-   "minimized",
-   "formalized"
+   "formalized",
+   "minimized"
   ]
  },
  {
@@ -5895,7 +5930,8 @@
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/8",
   "estilo": [],
   "corriente": [
-   "formalized"
+   "formalized",
+   "opticized"
   ]
  },
  {
@@ -6132,7 +6168,9 @@
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/3",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "cartoonized"
+  ]
  },
  {
   "id": "250419b02",
@@ -6635,8 +6673,8 @@
    "«Ruido Influencia», Galería Espacio Libre, CDMX, 2025"
   ],
   "corriente": [
-   "popized",
-   "opticized"
+   "opticized",
+   "popized"
   ]
  },
  {
@@ -7203,7 +7241,8 @@
   "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/3",
   "sonido": true,
   "corriente": [
-   "formalized"
+   "formalized",
+   "minimized"
   ]
  },
  {
@@ -7616,7 +7655,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/4",
   "sonido": true,
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250222g",
@@ -7707,7 +7748,9 @@
   "tecnica_fr": "peinture numérique",
   "medidas": "2000 × 2000 px",
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/11",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250222e",
@@ -7802,7 +7845,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/12",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250220f",
@@ -8233,7 +8278,9 @@
   "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1DGDKJAjqR6e32RKzVNzaEVnVnCTZJ1Bvh/2",
-  "corriente": []
+  "corriente": [
+   "cartoonized"
+  ]
  },
  {
   "serie": "Fast and Cheap",
@@ -8323,7 +8370,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/9",
   "corriente": [
-   "glitcheado"
+   "glitcheado",
+   "opticized"
   ]
  },
  {
@@ -8372,7 +8420,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/8",
-  "corriente": []
+  "corriente": [
+   "opticized"
+  ]
  },
  {
   "id": "250206",
@@ -8465,7 +8515,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/6",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250204c",
@@ -8557,7 +8609,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/2",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "250204a",
@@ -8834,7 +8888,8 @@
   "medidas": "2000 × 2000 px",
   "imagen": "original",
   "corriente": [
-   "glitcheado"
+   "glitcheado",
+   "minimized"
   ]
  },
  {
@@ -8924,7 +8979,6 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/4",
   "corriente": [
-   "minimized",
    "formalized"
   ]
  },
@@ -8973,7 +9027,6 @@
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/3",
   "corriente": [
-   "minimized",
    "formalized"
   ]
  },
@@ -9020,7 +9073,6 @@
   "edicion": "5",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/2",
   "corriente": [
-   "minimized",
    "formalized"
   ]
  },
@@ -9068,7 +9120,6 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/1",
   "corriente": [
-   "minimized",
    "formalized"
   ]
  },
@@ -9113,9 +9164,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/7",
-  "corriente": [
-   "minimized"
-  ]
+  "corriente": []
  },
  {
   "id": "250124",
@@ -9432,8 +9481,8 @@
   "medidas": "1200 × 1000 px",
   "imagen": "original",
   "corriente": [
-   "popized",
-   "opticized"
+   "opticized",
+   "popized"
   ]
  },
  {
@@ -9476,8 +9525,8 @@
   "medidas": "1200 × 1000 px",
   "imagen": "original",
   "corriente": [
-   "popized",
-   "opticized"
+   "opticized",
+   "popized"
   ]
  },
  {
@@ -9609,8 +9658,8 @@
   "medidas": "1001 × 904 px",
   "imagen": "original",
   "corriente": [
-   "popized",
-   "opticized"
+   "opticized",
+   "popized"
   ]
  },
  {
@@ -10015,7 +10064,9 @@
   "imagen": "provisional",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/0",
-  "corriente": []
+  "corriente": [
+   "cartoonized"
+  ]
  },
  {
   "id": "240425",
@@ -10105,7 +10156,9 @@
   "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/11",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "240405",
@@ -10151,7 +10204,9 @@
   "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/10",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "240404",
@@ -10601,7 +10656,9 @@
   "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/4",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "240321",
@@ -10692,7 +10749,9 @@
   "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/2",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "240319",
@@ -11406,8 +11465,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/4",
   "corriente": [
-   "popized",
-   "cartoonized"
+   "popized"
   ]
  },
  {
@@ -11497,8 +11555,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/3",
   "corriente": [
-   "popized",
-   "cartoonized"
+   "popized"
   ]
  },
  {
@@ -11592,8 +11649,7 @@
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/0",
   "corriente": [
-   "popized",
-   "cartoonized"
+   "popized"
   ]
  },
  {
@@ -11784,7 +11840,6 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/1",
   "corriente": [
-   "expressionized",
    "cartoonized"
   ]
  },
@@ -11833,9 +11888,7 @@
   "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/10",
-  "corriente": [
-   "cartoonized"
-  ]
+  "corriente": []
  },
  {
   "id": "240128a",
@@ -11879,9 +11932,7 @@
   "imagen": "original",
   "edicion": "5",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/9",
-  "corriente": [
-   "cartoonized"
-  ]
+  "corriente": []
  },
  {
   "id": "240126",
@@ -12020,7 +12071,6 @@
   "link": "https://objkt.com/tokens/KT1CVtAkCcBemC2g4MmwB9DaZ8vVX2PV1gxK/0",
   "serie": "Fait divers",
   "corriente": [
-   "expressionized",
    "cartoonized"
   ]
  },
@@ -12066,9 +12116,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/8",
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "240108d",
@@ -12116,7 +12164,9 @@
   "imagen": "original",
   "edicion": "5",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/3",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "240108c",
@@ -12164,7 +12214,9 @@
   "imagen": "original",
   "edicion": "5",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/2",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "240108b",
@@ -12400,7 +12452,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/6",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "240105a",
@@ -12445,7 +12499,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/7",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "240104",
@@ -12720,9 +12776,7 @@
   "estilo": [
    "sally"
   ],
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "230608a",
@@ -12768,9 +12822,7 @@
   "estilo": [
    "sally"
   ],
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "230010",
@@ -12818,9 +12870,7 @@
   "estilo": [
    "sally"
   ],
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "220902",
@@ -12859,9 +12909,7 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "220901",
@@ -12902,9 +12950,7 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "220830b",
@@ -12944,7 +12990,7 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "corriente": [
-   "expressionized"
+   "minimized"
   ]
  },
  {
@@ -12986,7 +13032,7 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "corriente": [
-   "expressionized"
+   "minimized"
   ]
  },
  {
@@ -13030,7 +13076,9 @@
   "imagen": "original",
   "edicion": "6",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/5",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "220824",
@@ -13070,7 +13118,9 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "220823",
@@ -13115,7 +13165,9 @@
   "imagen": "provisional",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/4",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "220819d",
@@ -13158,7 +13210,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/3",
   "corriente": [
-   "expressionized"
+   "minimized"
   ]
  },
  {
@@ -13246,9 +13298,7 @@
   "imagen": "provisional",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/1",
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "220819a",
@@ -13333,7 +13383,7 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "corriente": [
-   "expressionized"
+   "minimized"
   ]
  },
  {
@@ -13373,7 +13423,7 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "corriente": [
-   "expressionized"
+   "minimized"
   ]
  },
  {
@@ -13552,7 +13602,7 @@
   "link": "https://objkt.com/tokens/hicetnunc/702402",
   "serie": "hic et nunc",
   "corriente": [
-   "opticized"
+   "expressionized"
   ]
  },
  {
@@ -13601,7 +13651,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/hicetnunc/700820",
   "serie": "hic et nunc",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "220308",
@@ -13925,8 +13977,7 @@
   "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/4",
   "serie": "Proof of Work",
   "corriente": [
-   "barroquized",
-   "cartoonized"
+   "barroquized"
   ]
  },
  {
@@ -14106,10 +14157,7 @@
   "edicion": "6",
   "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/3",
   "serie": "Proof of Work",
-  "corriente": [
-   "expressionized",
-   "cartoonized"
-  ]
+  "corriente": []
  },
  {
   "id": "220129b",
@@ -14194,9 +14242,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/14",
   "estilo": [],
-  "corriente": [
-   "cartoonized"
-  ]
+  "corriente": []
  },
  {
   "id": "220114",
@@ -14339,9 +14385,7 @@
   "serie": "Proof of Work",
   "edicion": "6",
   "estilo": [],
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "220006",
@@ -14380,7 +14424,9 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "211229",
@@ -14604,9 +14650,7 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "90 × 117 cm",
   "imagen": "original",
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "211122k",
@@ -14704,7 +14748,6 @@
    "laskeriano"
   ],
   "corriente": [
-   "opticized",
    "popized"
   ]
  },
@@ -15043,9 +15086,7 @@
    "matissiano",
    "laskeriano"
   ],
-  "corriente": [
-   "opticized"
-  ]
+  "corriente": []
  },
  {
   "id": "211122b",
@@ -15276,7 +15317,6 @@
   "edicion": "40",
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/538985",
   "corriente": [
-   "expressionized",
    "glitcheado"
   ]
  },
@@ -15326,7 +15366,6 @@
   "edicion": "500",
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/513478",
   "corriente": [
-   "expressionized",
    "glitcheado"
   ]
  },
@@ -15561,7 +15600,6 @@
   "edicion": "6",
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/513114",
   "corriente": [
-   "expressionized",
    "glitcheado"
   ]
  },
@@ -15610,7 +15648,6 @@
   "edicion": "5",
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/513047",
   "corriente": [
-   "expressionized",
    "glitcheado"
   ]
  },
@@ -15702,7 +15739,7 @@
   "link": "https://objkt.com/tokens/KT1UK2vWRwou6GUwM3uH7HBq5UzcbeA2nzAT/0",
   "estilo": [],
   "corriente": [
-   "expressionized"
+   "cartoonized"
   ]
  },
  {
@@ -15745,7 +15782,9 @@
   "edicion": "10",
   "link": "https://objkt.com/tokens/hicetnunc/460408",
   "serie": "hic et nunc",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "211019",
@@ -15833,7 +15872,9 @@
   "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/448774",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "211016",
@@ -15881,7 +15922,9 @@
   "imagen": "original",
   "edicion": "100",
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/440413",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "210605",
@@ -16569,7 +16612,7 @@
   "link": "https://objkt.com/tokens/hicetnunc/89030",
   "serie": "hic et nunc",
   "corriente": [
-   "cartoonized"
+   "expressionized"
   ]
  },
  {
@@ -16739,7 +16782,9 @@
    "yellow",
    "blue"
   ],
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "210103",
@@ -16781,7 +16826,9 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "60 × 90 cm",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "210102",
@@ -16868,7 +16915,9 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "30 × 40 cm",
   "imagen": "rescatada",
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "201210",
@@ -16954,7 +17003,9 @@
   "tecnica_en": "study, oil on paper",
   "tecnica_fr": "étude, huile sur papier",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "201126b",
@@ -16997,7 +17048,9 @@
   "tecnica_en": "study, oil on paper",
   "tecnica_fr": "étude, huile sur papier",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "201126a",
@@ -17038,7 +17091,9 @@
   "tecnica_en": "study, oil on paper",
   "tecnica_fr": "étude, huile sur papier",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "201116",
@@ -17076,7 +17131,9 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "130 × 100 cm",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "id": "201028",
@@ -17481,7 +17538,9 @@
   "estilo": [],
   "link": "https://rarible.com/ethereum/items/0x60f80121c31a0d46b5279700f9df786054aa5ee5:72648",
   "edicion": "1",
-  "corriente": []
+  "corriente": [
+   "opticized"
+  ]
  },
  {
   "id": "200129",
@@ -17789,9 +17848,7 @@
   "tecnica_en": "acrylic and oil on canvas",
   "tecnica_fr": "acrylique et huile sur toile",
   "imagen": "original",
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "190220",
@@ -17917,9 +17974,7 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "100 × 80 cm",
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "190112",
@@ -17959,7 +18014,9 @@
   "tecnica_en": "oil on canvas, commission",
   "tecnica_fr": "huile sur toile, commande",
   "imagen": "provisional",
-  "corriente": []
+  "corriente": [
+   "expressionized"
+  ]
  },
  {
   "cualidad": [
@@ -18384,7 +18441,9 @@
   ],
   "imagen": "original",
   "medidas": "126 × 200 cm",
-  "corriente": []
+  "corriente": [
+   "opticized"
+  ]
  },
  {
   "id": "090223",
@@ -18519,9 +18578,7 @@
   ],
   "link": "https://www.youtube.com/watch?v=7rJdmAPb8IA",
   "estilo": [],
-  "corriente": [
-   "minimized"
-  ]
+  "corriente": []
  },
  {
   "id": "070808b",
@@ -18568,9 +18625,7 @@
   ],
   "link": "https://www.youtube.com/watch?v=bak9JHrGR28",
   "estilo": [],
-  "corriente": [
-   "minimized"
-  ]
+  "corriente": []
  },
  {
   "id": "070808",
@@ -18616,9 +18671,7 @@
   ],
   "link": "https://www.youtube.com/watch?v=NJwuTSLXDws",
   "estilo": [],
-  "corriente": [
-   "minimized"
-  ]
+  "corriente": []
  },
  {
   "id": "070715h",
@@ -19814,7 +19867,9 @@
   "medidas": "18 × 12 cm",
   "serie": "Standards",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "070705b",
@@ -19943,7 +19998,9 @@
   "imagen": "original",
   "medidas": "40 × 100 cm",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "070213a5",
@@ -21147,9 +21204,7 @@
   "medidas": "100 × 100 cm",
   "imagen": "rescatada",
   "estilo": [],
-  "corriente": [
-   "expressionized"
-  ]
+  "corriente": []
  },
  {
   "id": "060014",
@@ -21230,7 +21285,9 @@
   "medidas": "85 × 60 cm",
   "imagen": "rescatada",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "060012",
@@ -21308,7 +21365,9 @@
   "medidas": "36 × 46 cm",
   "imagen": "rescatada",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "060010",
@@ -21352,7 +21411,9 @@
   "medidas": "35 × 27 cm",
   "imagen": "rescatada",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "060009",
@@ -21398,7 +21459,9 @@
    "02.jpg"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "060008",
@@ -21535,7 +21598,9 @@
   "medidas": "50 × 100 cm",
   "imagen": "rescatada",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "060005",
@@ -21579,7 +21644,9 @@
   "estilo": [
    "richteriano"
   ],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "060004",
@@ -21673,7 +21740,9 @@
   "estilo": [
    "richteriano"
   ],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "060002",
@@ -21814,7 +21883,9 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "060001h",
@@ -21858,7 +21929,9 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "060001g",
@@ -22288,7 +22361,9 @@
   "exhibicion": [
    "Bredi-Breda, Le Plateau, Frac Île-de-France, París, 2005"
   ],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "050527",
@@ -22891,7 +22966,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002j",
@@ -22935,7 +23012,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002i",
@@ -22979,7 +23058,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002h",
@@ -23023,7 +23104,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002g",
@@ -23067,7 +23150,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002f",
@@ -23111,7 +23196,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002e",
@@ -23155,7 +23242,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002d",
@@ -23199,7 +23288,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002c",
@@ -23243,7 +23334,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002b",
@@ -23287,7 +23380,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002a",
@@ -23331,7 +23426,9 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "minimized"
+  ]
  },
  {
   "id": "030002",

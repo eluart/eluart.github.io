@@ -11328,7 +11328,9 @@
    "red"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "beckmanniano"
+  ],
   "motivo": [
    "figure"
   ],
@@ -11836,6 +11838,7 @@
    "rough"
   ],
   "estilo": [
+   "beckmanniano",
    "dekooniano"
   ],
   "motivo": [
@@ -12119,6 +12122,7 @@
    "rough"
   ],
   "estilo": [
+   "beckmanniano",
    "davidiano",
    "gustoniano"
   ],
@@ -12167,6 +12171,7 @@
    "rough"
   ],
   "estilo": [
+   "beckmanniano",
    "davidiano",
    "gustoniano"
   ],
@@ -17836,6 +17841,7 @@
    "muted"
   ],
   "estilo": [
+   "beckmanniano",
    "gustoniano"
   ],
   "motivo": [

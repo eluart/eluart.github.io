@@ -14,7 +14,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="noestilo.css?v=16">
+<link rel="stylesheet" href="noestilo.css?v=17">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -22,6 +22,7 @@
 
 <div id="idiomas">
   <a href="#" data-l="en">en</a> / <a href="#" data-l="fr">fr</a> / <a href="#" data-l="es">es</a>
+  <a href="#" id="bocina" aria-label="sound"></a>
 </div>
   
 <div id="paleta"></div>
@@ -32,7 +33,7 @@
 
 <div id="obras"></div>
 
-<div id="firma"><span id="libre">ⓕ</span> 2003–2026 Eluart · <a id="reformat" href="https://objkt.com/profile/tz1cdyYpsF7ukWPKNPWBJrBQMEuPNX7qdHRA/created" target="_blank" rel="noopener">reformateando desde 2026</a> · <a href="mailto:eluart@gmail.com">eluart@gmail.com</a></div>
+<div id="firma"><span id="libre">ⓕ</span> 2003–2026 Eluart · <a id="reformat" href="about.html">reformateando desde 2026</a> · <a href="mailto:eluart@gmail.com">eluart@gmail.com</a></div>
 <script>
 // Cada categoría: clave en la dirección, nombre en 3 idiomas, valores.
 // Cada valor: [clave, es, en, fr]. La clave es el nombre que tiene en Figma.
@@ -82,7 +83,7 @@ const CATEGORIAS = [
   { k: 'corriente', n: { es: 'manera', en: 'manner', fr: 'manière' }, v: [
     ['expressionistic','expressionistic','expressionistic','expressionistic'], ['popesque','popesque','popesque','popesque'], ['cartoonesque','cartoonesque','cartoonesque','cartoonesque'], ['op','op','op','op'],
     ['minimalistic','minimalistic','minimalistic','minimalistic'],
-    ['glitcheado','glitcheado','glitched','glitché'], ['conceptualized','conceptualized','conceptualized','conceptualized'] ] },
+    ['glitcheado','glitched','glitched','glitched'], ['conceptualized','conceptualized','conceptualized','conceptualized'] ] },
   { k: 'destino', n: { es: 'destino', en: 'fate', fr: 'destin' }, v: [
     ['sin destino','sin destino','no fate yet','sans destin'], ['vendido','vendido','sold','vendu'],
     ['regalado','regalado','given away','offert'], ['prestado','prestado','on loan','prêté'], ['perdido','perdido','lost','perdu'],
@@ -199,9 +200,10 @@ const CARAS = { happy: ':)', sad: ':(', calm: '-_-', nervous: 'o_O', bored: '._.
 function dibujar() {
   document.documentElement.lang = lang;
   document.getElementById('reformat').textContent = TEXTOS[lang].firma;
+  document.getElementById('reformat').href = 'about.html' + (lang === 'en' ? '' : '?' + lang);
   // ⓕ: libre para reformatear (17/12/2026). Ni © ni (ɔ): que reformateen la obra es un honor.
   document.getElementById('libre').title = { es: 'libre para reformatear', en: 'free to reformat', fr: 'libre de reformater' }[lang];
-  document.querySelectorAll('#idiomas a').forEach(a => a.classList.toggle('activo', a.dataset.l === lang));
+  document.querySelectorAll('#idiomas a[data-l]').forEach(a => a.classList.toggle('activo', a.dataset.l === lang));
 
   const menus = document.getElementById('menus');
   menus.innerHTML = '';
@@ -261,7 +263,7 @@ function mostrarCruce() {
   document.body.classList.toggle('oscuro', OSCUROS.includes(c));
 }
 
-document.querySelectorAll('#idiomas a').forEach(a => a.addEventListener('click', e => {
+document.querySelectorAll('#idiomas a[data-l]').forEach(a => a.addEventListener('click', e => {
   e.preventDefault();
   lang = a.dataset.l;
   escribirDireccion();
@@ -305,7 +307,23 @@ const VISTA = new IntersectionObserver(es => es.forEach(e => {
   const v = e.target;
   if (e.isIntersecting) { v.preload = 'auto'; v.play().catch(() => {}); } else v.pause();
 }), { rootMargin: '200px' });
+// Bocina (23/12/2026): junto al idioma, apaga o prende el sonido de todas las obras. Se recuerda en este navegador.
+const BOCINA = {
+  on: '<svg width="14" height="12" viewBox="0 0 14 12" fill="none" stroke="currentColor" stroke-width="1"><path d="M1.5 4.5 H4 L7.5 1.5 V10.5 L4 7.5 H1.5 Z"/><path d="M9.5 4 Q10.8 6 9.5 8 M11 2.5 Q13.4 6 11 9.5"/></svg>',
+  off: '<svg width="14" height="12" viewBox="0 0 14 12" fill="none" stroke="currentColor" stroke-width="1"><path d="M1.5 4.5 H4 L7.5 1.5 V10.5 L4 7.5 H1.5 Z"/><path d="M9.5 4 L13 8 M13 4 L9.5 8"/></svg>'
+};
+let SILENCIO = false;
+try { SILENCIO = localStorage.getItem('silencio') === '1'; } catch (e) {}
+function pintarBocina() { const b = document.getElementById('bocina'); b.innerHTML = SILENCIO ? BOCINA.off : BOCINA.on; b.setAttribute('aria-pressed', SILENCIO); }
+document.getElementById('bocina').addEventListener('click', ev => {
+  ev.preventDefault(); SILENCIO = !SILENCIO;
+  try { localStorage.setItem('silencio', SILENCIO ? '1' : '0'); } catch (e) {}
+  if (SILENCIO) document.querySelectorAll('.obra video').forEach(x => { x.muted = true; });
+  pintarBocina();
+});
+pintarBocina();
 function sonar(v) {
+  if (SILENCIO) return;
   document.querySelectorAll('.obra video').forEach(x => { if (x !== v) x.muted = true; });
   v.muted = false; v.play().catch(() => { v.muted = true; });
 }

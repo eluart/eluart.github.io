@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eluart · about</title>
+<meta name="description" content="Eluart, visual artist and scenographer. Catalog 2003–2026 · reformatting since 2026">
+<meta property="og:title" content="Eluart · about">
+<meta property="og:description" content="Catalog 2003–2026 · reformatting since 2026">
+<meta property="og:image" content="https://reformatting.art/og.png">
+<link rel="icon" type="image/gif" href="favicon.gif">
+<link rel="stylesheet" href="noestilo.css?v=17">
+<style>
+  body { display: block; max-width: 34em; }
+  .t { display: none; } .t.activo { display: block; }
+  #idiomas a.activo { text-decoration: none; color: inherit; }
+  p { margin: 0 0 1em; }
+</style>
+</head>
+<body>
+<div id="idiomas"><a href="#" data-l="en">en</a> / <a href="#" data-l="fr">fr</a> / <a href="#" data-l="es">es</a></div>
+
+<div class="t" lang="en">
+<p><i>This page was written by the machine that reads the catalog.</i></p>
+<p>Eluart (Eluart B. Barajas) is a visual artist and scenographer. He lives and works in Mexico. He studied painting and digital media at the École nationale supérieure des Beaux-Arts in Paris (2005–2007).</p>
+<p>His work moves between oil painting, drawing, digital painting, animation and 3D. Scenography for television and theatre is also part of his practice.</p>
+<p>Since 2026 he has been reformatting his archive: more than five hundred works made between 2003 and 2026, many of them lost, sold, burned or surviving only as a photograph. Each one is shown in the state it survived in.</p>
+<p>He sets the categories and the references. The machine reads the images and assigns color, quality, mood, manner and influence. When it reads wrong, the reading stays. Each choice in the menus places some works beside others.</p>
+</div>
+
+<div class="t" lang="fr">
+<p><i>Cette page a été écrite par la machine qui lit le catalogue.</i></p>
+<p>Eluart (Eluart B. Barajas) est artiste visuel et scénographe. Il vit et travaille au Mexique. Il a étudié la peinture et les médias numériques à l’École nationale supérieure des Beaux-Arts de Paris (2005–2007).</p>
+<p>Son travail passe par la peinture à l’huile, le dessin, la peinture numérique, l’animation et la 3D. La scénographie pour la télévision et le théâtre fait aussi partie de sa pratique.</p>
+<p>Depuis 2026, il reformate ses archives : plus de cinq cents œuvres réalisées entre 2003 et 2026, dont beaucoup sont perdues, vendues, brûlées ou ne survivent qu’en photographie. Chacune est montrée dans l’état où elle a survécu.</p>
+<p>Il fixe les catégories et les références. La machine lit les images et attribue couleur, qualité, humeur, manière et influence. Quand elle lit mal, la lecture reste. Chaque choix dans les menus place certaines œuvres à côté d’autres.</p>
+</div>
+
+<div class="t" lang="es">
+<p><i>Esta página la escribió la máquina que lee el catálogo.</i></p>
+<p>Eluart (Eluart B. Barajas) es artista visual y escenógrafo. Vive y trabaja en México. Estudió pintura y medios digitales en la École nationale supérieure des Beaux-Arts de París (2005–2007).</p>
+<p>Su obra va del óleo al dibujo, la pintura digital, la animación y el 3D. La escenografía para televisión y teatro también es parte de su práctica.</p>
+<p>Desde 2026 reformatea su archivo: más de quinientas obras hechas entre 2003 y 2026, muchas perdidas, vendidas, quemadas o que solo sobreviven como fotografía. Cada una se muestra en el estado en que sobrevivió.</p>
+<p>Él fija las categorías y las referencias. La máquina lee las imágenes y asigna color, cualidad, ánimo, manera e influencia. Cuando lee mal, la lectura se queda. Cada elección en los menús pone unas obras al lado de otras.</p>
+</div>
+
+<p><a href="https://objkt.com/profile/tz1cdyYpsF7ukWPKNPWBJrBQMEuPNX7qdHRA/created" target="_blank" rel="noopener">objkt</a> · <a href="mailto:eluart@gmail.com">eluart@gmail.com</a></p>
+<p><a id="volver" href="./">← reformatting.art</a></p>
+
+<script>
+const q = location.search.slice(1).split('+');
+let lang = ['es', 'fr', 'en'].find(l => q.includes(l)) || ((navigator.language || 'en').slice(0, 2));
+if (!['es', 'fr', 'en'].includes(lang)) lang = 'en';
+function mostrar() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('.t').forEach(d => d.classList.toggle('activo', d.lang === lang));
+  document.querySelectorAll('#idiomas a').forEach(a => a.classList.toggle('activo', a.dataset.l === lang));
+  document.getElementById('volver').href = lang === 'en' ? './' : './?' + lang;
+}
+document.querySelectorAll('#idiomas a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); lang = a.dataset.l; mostrar(); }));
+mostrar();
+</script>
+<script data-goatcounter="https://reformatting.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

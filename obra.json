@@ -961,8 +961,8 @@
    "dark"
   ],
   "estilo": [
-   "magrittiano",
-   "gustoniano"
+   "gustoniano",
+   "magrittiano"
   ],
   "animo": [
    "calm",
@@ -1039,8 +1039,8 @@
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/13",
   "edicion": "1",
   "estilo": [
-   "magrittiano",
-   "gustoniano"
+   "gustoniano",
+   "magrittiano"
   ],
   "corriente": [
    "cartoonized"
@@ -1609,7 +1609,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "animo": [
    "nervous"
   ],
@@ -1653,7 +1655,9 @@
    "magenta"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "animo": [
    "nervous"
   ],
@@ -1700,7 +1704,9 @@
    "rough",
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "animo": [
    "nervous",
    "happy"
@@ -1749,7 +1755,9 @@
    "rough",
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "animo": [
    "nervous",
    "happy"
@@ -1799,7 +1807,9 @@
    "rough",
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "animo": [
    "nervous",
    "happy"
@@ -1849,7 +1859,9 @@
    "rough",
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "animo": [
    "nervous"
   ],
@@ -13721,6 +13733,7 @@
    "pixelated"
   ],
   "estilo": [
+   "dekooniano",
    "laskeriano"
   ],
   "motivo": [
@@ -14808,8 +14821,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/12",
   "estilo": [
-   "matissiano",
-   "laskeriano"
+   "laskeriano",
+   "matissiano"
   ],
   "corriente": [
    "opticized"
@@ -14856,8 +14869,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/11",
   "estilo": [
-   "matissiano",
-   "laskeriano"
+   "laskeriano",
+   "matissiano"
   ],
   "corriente": [
    "popized"
@@ -14953,8 +14966,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/9",
   "estilo": [
-   "matissiano",
-   "laskeriano"
+   "laskeriano",
+   "matissiano"
   ],
   "corriente": [
    "opticized"
@@ -15049,8 +15062,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/7",
   "estilo": [
-   "matissiano",
-   "laskeriano"
+   "laskeriano",
+   "matissiano"
   ],
   "corriente": [
    "opticized",
@@ -15147,8 +15160,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/5",
   "estilo": [
-   "matissiano",
-   "laskeriano"
+   "laskeriano",
+   "matissiano"
   ],
   "corriente": [
    "opticized"
@@ -15199,8 +15212,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/4",
   "estilo": [
-   "matissiano",
-   "laskeriano"
+   "laskeriano",
+   "matissiano"
   ],
   "corriente": []
  },
@@ -15455,9 +15468,7 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [
-   "dekooniano"
-  ],
+  "estilo": [],
   "motivo": [
    "abstract"
   ],
@@ -15738,9 +15749,7 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [
-   "dekooniano"
-  ],
+  "estilo": [],
   "motivo": [
    "landscape"
   ],
@@ -18647,7 +18656,9 @@
   "animo": [
    "nostalgic"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "corriente": [
    "expressionized"
   ]
@@ -20852,7 +20863,9 @@
    "dry",
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "dekooniano"
+  ],
   "motivo": [
    "figure"
   ],

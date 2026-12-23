@@ -1894,7 +1894,9 @@
    "blush"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "gustoniano"
+  ],
   "animo": [
    "happy"
   ],
@@ -1937,7 +1939,9 @@
    "blue"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "gustoniano"
+  ],
   "animo": [
    "happy"
   ],
@@ -11537,7 +11541,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "gustoniano"
+  ],
   "motivo": [
    "figure"
   ],
@@ -11867,7 +11873,8 @@
    "rough"
   ],
   "estilo": [
-   "dekooniano"
+   "dekooniano",
+   "gustoniano"
   ],
   "motivo": [
    "abstract"
@@ -12053,7 +12060,8 @@
    "rough"
   ],
   "estilo": [
-   "davidiano"
+   "davidiano",
+   "gustoniano"
   ],
   "motivo": [
    "figure"
@@ -12100,7 +12108,8 @@
    "rough"
   ],
   "estilo": [
-   "davidiano"
+   "davidiano",
+   "gustoniano"
   ],
   "motivo": [
    "figure"
@@ -15923,6 +15932,7 @@
    "calm"
   ],
   "estilo": [
+   "gustoniano",
    "laskeriano"
   ],
   "corriente": [
@@ -16809,6 +16819,7 @@
    "rough"
   ],
   "estilo": [
+   "gustoniano",
    "laskeriano"
   ],
   "motivo": [

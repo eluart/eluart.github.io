@@ -1,7 +1,7 @@
 {
  "fecha": "23/12/2026",
  "referencias": "E:/OBRA/_STYLE/Warhol (Mickey, Campbell, autorretrato con calavera, Marilyn Diptych, Marilyn, calavera, Flowers, banana)",
- "criterio": "se nota la influencia cuando domina uno de sus gestos: la serigrafía (foto aplanada en tintas planas y saturadas, fuera de registro), la repetición en serie de la misma imagen en cuadrícula, o el icono de consumo o de celebridad aislado sobre fondo neutro.",
+ "criterio": "se nota la influencia cuando domina uno de sus gestos: el look serigráfico (foto aplanada en tintas planas y saturadas, fuera de registro), la repetición en serie de la misma imagen en cuadrícula, o el icono de consumo o de celebridad aislado sobre fondo neutro.",
  "obras": [
   "050003b",
   "250113b",
@@ -22,5 +22,6 @@
   "070213a07",
   "070213a15"
  ],
- "nota": "Autorretrato con Marilyn entra por lo que se ve (tira de fotomatón, repetición e icono), no solo por la intención."
+ "nota": "Autorretrato con Marilyn entra por lo que se ve (tira de fotomatón, repetición e icono), no solo por la intención.",
+ "nota_look": "Se lee el look, no el procedimiento: ninguna de estas obras es serigrafía; son posterizados digitales que se ven como serigrafía. El procedimiento real va en el menú de proceso y en la técnica."
 }

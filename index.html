@@ -14,7 +14,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="noestilo.css?v=17">
+<link rel="stylesheet" href="noestilo.css?v=18">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -376,6 +376,7 @@ function mostrarObras() {
         i.src = o.carpeta + '/' + im;
         // Carga diferida (20/12/2026): solo baja el encabezado; corre cuando se ve y se pausa al salir de pantalla.
         i.preload = 'metadata'; i.loop = true; i.muted = true; i.playsInline = true;
+        i.addEventListener('loadedmetadata', () => { i.style.maxHeight = 'min(var(--h), ' + i.videoHeight + 'px)'; }); // nunca más grande que su archivo
         VISTA.observe(i);
         i.setAttribute('aria-label', tit(o.titulo, lang));
         if (o.sonido) { // obra con sonido: suena con el mouse encima (o al tocarla en celular), una a la vez

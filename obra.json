@@ -10278,7 +10278,9 @@
   "cualidad": [
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "naumaniano"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -10326,7 +10328,9 @@
    "smooth",
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "naumaniano"
+  ],
   "motivo": [
    "still life"
   ],
@@ -10691,7 +10695,9 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "naumaniano"
+  ],
   "motivo": [
    "interior"
   ],
@@ -10736,7 +10742,9 @@
   "cualidad": [
    "smooth"
   ],
-  "estilo": [],
+  "estilo": [
+   "naumaniano"
+  ],
   "motivo": [
    "landscape"
   ],
@@ -10830,7 +10838,9 @@
    "smooth",
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "naumaniano"
+  ],
   "motivo": [
    "figure"
   ],
@@ -10879,7 +10889,9 @@
    "smooth",
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "naumaniano"
+  ],
   "motivo": [
    "interior"
   ],

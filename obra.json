@@ -3734,7 +3734,9 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "motivo": [
    "still life"
   ],
@@ -3784,7 +3786,9 @@
   "cualidad": [
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "motivo": [
    "still life"
   ],
@@ -12259,7 +12263,9 @@
    "smooth",
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "motivo": [
    "architecture",
    "landscape"
@@ -12308,7 +12314,9 @@
    "smooth",
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "motivo": [
    "architecture",
    "landscape"
@@ -12358,7 +12366,9 @@
    "smooth",
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "motivo": [
    "architecture",
    "landscape"
@@ -12407,7 +12417,9 @@
    "smooth",
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "motivo": [
    "architecture",
    "landscape"
@@ -12503,7 +12515,9 @@
    "smooth",
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "motivo": [
    "landscape"
   ],
@@ -12548,7 +12562,9 @@
    "smooth",
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "motivo": [
    "landscape"
   ],
@@ -12595,7 +12611,9 @@
    "smooth",
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "motivo": [
    "landscape"
   ],
@@ -19550,7 +19568,9 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "150 × 50 cm",
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": [
    "minimized"
   ]
@@ -19592,7 +19612,9 @@
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
   "medidas": "150 × 50 cm",
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": [
    "minimized"
   ]
@@ -19635,7 +19657,9 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": [
    "minimized"
   ]
@@ -21246,9 +21270,7 @@
   "tecnica_fr": "diptyque, huile sur toile",
   "medidas": "46 × 122 cm",
   "imagen": "rescatada",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "exhibicion": [
    "Novembre à Vitry, Vitry-sur-Seine, 2007"
   ],
@@ -21291,7 +21313,9 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "18 × 12 cm",
   "imagen": "original",
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": [
    "minimized"
   ]
@@ -21499,7 +21523,9 @@
   "tecnica_fr": "huile sur toile",
   "medidas": "36 × 46 cm",
   "imagen": "rescatada",
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": [
    "minimized"
   ]
@@ -21640,9 +21666,7 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": []
  },
  {
@@ -21685,9 +21709,7 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": []
  },
  {
@@ -21776,9 +21798,7 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [
-   "richteriano"
-  ],
+  "estilo": [],
   "corriente": [
    "minimized"
   ]
@@ -22112,7 +22132,9 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": []
  },
  {
@@ -22297,7 +22319,9 @@
   "sola": [
    "03_sala.jpg"
   ],
-  "estilo": [],
+  "estilo": [
+   "richteriano"
+  ],
   "corriente": []
  },
  {

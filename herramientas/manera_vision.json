@@ -1,12 +1,13 @@
 {
- "nota": "manera por la máquina que mira (21/12/2026). conceptualized queda como estaba (es idea y burla, no imagen). Constante: la manera domina.",
+ "nota": "manera por la máquina que mira (21/12/2026). conceptualized queda como estaba (es idea y burla, no imagen). Constante: la manera domina. 23/12/2026: conceptualized se reemplaza por formalized (visible, maquinable). Referencia sugerida: John Baldessari (puntos de color sobre caras).",
  "criterios": {
   "expressionistic": "gesto y distorsión dominan: trazo agitado, figura deformada, emoción en la mano",
   "popesque": "imagen de consumo o de medios: marcas, anuncios, ofertas, iconos populares, foto de banco",
   "cartoonesque": "caricatura: contorno, figura simplificada o exagerada, lenguaje de cómic",
   "op": "patrón óptico: repetición geométrica que vibra o engaña al ojo",
   "minimalistic": "casi nada: un campo, un gesto, un degradado, una forma sola",
-  "glitcheado": "falla digital visible: arrastre de datos, bloques, ruido de color, corrupción"
+  "glitcheado": "falla digital visible: arrastre de datos, bloques, ruido de color, corrupción",
+  "formalized": "una forma plana y pura (cuadro, círculo, cruz, barra, punto) o un signo se impone sobre la imagen o un campo y la domina: plana por dentro, bordes duros, ajena a la imagen de abajo. El absurdo de \"formalizar\" lo que no pedía trámite queda en el nombre."
  },
  "obras": {
   "expressionistic": [
@@ -307,6 +308,23 @@
    "260507h",
    "260507i",
    "260507j"
+  ],
+  "formalized": [
+   "250125b",
+   "250125c",
+   "250125d",
+   "250126",
+   "250314",
+   "250419b07",
+   "250419b08",
+   "250419b09",
+   "250419b10",
+   "250419b11",
+   "250514b",
+   "250528d",
+   "250731b",
+   "260110a",
+   "260419"
   ]
  }
 }

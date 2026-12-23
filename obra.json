@@ -522,7 +522,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Q113yqFpJWQUgvowuvdXHy7p9MvuDzDPY/0",
   "corriente": [
-   "minimalistic"
+   "minimalistic",
+   "formalized"
   ]
  },
  {
@@ -1263,7 +1264,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/8",
-  "corriente": []
+  "corriente": [
+   "formalized"
+  ]
  },
  {
   "id": "260109",
@@ -2262,7 +2265,8 @@
   "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/5",
   "corriente": [
    "popesque",
-   "op"
+   "op",
+   "formalized"
   ]
  },
  {
@@ -3887,7 +3891,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/16",
   "corriente": [
-   "conceptualized"
+   "formalized"
   ]
  },
  {
@@ -4808,7 +4812,7 @@
   "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/6",
   "sonido": true,
   "corriente": [
-   "conceptualized"
+   "formalized"
   ]
  },
  {
@@ -5737,8 +5741,8 @@
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/11",
   "estilo": [],
   "corriente": [
-   "conceptualized",
-   "minimalistic"
+   "minimalistic",
+   "formalized"
   ]
  },
  {
@@ -5783,7 +5787,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/10",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "formalized"
+  ]
  },
  {
   "id": "250419b09",
@@ -5827,7 +5833,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/9",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "formalized"
+  ]
  },
  {
   "id": "250419b08",
@@ -5874,7 +5882,9 @@
   "edicion": "7",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/8",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "formalized"
+  ]
  },
  {
   "id": "250419b07",
@@ -5921,7 +5931,9 @@
   "edicion": "13",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/7",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "formalized"
+  ]
  },
  {
   "id": "250419b06",
@@ -7177,7 +7189,7 @@
   "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/3",
   "sonido": true,
   "corriente": [
-   "conceptualized"
+   "formalized"
   ]
  },
  {
@@ -8898,7 +8910,8 @@
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/4",
   "corriente": [
    "popesque",
-   "minimalistic"
+   "minimalistic",
+   "formalized"
   ]
  },
  {
@@ -8946,7 +8959,8 @@
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/3",
   "corriente": [
-   "minimalistic"
+   "minimalistic",
+   "formalized"
   ]
  },
  {
@@ -8992,7 +9006,8 @@
   "edicion": "5",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/2",
   "corriente": [
-   "minimalistic"
+   "minimalistic",
+   "formalized"
   ]
  },
  {
@@ -9039,7 +9054,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/1",
   "corriente": [
-   "minimalistic"
+   "minimalistic",
+   "formalized"
   ]
  },
  {

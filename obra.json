@@ -2131,7 +2131,9 @@
   ],
   "rescate": "2026",
   "imagen": "original",
-  "estilo": [],
+  "estilo": [
+   "dechiriquiano"
+  ],
   "formato": [
    "square"
   ],
@@ -2241,6 +2243,7 @@
    "pale"
   ],
   "estilo": [
+   "dechiriquiano",
    "magrittiano"
   ],
   "motivo": [
@@ -2290,6 +2293,7 @@
   ],
   "estilo": [
    "baldessariano",
+   "dechiriquiano",
    "lichtensteiniano"
   ],
   "motivo": [
@@ -2337,6 +2341,7 @@
   ],
   "cualidad": [],
   "estilo": [
+   "dechiriquiano",
    "matissiano"
   ],
   "motivo": [
@@ -2433,7 +2438,9 @@
   "cualidad": [
    "dry"
   ],
-  "estilo": [],
+  "estilo": [
+   "dechiriquiano"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -2615,6 +2622,7 @@
   ],
   "cualidad": [],
   "estilo": [
+   "dechiriquiano",
    "lichtensteiniano"
   ],
   "motivo": [
@@ -5413,7 +5421,8 @@
    "muted"
   ],
   "estilo": [
-   "davidiano"
+   "davidiano",
+   "dechiriquiano"
   ],
   "motivo": [
    "portrait"
@@ -6820,7 +6829,8 @@
    "dry"
   ],
   "estilo": [
-   "davidiano"
+   "davidiano",
+   "dechiriquiano"
   ],
   "motivo": [
    "portrait"
@@ -6869,7 +6879,8 @@
    "muted"
   ],
   "estilo": [
-   "davidiano"
+   "davidiano",
+   "dechiriquiano"
   ],
   "motivo": [
    "portrait"
@@ -10102,7 +10113,8 @@
    "muted"
   ],
   "estilo": [
-   "davidiano"
+   "davidiano",
+   "dechiriquiano"
   ],
   "motivo": [
    "portrait"
@@ -10202,7 +10214,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "dechiriquiano"
+  ],
   "motivo": [
    "architecture"
   ],

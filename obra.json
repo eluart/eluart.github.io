@@ -18179,6 +18179,94 @@
   ]
  },
  {
+  "id": "170813",
+  "titulo": "Sin título (naturaleza muerta)",
+  "carpeta": "obra/170813_NaturalezaMuerta",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2017"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "rough"
+  ],
+  "animo": [],
+  "motivo": [
+   "still life"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "dibujado",
+   "pintado"
+  ],
+  "destino": [
+   "sin destino"
+  ],
+  "rescate": "2026",
+  "tecnica": "pastel seco y pastel al óleo sobre bastidor de madera",
+  "tecnica_en": "soft pastel and oil pastel on wood panel",
+  "tecnica_fr": "pastel sec et pastel à l'huile sur panneau de bois",
+  "medidas": "20.5 × 25.5 cm",
+  "imagen": "original",
+  "estilo": [],
+  "corriente": [
+   "expressionized"
+  ]
+ },
+ {
+  "id": "170809",
+  "titulo": "Tuercas, tornillos y calaveras",
+  "carpeta": "obra/170809_TuercasTornillosYCalaveras",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2017"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [
+   "dry",
+   "muted"
+  ],
+  "animo": [],
+  "motivo": [
+   "still life"
+  ],
+  "formato": [
+   "irregular"
+  ],
+  "procedimiento": [
+   "dibujado"
+  ],
+  "destino": [
+   "exhibido",
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "pastel seco sobre madera",
+  "tecnica_en": "soft pastel on wood",
+  "tecnica_fr": "pastel sec sur bois",
+  "imagen": "original",
+  "exhibicion": [
+   "Colectiva por invitación de Guillermo Coll, 2017"
+  ],
+  "estilo": [],
+  "corriente": [],
+  "sola": [
+   "02_sala.jpg"
+  ]
+ },
+ {
   "cualidad": [
    "rough",
    "dry",

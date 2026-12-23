@@ -910,7 +910,9 @@
    "rough",
    "dry"
   ],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "animo": [
    "nervous"
   ],
@@ -1111,8 +1113,9 @@
    "dark"
   ],
   "estilo": [
-   "magrittiano",
-   "gustoniano"
+   "baldessariano",
+   "gustoniano",
+   "magrittiano"
   ],
   "animo": [
    "calm",
@@ -1250,7 +1253,9 @@
    "gray"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "animo": [
    "calm"
   ],
@@ -2264,6 +2269,7 @@
    "pixelated"
   ],
   "estilo": [
+   "baldessariano",
    "lichtensteiniano"
   ],
   "motivo": [
@@ -3811,7 +3817,9 @@
   "cualidad": [
    "dry"
   ],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "animo": [
    "nostalgic"
   ],
@@ -3856,7 +3864,9 @@
    "red"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "animo": [
    "nostalgic"
   ],
@@ -4832,7 +4842,9 @@
    "blush"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "animo": [],
   "motivo": [
    "portrait"
@@ -8998,7 +9010,9 @@
    "magenta"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "animo": [
    "calm"
   ],
@@ -9047,7 +9061,9 @@
   "cualidad": [
    "dry"
   ],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "animo": [
    "calm"
   ],
@@ -9097,7 +9113,9 @@
    "rough",
    "dry"
   ],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "animo": [],
   "motivo": [
    "abstract"
@@ -9144,7 +9162,9 @@
   "cualidad": [
    "dry"
   ],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "animo": [
    "calm"
   ],
@@ -9468,7 +9488,9 @@
    "smooth",
    "pale"
   ],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "motivo": [
    "still life"
   ],
@@ -9908,6 +9930,7 @@
    "smooth"
   ],
   "estilo": [
+   "baldessariano",
    "warholiano"
   ],
   "motivo": [
@@ -9955,7 +9978,9 @@
    "smooth",
    "pale"
   ],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "motivo": [
    "still life"
   ],
@@ -10419,7 +10444,9 @@
    "orange"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "motivo": [
    "figure"
   ],
@@ -10462,7 +10489,9 @@
    "lemon-lime"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "motivo": [
    "figure"
   ],
@@ -10924,7 +10953,9 @@
    "smooth",
    "pale"
   ],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "motivo": [
    "still life"
   ],
@@ -22678,7 +22709,9 @@
    "horizontal"
   ],
   "animo": [],
-  "estilo": [],
+  "estilo": [
+   "baldessariano"
+  ],
   "procedimiento": [
    "recortado o pegado",
    "encontrado"

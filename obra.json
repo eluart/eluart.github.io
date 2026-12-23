@@ -18267,6 +18267,55 @@
   ]
  },
  {
+  "id": "170506",
+  "titulo": "Totems 1, 2, 3, 4, 5, 6",
+  "carpeta": "obra/170506_Totems",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2017"
+  ],
+  "color": [
+   "white",
+   "blue",
+   "red"
+  ],
+  "cualidad": [
+   "glossy",
+   "smooth"
+  ],
+  "animo": [],
+  "motivo": [
+   "abstract",
+   "architecture"
+  ],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "construido",
+   "pintado"
+  ],
+  "destino": [
+   "exhibido",
+   "desconocido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre madera",
+  "tecnica_en": "oil on wood",
+  "tecnica_fr": "huile sur bois",
+  "imagen": "original",
+  "exhibicion": [
+   "Habitat-art, 2017"
+  ],
+  "estilo": [],
+  "corriente": [],
+  "sola": [
+   "02_sala.jpg"
+  ]
+ },
+ {
   "cualidad": [
    "rough",
    "dry",

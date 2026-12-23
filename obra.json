@@ -13670,7 +13670,9 @@
    "pixelated",
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -14900,7 +14902,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/10",
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "corriente": [
    "opticized"
   ]
@@ -14996,7 +15000,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/8",
-  "estilo": [],
+  "estilo": [
+   "laskeriano"
+  ],
   "corriente": [
    "opticized"
   ]

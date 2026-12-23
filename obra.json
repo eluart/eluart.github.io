@@ -1940,7 +1940,6 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/14347",
   "corriente": [
-   "popized",
    "cartoonized"
   ]
  },
@@ -2079,7 +2078,6 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/7",
   "corriente": [
-   "popized",
    "cartoonized"
   ]
  },
@@ -2225,9 +2223,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/4",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "250731b",
@@ -2503,9 +2499,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1LJ8D3ZyxSoBKpH8yYQCb3d4ub4F71i2M8/2",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "250728b",
@@ -4931,7 +4925,8 @@
   "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/5",
   "sonido": true,
   "corriente": [
-   "cartoonized"
+   "cartoonized",
+   "popized"
   ]
  },
  {
@@ -5073,9 +5068,7 @@
   "imagen": "rescatada",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1EPn3h2UWoSEbhnC1qwcQVMyYopJLW9Nab/2",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "250508",
@@ -7252,9 +7245,7 @@
   "imagen": "provisional",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/6",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "250305",
@@ -8428,7 +8419,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/7",
-  "corriente": []
+  "corriente": [
+   "popized"
+  ]
  },
  {
   "id": "250205",
@@ -8931,7 +8924,6 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/4",
   "corriente": [
-   "popized",
    "minimized",
    "formalized"
   ]
@@ -9353,9 +9345,7 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/1",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "250119",
@@ -9578,9 +9568,7 @@
   "tecnica_fr": "GIF, collage et peinture numériques animés",
   "medidas": "1100 × 1000 px",
   "imagen": "original",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "250113b",
@@ -9709,9 +9697,7 @@
   "tecnica_fr": "vidéo, peinture numérique et animation",
   "medidas": "2000 × 3000 px",
   "imagen": "original",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "250109b",
@@ -10348,9 +10334,7 @@
   "medidas": "1600 × 1600 px",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/3",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "240328c",
@@ -10393,9 +10377,7 @@
   "medidas": "315 × 700 px",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/2",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "240328b",
@@ -10936,9 +10918,7 @@
   "medidas": "500 × 500 px",
   "edicion": "6",
   "link": "https://objkt.com/tokens/KT1CVtAkCcBemC2g4MmwB9DaZ8vVX2PV1gxK/1",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "240301",
@@ -10979,9 +10959,7 @@
   "imagen": "original",
   "edicion": "8",
   "link": "https://objkt.com/tokens/KT1FAQUiVHpv5hsbPnoWbmFcu4sWtuKueZeG/2",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "240229",
@@ -11022,9 +11000,7 @@
   "medidas": "1000 × 1000 px, 26 s",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/1",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "serie": "Fait divers",
@@ -11568,7 +11544,9 @@
   "imagen": "original",
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/2",
-  "corriente": []
+  "corriente": [
+   "popized"
+  ]
  },
  {
   "id": "240129e",
@@ -12043,7 +12021,6 @@
   "serie": "Fait divers",
   "corriente": [
    "expressionized",
-   "popized",
    "cartoonized"
   ]
  },
@@ -12652,9 +12629,7 @@
   "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/7",
   "animo": [],
   "estilo": [],
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "230613",
@@ -12698,9 +12673,7 @@
    "nervous"
   ],
   "estilo": [],
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "230608b",
@@ -13716,7 +13689,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/4",
   "serie": "Suspended Animation",
-  "corriente": []
+  "corriente": [
+   "popized"
+  ]
  },
  {
   "id": "220224",
@@ -14729,7 +14704,8 @@
    "laskeriano"
   ],
   "corriente": [
-   "opticized"
+   "opticized",
+   "popized"
   ]
  },
  {
@@ -14918,7 +14894,8 @@
    "laskeriano"
   ],
   "corriente": [
-   "opticized"
+   "opticized",
+   "popized"
   ]
  },
  {
@@ -15809,7 +15786,6 @@
    "laskeriano"
   ],
   "corriente": [
-   "popized",
    "cartoonized"
   ]
  },
@@ -22570,9 +22546,7 @@
   "tecnica_en": "postcard on advertising card",
   "tecnica_fr": "carte postale sur carte publicitaire",
   "imagen": "rescatada",
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "050003d",
@@ -22613,9 +22587,7 @@
   "tecnica_fr": "publicité trouée sur carte postale",
   "imagen": "rescatada",
   "estilo": [],
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "050003c",
@@ -22747,9 +22719,7 @@
   "medidas": "20,4 × 14,8 cm",
   "imagen": "rescatada",
   "estilo": [],
-  "corriente": [
-   "popized"
-  ]
+  "corriente": []
  },
  {
   "id": "050003",

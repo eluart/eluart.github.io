@@ -2,7 +2,7 @@
 #obras { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
 .obra { width: min-content; }
 .ficha { width: 0; min-width: 100%; }
-#obras:not(.sola) .obra > img, #obras:not(.sola) .obra > video { height: var(--h); width: auto; max-width: calc(100vw - 32px); object-fit: contain; }
+#obras:not(.sola) .obra > img, #obras:not(.sola) .obra > video { height: auto; max-height: var(--h); width: auto; max-width: calc(100vw - 32px); object-fit: contain; } /* 23/12/2026: alto automático; una obra muy ancha ya no deja hueco arriba y abajo */
 .mini .ficha { display: none; }
 #obras:not(.sola) .proceso, #obras:not(.sola) .solo-sola { display: none; }
 .proceso img { display: block; margin-top: .5em; }

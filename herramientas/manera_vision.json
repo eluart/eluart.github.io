@@ -60,7 +60,10 @@
    "260507g",
    "260507h",
    "260507i",
-   "260507j"
+   "260507j",
+   "250404",
+   "250205",
+   "250204b"
   ],
   "formalized": [
    "250125b",
@@ -77,7 +80,9 @@
    "250528d",
    "250731b",
    "260110a",
-   "260419"
+   "260419",
+   "250419b01",
+   "250125"
   ],
   "expressionized": [
    "040001",
@@ -202,7 +207,9 @@
    "250728b",
    "250731a",
    "250731b",
-   "260118"
+   "260118",
+   "240226b",
+   "211120"
   ],
   "cartoonized": [
    "211019",
@@ -227,7 +234,8 @@
    "260110b",
    "260111",
    "260113",
-   "260113b"
+   "260113b",
+   "240229"
   ],
   "opticized": [
    "100002",
@@ -255,7 +263,8 @@
    "250326e",
    "250326i",
    "250419b08",
-   "250518"
+   "250518",
+   "250613"
   ],
   "minimized": [
    "030002a",
@@ -333,26 +342,25 @@
    "240108d",
    "240320",
    "240409",
-   "250109b",
    "250131",
-   "250204b",
-   "250205",
    "250222d",
    "250222f",
    "250222h",
-   "250314",
    "250419b11",
    "250427a",
    "250427b",
    "250427c",
    "250427d",
-   "250505",
    "250604",
    "250604a",
    "250719",
    "260104",
    "260105",
-   "260109"
+   "260109",
+   "240311"
+  ],
+  "barroquized": [
+   "250505"
   ]
  },
  "barroquized": {
@@ -388,5 +396,6 @@
   ],
   "nota": "BARROQUE, Levi's y Romantic Fervor no entran: su título o su colección son barrocos, su imagen no. La intención es un dato."
  },
- "nota_ized": "23/12/2026: toda la manera pasa a -ized y a control de la máquina, sin referencias del disco. La manera dice qué se le hizo a la imagen."
+ "nota_ized": "23/12/2026: toda la manera pasa a -ized y a control de la máquina, sin referencias del disco. La manera dice qué se le hizo a la imagen.",
+ "videos": "23/12/2026: videos y GIF animados se juzgan por su contenido general (6 cuadros repartidos en la duración), no por el primer cuadro."
 }

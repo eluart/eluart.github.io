@@ -3547,7 +3547,9 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1UmAYeswX5QM5y95csUKZXrbHSMZEWtQAv/1",
   "sonido": true,
-  "corriente": []
+  "corriente": [
+   "opticized"
+  ]
  },
  {
   "id": "250609",
@@ -5336,7 +5338,7 @@
   "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/6",
   "sonido": true,
   "corriente": [
-   "minimized"
+   "barroquized"
   ]
  },
  {
@@ -6263,7 +6265,9 @@
   "edicion": "18",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/1",
   "estilo": [],
-  "corriente": []
+  "corriente": [
+   "formalized"
+  ]
  },
  {
   "id": "250418",
@@ -6401,7 +6405,9 @@
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/4",
   "sonido": true,
-  "corriente": []
+  "corriente": [
+   "glitcheado"
+  ]
  },
  {
   "id": "250403c",
@@ -7241,8 +7247,7 @@
   "link": "https://objkt.com/tokens/KT1U94uXi8gzE47YerPhTEJFGPv5nHBRrGSx/3",
   "sonido": true,
   "corriente": [
-   "formalized",
-   "minimized"
+   "formalized"
   ]
  },
  {
@@ -8516,7 +8521,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/6",
   "corriente": [
-   "minimized"
+   "glitcheado"
   ]
  },
  {
@@ -8610,7 +8615,7 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/2",
   "corriente": [
-   "minimized"
+   "glitcheado"
   ]
  },
  {
@@ -9164,7 +9169,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Qz6n5gtv9hY3NitnNwf8Ur2btvUzBYkqj/7",
-  "corriente": []
+  "corriente": [
+   "formalized"
+  ]
  },
  {
   "id": "250124",
@@ -9791,9 +9798,7 @@
   "tecnica_fr": "GIF, peinture numérique animée",
   "medidas": "2000 × 2000 px",
   "imagen": "original",
-  "corriente": [
-   "minimized"
-  ]
+  "corriente": []
  },
  {
   "id": "250109a",
@@ -10890,7 +10895,8 @@
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x918d0f6e209813470d84ea6a6cd61a7880c4a8e1/2",
   "corriente": [
-   "cartoonized"
+   "cartoonized",
+   "minimized"
   ]
  },
  {
@@ -11059,7 +11065,9 @@
   "medidas": "1000 × 1000 px, 26 s",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/1",
-  "corriente": []
+  "corriente": [
+   "cartoonized"
+  ]
  },
  {
   "serie": "Fait divers",
@@ -11103,7 +11111,9 @@
   "medidas": "500 × 500 px",
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1CVtAkCcBemC2g4MmwB9DaZ8vVX2PV1gxK/2",
-  "corriente": []
+  "corriente": [
+   "popized"
+  ]
  },
  {
   "id": "240226",
@@ -15270,7 +15280,9 @@
   "imagen": "original",
   "edicion": "100",
   "link": "https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/545950",
-  "corriente": []
+  "corriente": [
+   "popized"
+  ]
  },
  {
   "id": "211117",

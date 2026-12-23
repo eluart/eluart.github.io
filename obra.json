@@ -2332,7 +2332,9 @@
    "cyan"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "matissiano"
+  ],
   "motivo": [
    "interior",
    "portrait"
@@ -6275,7 +6277,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/2",
-  "estilo": [],
+  "estilo": [
+   "matissiano"
+  ],
   "corriente": []
  },
  {
@@ -6322,7 +6326,9 @@
   "imagen": "original",
   "edicion": "18",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/1",
-  "estilo": [],
+  "estilo": [
+   "matissiano"
+  ],
   "corriente": [
    "formalized"
   ]

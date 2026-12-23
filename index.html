@@ -328,7 +328,7 @@ pintarBocina();
 function sonar(v) {
   if (SILENCIO) return;
   document.querySelectorAll('.obra video').forEach(x => { if (x !== v) x.muted = true; });
-  v.muted = false; v.play().catch(() => { v.muted = true; });
+  v.muted = false; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); }); // sin un clic previo el navegador bloquea el sonido: el video sigue en silencio
 }
 // El cruce decide el tamaño: una obra sola se ve a tamaño real; varias se reparten la pantalla.
 // Alto de cada obra = raíz de (área de pantalla / número de obras). Abajo de 150 px la ficha se esconde.

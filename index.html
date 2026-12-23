@@ -79,11 +79,12 @@ const CATEGORIAS = [
     ['davidiano','davidiano','Davidian','davidien'], ['gauguiniano','gauguiniano','Gauguinesque','gauguinien'],
     ['matissiano','matissiano','Matissean','matissien'], ['picassiano','picassiano','Picassoesque','picassien'], ['dechiriquiano','dechiriquiano','de Chirico-esque','dechiriquien'], ['magrittiano','magrittiano','Magrittean','magrittien'], ['dekooniano','dekooniano','de Kooningesque','dekooningien'],
     ['gustoniano','gustoniano','Gustonian','gustonien'], ['lichtensteiniano','lichtensteiniano','Lichtensteinian','lichtensteinien'], ['richteriano','richteriano','Richterian','richtérien'], ['naumaniano','naumaniano','Naumanesque','naumanien'], ['laskeriano','laskiano','Laskian','laskien'], ['sally','Sally','Sally','Sally'], ['neuroesco','neuroesco','Neuroesque','neuroesque'] ] }, // Neuroesque (21/12/2026): a la manera de Neurocolor, que compró Nos Imitamos
-  // Manera (21/12/2026; antes corriente/movement): las estéticas salen de estilo, que queda solo para artistas. La clave interna sigue siendo 'corriente'.
+  // Manera (21/12/2026; antes corriente/movement). La clave interna sigue siendo 'corriente'.
+  // 23/12/2026: toda la manera pasa a -ized y a control de la máquina (criterio escrito en herramientas/manera_vision.json, sin referencias del disco): no dice qué es la obra sino qué se le hizo a la imagen.
   { k: 'corriente', n: { es: 'manera', en: 'manner', fr: 'manière' }, v: [
-    ['expressionistic','expressionistic','expressionistic','expressionistic'], ['popesque','popesque','popesque','popesque'], ['cartoonesque','cartoonesque','cartoonesque','cartoonesque'], ['op','op','op','op'],
-    ['minimalistic','minimalistic','minimalistic','minimalistic'],
-    ['glitcheado','glitched','glitched','glitched'], ['formalized','formalized','formalized','formalized'] ] }, // formalized (23/12/2026; antes conceptualized): una forma plana o un signo se impone sobre la imagen y la domina
+    ['expressionized','expressionized','expressionized','expressionized'], ['popized','popized','popized','popized'], ['cartoonized','cartoonized','cartoonized','cartoonized'], ['opticized','opticized','opticized','opticized'],
+    ['minimized','minimized','minimized','minimized'], ['barroquized','barroquized','barroquized','barroquized'],
+    ['glitcheado','glitched','glitched','glitched'], ['formalized','formalized','formalized','formalized'] ] },
   { k: 'destino', n: { es: 'destino', en: 'fate', fr: 'destin' }, v: [
     ['sin destino','sin destino','no fate yet','sans destin'], ['vendido','vendido','sold','vendu'],
     ['regalado','regalado','given away','offert'], ['prestado','prestado','on loan','prêté'], ['perdido','perdido','lost','perdu'],
@@ -101,7 +102,7 @@ const ORDEN_VALORES = {
   formato: ['horizontal','vertical','square','panoramic','irregular'],                                                // de lo común a lo raro
   procedimiento: ['dibujado','pintado','recortado o pegado','construido','transferido','fotografiado','escaneado','filmado','animado','sonorizado','programado','generado','encontrado','enmarcado'], // de la mano a la máquina
   estilo: ['davidiano','gauguiniano','matissiano','picassiano','dechiriquiano','magrittiano','dekooniano','gustoniano','lichtensteiniano','richteriano','naumaniano','laskeriano','sally','neuroesco'], // artistas, por nacimiento
-  corriente: ['expressionistic','popesque','cartoonesque','op','minimalistic','glitcheado','formalized'],
+  corriente: ['expressionized','popized','cartoonized','opticized','minimized','barroquized','glitcheado','formalized'],
   destino: ['sin destino','exhibido','publicado','rescatado','vendido','regalado','prestado','perdido','destruido','incierto','desconocido'],           // la vida de una obra
 };
 const ALFABETICAS = ['animo', 'motivo']; // sin orden natural: alfabético en cada idioma
@@ -178,7 +179,9 @@ function leerDireccion() {
     }
     return;
   }
-  for (const t of raw.split(/[+ ]/).filter(Boolean)) {
+  const ANTES = { expressionistic: 'expressionized', popesque: 'popized', cartoonesque: 'cartoonized', op: 'opticized', minimalistic: 'minimized', conceptualized: 'formalized' }; // enlaces viejos
+  for (let t of raw.split(/[+ ]/).filter(Boolean)) {
+    t = ANTES[t] || t;
     if (COL[t]) { lang = t; continue; }
     for (const c of CATEGORIAS) {
       const x = c.v.find(x => slug(x[2]) === t || slug(x[0]) === t);

@@ -326,5 +326,39 @@
    "260110a",
    "260419"
   ]
- }
+ },
+ "barroquized": {
+  "fecha": "23/12/2026",
+  "semillas": [
+   "211019 BARROQUE",
+   "250828 This is Really Serious y su colección"
+  ],
+  "criterio": "horror al vacío: la superficie entera está saturada por la acumulación de muchas formas, trazos, fragmentos o figuras que se enciman; no hay zona de descanso y el exceso domina la imagen. No cuenta el ruido o el glitch (grano uniforme), ni una imagen solo muy colorida.",
+  "deteccion": "densidad de bordes alta en todas las zonas (la cuarta zona más vacía también cargada) y variedad de color; luego juicio de la máquina que mira",
+  "obras": [
+   "250708b",
+   "250525b",
+   "250517c",
+   "200605",
+   "250707a",
+   "250907",
+   "250325",
+   "250902",
+   "250507b",
+   "250705c",
+   "250220a",
+   "250828",
+   "250831",
+   "220223",
+   "250507",
+   "250731d",
+   "250707b",
+   "220215a",
+   "250905",
+   "250830",
+   "220214"
+  ],
+  "nota": "BARROQUE, Levi's y Romantic Fervor no entran: su título o su colección son barrocos, su imagen no. La intención es un dato."
+ },
+ "nota_ized": "23/12/2026: toda la manera pasa a -ized y a control de la máquina, sin referencias del disco. La manera dice qué se le hizo a la imagen."
 }

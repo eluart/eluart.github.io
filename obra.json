@@ -5061,7 +5061,8 @@
   "sonido": true,
   "corriente": [
    "glitcheado"
-  ]
+  ],
+  "intenso": true
  },
  {
   "id": "250509b",
@@ -6145,7 +6146,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1UB14cXKmVBir73SbbjJZV8TbxawYeZcmX/5",
   "estilo": [],
-  "corriente": []
+  "corriente": [],
+  "intenso": true
  },
  {
   "id": "250419b04",
@@ -6247,7 +6249,8 @@
   ],
   "corriente": [
    "cartoonized"
-  ]
+  ],
+  "intenso": true
  },
  {
   "id": "250419b02",
@@ -6488,7 +6491,8 @@
   "sonido": true,
   "corriente": [
    "glitcheado"
-  ]
+  ],
+  "intenso": true
  },
  {
   "id": "250403c",
@@ -6669,7 +6673,8 @@
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1BoHfLRfpnGiBtFmw8ngEkuLjsYPUTPma8/2",
   "sonido": true,
-  "corriente": []
+  "corriente": [],
+  "intenso": true
  },
  {
   "id": "250327",
@@ -8374,7 +8379,8 @@
   "link": "https://objkt.com/tokens/KT1DGDKJAjqR6e32RKzVNzaEVnVnCTZJ1Bvh/2",
   "corriente": [
    "cartoonized"
-  ]
+  ],
+  "intenso": true
  },
  {
   "serie": "Fast and Cheap",
@@ -9781,7 +9787,8 @@
   "corriente": [
    "opticized",
    "popized"
-  ]
+  ],
+  "intenso": true
  },
  {
   "id": "250113a",

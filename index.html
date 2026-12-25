@@ -14,7 +14,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="noestilo.css?v=18">
+<link rel="stylesheet" href="noestilo.css?v=19">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -23,6 +23,7 @@
 <div id="idiomas">
   <a href="#" data-l="en">en</a> / <a href="#" data-l="fr">fr</a> / <a href="#" data-l="es">es</a>
   <a href="#" id="bocina" aria-label="sound"></a>
+  <span id="aviso" hidden><svg width="15" height="14" viewBox="0 0 15 14" aria-hidden="true"><path d="M7.5 1 L14 13 H1 Z" fill="#f5c400" stroke="#000" stroke-width="1" stroke-linejoin="round"/><path d="M4.3 9.4 Q7.5 6.6 10.7 9.4 Q7.5 12.2 4.3 9.4 Z" fill="#fff" stroke="#000" stroke-width=".8"/><circle cx="7.5" cy="9.4" r="1.1"/></svg></span>
 </div>
   
 <div id="paleta"></div>
@@ -117,9 +118,9 @@ function armarAnos() { // los años salen de las obras: un año sin obra no apar
 }
 
 const TEXTOS = {
-  es: { firma: 'reformateando desde 2026', rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'ed. abierta' : 'ed. ' + n, proc: 'proceso', sonido: 'sonido', expo: 'mostrada en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
-  en: { firma: 'reformatting since 2026', rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'open ed.' : 'ed. ' + n, proc: 'process', sonido: 'sound', expo: 'shown at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { firma: 'reformatage depuis 2026', rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'éd. ouverte' : 'éd. ' + n, proc: 'processus', sonido: 'son', expo: 'montrée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  es: { aviso: 'contiene imágenes con destellos', firma: 'reformateando desde 2026', rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'ed. abierta' : 'ed. ' + n, proc: 'proceso', sonido: 'sonido', expo: 'mostrada en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { aviso: 'contains flashing images', firma: 'reformatting since 2026', rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'open ed.' : 'ed. ' + n, proc: 'process', sonido: 'sound', expo: 'shown at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { aviso: 'contient des images clignotantes', firma: 'reformatage depuis 2026', rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'éd. ouverte' : 'éd. ' + n, proc: 'processus', sonido: 'son', expo: 'montrée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -377,6 +378,7 @@ function mostrarObras() {
   const sala = SALAS.find(x => x.exposicion === estado.exposicion);
   if (sala && Object.keys(estado).length === 1) {
     medir(sala.fotos.length);
+    document.getElementById('aviso').hidden = true;
     for (const f of sala.fotos) {
       const d = document.createElement('div'); d.className = 'obra';
       const i = document.createElement('img'); i.src = sala.carpeta + '/' + f; i.alt = estado.exposicion; i.loading = 'lazy';
@@ -388,6 +390,7 @@ function mostrarObras() {
   const elegidas = OBRAS.filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
   elegidas.sort((x, y) => y.id.localeCompare(x.id)); // por fecha: de la más nueva a la más antigua (el número es AAMMDD)
   medir(elegidas.length);
+  { const av = document.getElementById('aviso'); av.hidden = !elegidas.some(o => o.intenso); av.title = TEXTOS[lang].aviso; av.setAttribute('aria-label', TEXTOS[lang].aviso); } // ojo en triángulo: solo si en el cruce hay obras con destellos (herramientas/destellos.py)
   for (const o of elegidas) {
     const d = document.createElement('div');
     d.className = 'obra';

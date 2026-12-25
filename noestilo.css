@@ -67,5 +67,6 @@ body.oscuro a:hover { color: #ff0000; }
 #paleta .muestra.dry { background: #5a5a5a; }
 #paleta .muestra.smooth { background: linear-gradient(#f2f2f2, #333); }
 #paleta .muestra.rough { background: radial-gradient(#000 .7px, #ddd 1.2px) 0 0 / 3px 3px; }
+#paleta .muestra.intense { border: none; background: none; } #paleta .muestra.intense svg { width: 100%; height: 100%; display: block; }
 #paleta .muestra.pixelated { background: conic-gradient(#000 25%, #fff 0 50%, #000 0 75%, #fff 0) 0 0 / 5px 5px; }
 #bocina { margin-left: .6em; vertical-align: -.1em; } #aviso { margin-left: .5em; cursor: help; } #aviso-texto { margin-left: .4em; font-size: .85em; } .ojito svg { width: .9em; height: .85em; vertical-align: -.05em; } #aviso svg { vertical-align: middle; } #bocina svg { vertical-align: middle; }

@@ -5030,7 +5030,9 @@
    "blue",
    "red"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "intense"
+  ],
   "estilo": [],
   "animo": [
    "nervous"
@@ -6118,7 +6120,9 @@
    "blue",
    "green"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "intense"
+  ],
   "animo": [
    "nervous"
   ],
@@ -6216,7 +6220,8 @@
    "yellow"
   ],
   "cualidad": [
-   "bright"
+   "bright",
+   "intense"
   ],
   "animo": [
    "nervous"
@@ -6459,6 +6464,7 @@
    "blue"
   ],
   "cualidad": [
+   "intense",
    "rough"
   ],
   "estilo": [],
@@ -6643,6 +6649,7 @@
    "orange"
   ],
   "cualidad": [
+   "intense",
    "rough"
   ],
   "estilo": [],
@@ -8347,8 +8354,9 @@
    "magenta"
   ],
   "cualidad": [
-   "pixelated",
-   "dark"
+   "dark",
+   "intense",
+   "pixelated"
   ],
   "estilo": [
    "picassiano"
@@ -9758,7 +9766,9 @@
    "red",
    "orange"
   ],
-  "cualidad": [],
+  "cualidad": [
+   "intense"
+  ],
   "estilo": [
    "warholiano"
   ],

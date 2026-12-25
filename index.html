@@ -14,7 +14,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="noestilo.css?v=20">
+<link rel="stylesheet" href="noestilo.css?v=21">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -49,7 +49,7 @@ const CATEGORIAS = [
     // Columna lateral (21/12/2026): primero el tono (vivo → pálido → apagado → oscuro), luego la superficie.
     ['bright','vivo','bright','vif'], ['pale','pálido','pale','pâle'], ['muted','apagado','muted','sourd'], ['dark','oscuro','dark','sombre'],
     ['glossy','brillante','glossy','brillant'], ['dry','seco','dry','sec'],
-    ['smooth','liso','smooth','lisse'], ['rough','áspero','rough','rugueux'], ['pixelated','pixeleado','pixelated','pixélisé'] ] },
+    ['smooth','liso','smooth','lisse'], ['rough','áspero','rough','rugueux'], ['pixelated','pixeleado','pixelated','pixélisé'], ['intense','intenso','intense','intense'] ] },
   { k: 'animo', n: { es: 'ánimo', en: 'mood', fr: 'humeur' }, v: [
     // En espectro, de lo luminoso a lo oscuro (21/12/2026): :) -_- :') ._. :( o_O
     ['happy','feliz','happy','heureux'], ['calm','tranquilo','calm','calme'],
@@ -99,7 +99,7 @@ const CATEGORIAS = [
 const ORDEN_CATEGORIAS = ['color', 'ano', 'procedimiento', 'formato', 'estilo', 'corriente', 'cualidad', 'motivo', 'animo', 'destino', 'exposicion'];
 const ORDEN_VALORES = {
   color: ['white','gray','black','blue','cyan','green','lemon-lime','yellow','orange','red','magenta','pink','blush'], // neutros y espectro: la paleta lateral se lee como carta de color
-  cualidad: ['bright','pale','muted','dark','glossy','dry','smooth','rough','pixelated'],                                       // tono (vivo → oscuro), luego superficie
+  cualidad: ['bright','pale','muted','dark','glossy','dry','smooth','rough','pixelated','intense'],                                       // tono (vivo → oscuro), luego superficie
   formato: ['horizontal','vertical','square','panoramic','irregular'],                                                // de lo común a lo raro
   procedimiento: ['dibujado','pintado','recortado o pegado','construido','transferido','fotografiado','escaneado','filmado','animado','sonorizado','programado','generado','encontrado','enmarcado'], // de la mano a la máquina
   estilo: ['davidiano','gauguiniano','matissiano','picassiano','dechiriquiano','magrittiano','dekooniano','gustoniano','lichtensteiniano','richteriano','naumaniano','laskeriano','sally','neuroesco'], // artistas, por nacimiento
@@ -259,6 +259,7 @@ function dibujar() {
       const m = document.createElement('span'); m.className = 'muestra ' + k + ' ' + x[0];
       if (k === 'color') m.style.background = FONDOS[x[0]];
       if (k === 'animo') m.textContent = CARAS[x[0]];
+      if (x[0] === 'intense') m.innerHTML = OJO; // destellos: el mismo ojo del aviso
       l.append(r, m); grupo.appendChild(l);
     }
     pal.appendChild(grupo);

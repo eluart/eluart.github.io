@@ -79,7 +79,7 @@ const CATEGORIAS = [
   { k: 'estilo', n: { es: 'influencia', en: 'influence', fr: 'influence' }, v: [
     ['davidiano','davidiano','Davidian','davidien'], ['gauguiniano','gauguiniano','Gauguinesque','gauguinien'],
     ['matissiano','matissiano','Matissean','matissien'], ['picassiano','picassiano','Picassoesque','picassien'], ['dechiriquiano','dechiriquiano','de Chirico-esque','dechiriquien'], ['magrittiano','magrittiano','Magrittean','magrittien'], ['dekooniano','dekooniano','de Kooningesque','dekooningien'],
-    ['gustoniano','gustoniano','Gustonian','gustonien'], ['lichtensteiniano','lichtensteiniano','Lichtensteinian','lichtensteinien'], ['richteriano','richteriano','Richterian','richtérien'], ['naumaniano','naumaniano','Naumanesque','naumanien'], ['laskeriano','laskiano','Laskian','laskien'], ['sally','Sally','Sally','Sally'], ['neuroesco','neuroesco','Neuroesque','neuroesque'], ['warholiano','warholiano','Warholian','warholien'], ['baldessariano','baldessariano','Baldessarian','baldessarien'], ['beckmanniano','beckmanniano','Beckmannesque','beckmannien'] ] }, // Neuroesque (21/12/2026): a la manera de Neurocolor, que compró Nos Imitamos
+    ['gustoniano','gustoniano','Gustonian','gustonien'], ['lichtensteiniano','lichtensteiniano','Lichtensteinian','lichtensteinien'], ['richteriano','richteriano','Richterian','richtérien'], ['naumaniano','naumaniano','Naumanesque','naumanien'], ['laskeriano','laskiano','Laskian','laskien'], ['sally','salleano','Sallean','sallien'], ['neuroesco','neuroesco','Neuroesque','neuroesque'], ['warholiano','warholiano','Warholian','warholien'], ['baldessariano','baldessariano','Baldessarian','baldessarien'], ['beckmanniano','beckmanniano','Beckmannesque','beckmannien'] ] }, // Neuroesque (21/12/2026): a la manera de Neurocolor, que compró Nos Imitamos
   // Manera (21/12/2026; antes corriente/movement). La clave interna sigue siendo 'corriente'.
   // 23/12/2026: toda la manera pasa a -ized y a control de la máquina (criterio escrito en herramientas/manera_vision.json, sin referencias del disco): no dice qué es la obra sino qué se le hizo a la imagen.
   { k: 'corriente', n: { es: 'manera', en: 'manner', fr: 'manière' }, v: [
@@ -181,7 +181,7 @@ function leerDireccion() {
     }
     return;
   }
-  const ANTES = { expressionistic: 'expressionized', popesque: 'popized', cartoonesque: 'cartoonized', op: 'opticized', minimalistic: 'minimized', conceptualized: 'formalized' }; // enlaces viejos
+  const ANTES = { expressionistic: 'expressionized', popesque: 'popized', cartoonesque: 'cartoonized', op: 'opticized', minimalistic: 'minimized', conceptualized: 'formalized', sally: 'sallean' }; // enlaces viejos
   for (let t of raw.split(/[+ ]/).filter(Boolean)) {
     t = ANTES[t] || t;
     if (COL[t]) { lang = t; continue; }

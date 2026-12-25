@@ -1410,7 +1410,8 @@
    "nervous"
   ],
   "motivo": [
-   "still life"
+   "still life",
+   "abstract"
   ],
   "formato": [
    "square"
@@ -2878,7 +2879,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [
    "nervous"
@@ -3022,7 +3024,8 @@
   ],
   "motivo": [
    "architecture",
-   "figure"
+   "figure",
+   "abstract"
   ],
   "formato": [
    "horizontal"
@@ -3067,7 +3070,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [
    "nervous"
@@ -3209,7 +3213,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [
    "nervous"
@@ -3254,7 +3259,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [
    "nervous"
@@ -3392,7 +3398,8 @@
    "nervous"
   ],
   "motivo": [
-   "architecture"
+   "architecture",
+   "abstract"
   ],
   "formato": [
    "horizontal"
@@ -3482,7 +3489,8 @@
   "cualidad": [],
   "estilo": [],
   "motivo": [
-   "interior"
+   "interior",
+   "abstract"
   ],
   "animo": [
    "nervous"
@@ -4103,7 +4111,8 @@
    "nervous"
   ],
   "motivo": [
-   "architecture"
+   "architecture",
+   "abstract"
   ],
   "formato": [
    "horizontal"
@@ -4242,7 +4251,8 @@
   "cualidad": [],
   "estilo": [],
   "motivo": [
-   "figure"
+   "figure",
+   "abstract"
   ],
   "animo": [
    "nervous"
@@ -4291,7 +4301,8 @@
   "estilo": [],
   "animo": [],
   "motivo": [
-   "architecture"
+   "architecture",
+   "abstract"
   ],
   "formato": [
    "horizontal"
@@ -4335,7 +4346,8 @@
    "pale"
   ],
   "motivo": [
-   "architecture"
+   "architecture",
+   "abstract"
   ],
   "formato": [
    "vertical"
@@ -4433,7 +4445,8 @@
    "nervous"
   ],
   "motivo": [
-   "figure"
+   "figure",
+   "abstract"
   ],
   "formato": [
    "square"
@@ -5102,9 +5115,7 @@
    "blush"
   ],
   "cualidad": [],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "formato": [
    "horizontal"
   ],
@@ -5149,7 +5160,8 @@
    "nervous"
   ],
   "motivo": [
-   "still life"
+   "still life",
+   "abstract"
   ],
   "formato": [
    "horizontal"
@@ -6083,9 +6095,7 @@
   "animo": [
    "nervous"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "formato": [
    "square"
   ],
@@ -6275,7 +6285,8 @@
    "dark"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "formato": [
    "horizontal"
@@ -6318,9 +6329,7 @@
   "animo": [
    "nervous"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "formato": [
    "horizontal"
   ],
@@ -6591,7 +6600,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "architecture"
+   "architecture",
+   "abstract"
   ],
   "animo": [],
   "formato": [
@@ -8172,7 +8182,8 @@
    "nervous"
   ],
   "motivo": [
-   "portrait"
+   "portrait",
+   "abstract"
   ],
   "formato": [
    "square"
@@ -8872,9 +8883,7 @@
   "animo": [
    "calm"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "formato": [
    "square"
   ],
@@ -8921,9 +8930,7 @@
   "animo": [
    "calm"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "formato": [
    "square"
   ],
@@ -8971,9 +8978,7 @@
   "animo": [
    "calm"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "formato": [
    "square"
   ],
@@ -9020,9 +9025,7 @@
   "animo": [
    "calm"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "formato": [
    "square"
   ],
@@ -10609,9 +10612,7 @@
    "smooth"
   ],
   "estilo": [],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [],
   "formato": [
    "square"
@@ -11242,9 +11243,7 @@
   "estilo": [
    "magrittiano"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "calm"
   ],
@@ -11332,9 +11331,7 @@
    "glossy"
   ],
   "estilo": [],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [],
   "formato": [
    "square"
@@ -11663,7 +11660,8 @@
    "dekooniano"
   ],
   "motivo": [
-   "figure"
+   "figure",
+   "abstract"
   ],
   "animo": [
    "nervous"
@@ -11712,9 +11710,7 @@
    "dekooniano",
    "gustoniano"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "sad"
   ],
@@ -11759,7 +11755,8 @@
    "dekooniano"
   ],
   "motivo": [
-   "figure"
+   "figure",
+   "abstract"
   ],
   "animo": [],
   "formato": [
@@ -12281,7 +12278,8 @@
   "estilo": [],
   "motivo": [
    "architecture",
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [
    "calm"
@@ -12328,7 +12326,8 @@
    "richteriano"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [
    "calm"
@@ -12375,7 +12374,8 @@
    "richteriano"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [
    "calm"
@@ -12424,7 +12424,8 @@
    "richteriano"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [
    "calm"
@@ -13435,7 +13436,8 @@
   ],
   "motivo": [
    "architecture",
-   "interior"
+   "interior",
+   "abstract"
   ],
   "formato": [
    "square"
@@ -13478,7 +13480,8 @@
    "nervous"
   ],
   "motivo": [
-   "architecture"
+   "architecture",
+   "abstract"
   ],
   "formato": [
    "square"
@@ -13625,7 +13628,8 @@
    "nervous"
   ],
   "motivo": [
-   "architecture"
+   "architecture",
+   "abstract"
   ],
   "formato": [
    "square"
@@ -13892,9 +13896,7 @@
    "bright"
   ],
   "estilo": [],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "nervous"
   ],
@@ -13939,9 +13941,7 @@
    "bright"
   ],
   "estilo": [],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "nervous"
   ],
@@ -14069,9 +14069,7 @@
    "rough"
   ],
   "estilo": [],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "sad"
   ],
@@ -14114,9 +14112,7 @@
    "rough"
   ],
   "estilo": [],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "calm"
   ],
@@ -14249,9 +14245,7 @@
    "bright"
   ],
   "estilo": [],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "happy"
   ],
@@ -15549,7 +15543,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [],
   "formato": [
@@ -15596,7 +15591,8 @@
    "dekooniano"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [
    "nervous"
@@ -16567,7 +16563,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "still life"
+   "still life",
+   "abstract"
   ],
   "animo": [
    "nervous"
@@ -17043,7 +17040,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "still life"
+   "still life",
+   "abstract"
   ],
   "animo": [],
   "formato": [
@@ -17124,7 +17122,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "animo": [],
   "formato": [
@@ -17243,7 +17242,8 @@
   "cualidad": [],
   "estilo": [],
   "motivo": [
-   "architecture"
+   "architecture",
+   "abstract"
   ],
   "animo": [],
   "formato": [
@@ -17320,7 +17320,8 @@
   "cualidad": [],
   "estilo": [],
   "motivo": [
-   "architecture"
+   "architecture",
+   "abstract"
   ],
   "animo": [
    "calm"
@@ -18045,7 +18046,6 @@
   ],
   "animo": [],
   "motivo": [
-   "abstract",
    "architecture"
   ],
   "formato": [
@@ -19408,7 +19408,8 @@
    "calm"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "formato": [
    "horizontal"
@@ -20087,7 +20088,8 @@
   ],
   "motivo": [
    "architecture",
-   "panorama"
+   "panorama",
+   "abstract"
   ],
   "formato": [
    "horizontal",
@@ -20143,9 +20145,7 @@
   "exhibicion": [
    "Mobileye, Užice (Serbia), 2007"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "nervous"
   ],
@@ -20496,9 +20496,7 @@
   "exhibicion": [
    "Mobileye, Užice (Serbia), 2007"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "bored"
   ],
@@ -20586,9 +20584,7 @@
   "exhibicion": [
    "Mobileye, Užice (Serbia), 2007"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "bored"
   ],
@@ -20629,9 +20625,7 @@
   "exhibicion": [
    "Mobileye, Užice (Serbia), 2007"
   ],
-  "motivo": [
-   "abstract"
-  ],
+  "motivo": [],
   "animo": [
    "bored"
   ],
@@ -20748,7 +20742,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "figure"
+   "figure",
+   "abstract"
   ],
   "animo": [],
   "formato": [
@@ -21285,7 +21280,8 @@
   ],
   "motivo": [
    "landscape",
-   "panorama"
+   "panorama",
+   "abstract"
   ],
   "formato": [
    "horizontal",
@@ -21410,7 +21406,8 @@
    "calm"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "procedimiento": [
    "pintado"
@@ -21457,7 +21454,8 @@
    "calm"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "procedimiento": [
    "pintado"
@@ -21552,7 +21550,8 @@
   ],
   "motivo": [
    "landscape",
-   "panorama"
+   "panorama",
+   "abstract"
   ],
   "formato": [
    "horizontal",
@@ -21639,7 +21638,8 @@
    "calm"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "procedimiento": [
    "pintado"
@@ -21777,7 +21777,8 @@
    "calm"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "formato": [
    "vertical"
@@ -21965,7 +21966,8 @@
    "dry"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "abstract"
   ],
   "formato": [
    "vertical"

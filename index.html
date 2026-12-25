@@ -195,7 +195,32 @@ function escribirDireccion() {
   if (lang !== 'en') t.push(lang);
   for (const c of CATEGORIAS) if (estado[c.k]) { const x = c.v.find(x => x[0] === estado[c.k]); t.push(slug(x ? x[2] : estado[c.k])); }
   history.replaceState(null, '', t.length ? '?' + t.join('+') : location.pathname);
+  contarCruce();
 }
+
+// Visitas (GoatCounter, sin cookies): cada cruce en que alguien se detiene 2 s cuenta como vista;
+// al salir se manda cuánto tiempo estuvo y cuántos cruces hizo (en rangos, sin identificar a nadie).
+const VISITA = { inicio: Date.now(), cruces: 0, ultimo: location.pathname + location.search, enviado: false };
+let relojCruce = null;
+function contarCruce() {
+  clearTimeout(relojCruce);
+  relojCruce = setTimeout(() => {
+    const p = location.pathname + location.search;
+    if (p === VISITA.ultimo || !window.goatcounter || !window.goatcounter.count) return;
+    VISITA.ultimo = p; VISITA.cruces++;
+    window.goatcounter.count({ path: p, title: document.title });
+  }, 2000);
+}
+function rango(x, cortes, nombres) { for (let i = 0; i < cortes.length; i++) if (x < cortes[i]) return nombres[i]; return nombres[nombres.length - 1]; }
+function despedida() {
+  if (VISITA.enviado || !window.goatcounter || !window.goatcounter.count) return;
+  VISITA.enviado = true;
+  const s = (Date.now() - VISITA.inicio) / 1000;
+  window.goatcounter.count({ path: 'tiempo-' + rango(s, [10, 30, 60, 180, 600], ['0-10s', '10-30s', '30s-1min', '1-3min', '3-10min', '10min+']), title: 'tiempo en el sitio', event: true });
+  window.goatcounter.count({ path: 'cruces-' + rango(VISITA.cruces, [1, 3, 6, 11, 21], ['0', '1-2', '3-5', '6-10', '11-20', '21+']), title: 'cruces por visita', event: true });
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') despedida(); });
+addEventListener('pagehide', despedida);
 
 const VISTOS = ['color', 'formato', 'cualidad', 'animo']; // lo que se ve: en la columna lateral, sin nombre
 // Ánimo como emoticón de texto (21/12/2026): hecho de teclado, igual en todo aparato; nada de emojis del sistema.

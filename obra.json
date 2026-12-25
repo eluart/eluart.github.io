@@ -11,9 +11,7 @@
    "2026"
   ],
   "color": [
-   "magenta",
-   "pink",
-   "red"
+   "magenta"
   ],
   "cualidad": [
    "bright"
@@ -204,9 +202,7 @@
    "2026"
   ],
   "color": [
-   "pink",
-   "magenta",
-   "orange"
+   "pink"
   ],
   "cualidad": [
    "smooth",
@@ -252,9 +248,7 @@
    "2026"
   ],
   "color": [
-   "cyan",
-   "pink",
-   "magenta"
+   "cyan"
   ],
   "cualidad": [
    "rough",
@@ -300,8 +294,7 @@
    "2026"
   ],
   "color": [
-   "green",
-   "pink"
+   "green"
   ],
   "cualidad": [
    "rough",
@@ -349,9 +342,7 @@
    "2026"
   ],
   "color": [
-   "pink",
-   "cyan",
-   "magenta"
+   "pink"
   ],
   "cualidad": [
    "bright"
@@ -398,9 +389,7 @@
    "2026"
   ],
   "color": [
-   "blue",
-   "magenta",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "bright"
@@ -447,9 +436,7 @@
    "2026"
   ],
   "color": [
-   "cyan",
-   "blue",
-   "red"
+   "cyan"
   ],
   "cualidad": [
    "bright"
@@ -537,7 +524,6 @@
    "2026"
   ],
   "color": [
-   "orange",
    "red"
   ],
   "cualidad": [
@@ -582,8 +568,7 @@
    "2026"
   ],
   "color": [
-   "black",
-   "gray"
+   "black"
   ],
   "cualidad": [
    "smooth",
@@ -674,8 +659,7 @@
    "2026"
   ],
   "color": [
-   "orange",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "muted"
@@ -719,9 +703,7 @@
    "2026"
   ],
   "color": [
-   "yellow",
-   "blue",
-   "orange"
+   "yellow"
   ],
   "cualidad": [],
   "animo": [],
@@ -764,9 +746,7 @@
    "2026"
   ],
   "color": [
-   "cyan",
-   "yellow",
-   "orange"
+   "cyan"
   ],
   "cualidad": [
    "muted"
@@ -810,8 +790,7 @@
    "2026"
   ],
   "color": [
-   "orange",
-   "blush"
+   "orange"
   ],
   "cualidad": [
    "rough",
@@ -903,8 +882,7 @@
    "2026"
   ],
   "color": [
-   "yellow",
-   "orange"
+   "yellow"
   ],
   "cualidad": [
    "rough",
@@ -953,8 +931,7 @@
    "2026"
   ],
   "color": [
-   "black",
-   "gray"
+   "black"
   ],
   "cualidad": [
    "smooth",
@@ -1006,8 +983,7 @@
    "2026"
   ],
   "color": [
-   "black",
-   "gray"
+   "black"
   ],
   "cualidad": [
    "smooth",
@@ -1105,8 +1081,7 @@
    "2026"
   ],
   "color": [
-   "black",
-   "gray"
+   "black"
   ],
   "cualidad": [
    "smooth",
@@ -1201,8 +1176,7 @@
    "2026"
   ],
   "color": [
-   "black",
-   "gray"
+   "black"
   ],
   "cualidad": [
    "smooth",
@@ -1251,8 +1225,7 @@
    "2026"
   ],
   "color": [
-   "black",
-   "gray"
+   "black"
   ],
   "cualidad": [],
   "estilo": [
@@ -1436,9 +1409,7 @@
    "2025"
   ],
   "color": [
-   "gray",
-   "black",
-   "white"
+   "gray"
   ],
   "cualidad": [
    "glossy"
@@ -1479,9 +1450,7 @@
    "2025"
   ],
   "color": [
-   "gray",
-   "black",
-   "white"
+   "gray"
   ],
   "cualidad": [
    "glossy"
@@ -1605,8 +1574,7 @@
    "2025"
   ],
   "color": [
-   "cyan",
-   "yellow"
+   "cyan"
   ],
   "cualidad": [
    "rough"
@@ -1653,8 +1621,7 @@
    "2025"
   ],
   "color": [
-   "pink",
-   "magenta"
+   "pink"
   ],
   "cualidad": [],
   "estilo": [
@@ -1749,9 +1716,7 @@
    "2025"
   ],
   "color": [
-   "yellow",
-   "red",
-   "orange"
+   "yellow"
   ],
   "cualidad": [
    "rough",
@@ -1801,9 +1766,7 @@
    "2025"
   ],
   "color": [
-   "yellow",
-   "orange",
-   "red"
+   "yellow"
   ],
   "cualidad": [
    "rough",
@@ -1853,9 +1816,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "green",
-   "red"
+   "orange"
   ],
   "cualidad": [
    "rough",
@@ -1904,8 +1865,7 @@
    "2025"
   ],
   "color": [
-   "pink",
-   "blush"
+   "pink"
   ],
   "cualidad": [],
   "estilo": [
@@ -2002,9 +1962,7 @@
    "01.jpg"
   ],
   "color": [
-   "green",
-   "yellow",
-   "orange"
+   "green"
   ],
   "cualidad": [],
   "motivo": [
@@ -2049,9 +2007,7 @@
    "01.jpg"
   ],
   "color": [
-   "blue",
-   "blush",
-   "red"
+   "blue"
   ],
   "cualidad": [
    "glossy"
@@ -2088,9 +2044,7 @@
    "2025"
   ],
   "color": [
-   "yellow",
-   "cyan",
-   "orange"
+   "yellow"
   ],
   "cualidad": [],
   "estilo": [],
@@ -2144,9 +2098,7 @@
    "02.mp4"
   ],
   "color": [
-   "yellow",
-   "orange",
-   "lemon-lime"
+   "yellow"
   ],
   "cualidad": [],
   "motivo": [
@@ -2187,8 +2139,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "red"
+   "green"
   ],
   "cualidad": [
    "rough"
@@ -2236,8 +2187,7 @@
    "2025"
   ],
   "color": [
-   "white",
-   "gray"
+   "white"
   ],
   "cualidad": [
    "pale"
@@ -2335,9 +2285,7 @@
    "2025"
   ],
   "color": [
-   "yellow",
-   "magenta",
-   "cyan"
+   "yellow"
   ],
   "cualidad": [],
   "estilo": [
@@ -2386,9 +2334,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "green",
-   "blue"
+   "orange"
   ],
   "cualidad": [],
   "estilo": [],
@@ -2432,8 +2378,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "blue"
+   "orange"
   ],
   "cualidad": [
    "dry"
@@ -2527,9 +2472,7 @@
    "2025"
   ],
   "color": [
-   "pink",
-   "blue",
-   "orange"
+   "pink"
   ],
   "cualidad": [],
   "estilo": [],
@@ -2570,8 +2513,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "orange"
+   "blue"
   ],
   "cualidad": [],
   "estilo": [
@@ -2716,9 +2658,7 @@
    "01.jpg"
   ],
   "color": [
-   "lemon-lime",
-   "green",
-   "yellow"
+   "lemon-lime"
   ],
   "motivo": [
    "figure"
@@ -2755,9 +2695,7 @@
    "2025"
   ],
   "color": [
-   "magenta",
-   "pink",
-   "yellow"
+   "magenta"
   ],
   "cualidad": [
    "pixelated",
@@ -2845,9 +2783,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "lemon-lime",
-   "yellow"
+   "green"
   ],
   "cualidad": [
    "rough",
@@ -2895,9 +2831,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "orange",
-   "blue"
+   "red"
   ],
   "cualidad": [
    "rough",
@@ -2945,8 +2879,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "magenta"
+   "blue"
   ],
   "cualidad": [
    "rough"
@@ -2993,8 +2926,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "magenta"
+   "blue"
   ],
   "cualidad": [
    "rough"
@@ -3041,8 +2973,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "red"
+   "orange"
   ],
   "cualidad": [
    "pixelated"
@@ -3089,9 +3020,7 @@
    "2025"
   ],
   "color": [
-   "magenta",
-   "pink",
-   "blue"
+   "magenta"
   ],
   "cualidad": [
    "rough"
@@ -3137,8 +3066,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "blue"
+   "green"
   ],
   "cualidad": [
    "rough"
@@ -3185,8 +3113,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "cyan"
+   "green"
   ],
   "cualidad": [
    "rough"
@@ -3556,8 +3483,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "magenta"
+   "blue"
   ],
   "cualidad": [],
   "estilo": [],
@@ -3602,7 +3528,6 @@
    "2025"
   ],
   "color": [
-   "pink",
    "orange"
   ],
   "cualidad": [
@@ -3651,8 +3576,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "cyan"
+   "blue"
   ],
   "cualidad": [],
   "estilo": [],
@@ -3794,8 +3718,7 @@
   ],
   "color": [
    "black",
-   "white",
-   "gray"
+   "white"
   ],
   "cualidad": [
    "dark"
@@ -3894,8 +3817,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "red"
+   "orange"
   ],
   "cualidad": [],
   "estilo": [
@@ -3944,8 +3866,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "rough",
@@ -4043,8 +3964,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "pale"
@@ -4089,9 +4009,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "green",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "pixelated"
@@ -4138,8 +4056,7 @@
    "2025"
   ],
   "color": [
-   "gray",
-   "white"
+   "gray"
   ],
   "cualidad": [
    "dry"
@@ -4185,9 +4102,7 @@
    "2025"
   ],
   "color": [
-   "cyan",
-   "magenta",
-   "orange"
+   "cyan"
   ],
   "cualidad": [
    "pixelated"
@@ -4235,8 +4150,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "green"
+   "blue"
   ],
   "cualidad": [
    "pixelated"
@@ -4285,7 +4199,6 @@
    "2025"
   ],
   "color": [
-   "magenta",
    "green"
   ],
   "cualidad": [
@@ -4334,8 +4247,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "blue"
+   "orange"
   ],
   "cualidad": [],
   "estilo": [],
@@ -4381,9 +4293,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "magenta",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "rough"
@@ -4474,8 +4384,7 @@
    "2025"
   ],
   "color": [
-   "pink",
-   "red"
+   "pink"
   ],
   "cualidad": [
    "rough",
@@ -4524,8 +4433,7 @@
    "2025"
   ],
   "color": [
-   "magenta",
-   "blue"
+   "magenta"
   ],
   "cualidad": [
    "rough"
@@ -4574,8 +4482,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "red"
+   "green"
   ],
   "cualidad": [
    "rough"
@@ -4623,8 +4530,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "cyan"
+   "green"
   ],
   "cualidad": [
    "pixelated",
@@ -4674,8 +4580,7 @@
    "2025"
   ],
   "color": [
-   "magenta",
-   "pink"
+   "magenta"
   ],
   "cualidad": [],
   "estilo": [],
@@ -4721,8 +4626,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "pixelated",
@@ -4772,8 +4676,7 @@
    "2025"
   ],
   "color": [
-   "cyan",
-   "green"
+   "cyan"
   ],
   "cualidad": [
    "pixelated",
@@ -4823,8 +4726,7 @@
    "2025"
   ],
   "color": [
-   "magenta",
-   "pink"
+   "magenta"
   ],
   "cualidad": [
    "pixelated",
@@ -4874,8 +4776,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "blush"
+   "orange"
   ],
   "cualidad": [],
   "estilo": [
@@ -4923,8 +4824,7 @@
    "2025"
   ],
   "color": [
-   "magenta",
-   "blue"
+   "magenta"
   ],
   "cualidad": [
    "pixelated",
@@ -4974,8 +4874,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "smooth",
@@ -5027,8 +4926,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "red"
+   "blue"
   ],
   "cualidad": [
    "intense"
@@ -5078,9 +4976,7 @@
    "2025"
   ],
   "color": [
-   "magenta",
-   "red",
-   "pink"
+   "magenta"
   ],
   "cualidad": [
    "smooth",
@@ -5128,9 +5024,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "red",
-   "pink"
+   "orange"
   ],
   "cualidad": [],
   "estilo": [],
@@ -5222,9 +5116,7 @@
   "serie": "VIDEOGIF's 720x480 px",
   "carpeta": "obra/250507b_TheUltimateThinkingProcess",
   "color": [
-   "blush",
-   "red",
-   "orange"
+   "blush"
   ],
   "cualidad": [],
   "motivo": [
@@ -5314,9 +5206,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "blush",
-   "green"
+   "orange"
   ],
   "cualidad": [
    "rough"
@@ -5366,8 +5256,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "blush"
+   "green"
   ],
   "cualidad": [
    "bright"
@@ -5513,8 +5402,7 @@
    "2025"
   ],
   "color": [
-   "white",
-   "gray"
+   "blush"
   ],
   "cualidad": [],
   "estilo": [],
@@ -5737,8 +5625,7 @@
    "2025"
   ],
   "color": [
-   "lemon-lime",
-   "magenta"
+   "lemon-lime"
   ],
   "cualidad": [],
   "estilo": [],
@@ -6069,8 +5956,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "yellow"
+   "orange"
   ],
   "cualidad": [],
   "animo": [
@@ -6117,8 +6003,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "green"
+   "blue"
   ],
   "cualidad": [
    "intense"
@@ -6165,9 +6050,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "magenta",
-   "orange"
+   "green"
   ],
   "cualidad": [
    "bright"
@@ -6215,9 +6098,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "orange",
-   "yellow"
+   "green"
   ],
   "cualidad": [
    "bright",
@@ -6269,9 +6150,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "cyan",
-   "magenta"
+   "green"
   ],
   "cualidad": [],
   "animo": [
@@ -6317,8 +6196,7 @@
    "2025"
   ],
   "color": [
-   "cyan",
-   "magenta"
+   "cyan"
   ],
   "cualidad": [
    "bright"
@@ -6368,9 +6246,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "blush",
-   "blue"
+   "orange"
   ],
   "cualidad": [],
   "estilo": [],
@@ -6460,8 +6336,7 @@
    "2025"
   ],
   "color": [
-   "magenta",
-   "blue"
+   "magenta"
   ],
   "cualidad": [
    "intense",
@@ -6512,8 +6387,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "orange"
+   "green"
   ],
   "cualidad": [],
   "estilo": [],
@@ -6555,8 +6429,7 @@
    "2025"
   ],
   "color": [
-   "yellow",
-   "blue"
+   "yellow"
   ],
   "cualidad": [],
   "estilo": [],
@@ -6694,9 +6567,7 @@
    "2025"
   ],
   "color": [
-   "yellow",
-   "orange",
-   "blush"
+   "orange"
   ],
   "cualidad": [],
   "estilo": [],
@@ -6789,9 +6660,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "red",
-   "blue"
+   "orange"
   ],
   "cualidad": [
    "glossy"
@@ -6883,8 +6752,7 @@
    "2024"
   ],
   "color": [
-   "orange",
-   "blush"
+   "orange"
   ],
   "cualidad": [
    "dry",
@@ -6980,8 +6848,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "green"
+   "orange"
   ],
   "cualidad": [
    "rough",
@@ -7117,9 +6984,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "lemon-lime",
-   "yellow"
+   "red"
   ],
   "cualidad": [
    "glossy"
@@ -7163,8 +7028,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "lemon-lime"
+   "red"
   ],
   "cualidad": [
    "muted"
@@ -7211,8 +7075,7 @@
    "2025"
   ],
   "color": [
-   "black",
-   "gray"
+   "black"
   ],
   "cualidad": [
    "dry"
@@ -7308,8 +7171,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "red"
+   "orange"
   ],
   "cualidad": [
    "smooth"
@@ -7358,8 +7220,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "blue"
+   "red"
   ],
   "cualidad": [],
   "estilo": [],
@@ -7399,9 +7260,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "magenta",
-   "green"
+   "blue"
   ],
   "cualidad": [],
   "estilo": [],
@@ -7445,8 +7304,7 @@
    "2025"
   ],
   "color": [
-   "orange",
-   "green"
+   "orange"
   ],
   "cualidad": [],
   "estilo": [],
@@ -7534,9 +7392,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "cyan",
-   "yellow"
+   "blue"
   ],
   "cualidad": [],
   "estilo": [],
@@ -7581,8 +7437,7 @@
    "2025"
   ],
   "color": [
-   "magenta",
-   "blue"
+   "magenta"
   ],
   "cualidad": [
    "glossy"
@@ -7673,9 +7528,7 @@
    "2025"
   ],
   "color": [
-   "cyan",
-   "blue",
-   "orange"
+   "cyan"
   ],
   "cualidad": [
    "muted"
@@ -7725,7 +7578,8 @@
    "2025"
   ],
   "color": [
-   "black"
+   "orange",
+   "cyan"
   ],
   "cualidad": [
    "dark"
@@ -7913,9 +7767,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "green",
-   "magenta"
+   "blue"
   ],
   "cualidad": [
    "pixelated",
@@ -7963,8 +7815,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "bright"
@@ -8059,8 +7910,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "magenta"
+   "blue"
   ],
   "cualidad": [
    "bright"
@@ -8107,8 +7957,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "bright"
@@ -8202,9 +8051,7 @@
    "2025"
   ],
   "color": [
-   "yellow",
-   "blue",
-   "cyan"
+   "yellow"
   ],
   "cualidad": [
    "pixelated",
@@ -8252,8 +8099,7 @@
    "2025"
   ],
   "color": [
-   "cyan",
-   "magenta"
+   "cyan"
   ],
   "cualidad": [
    "pixelated"
@@ -8308,9 +8154,7 @@
    "01.mp4"
   ],
   "color": [
-   "red",
-   "pink",
-   "orange"
+   "red"
   ],
   "motivo": [
    "figure"
@@ -8349,9 +8193,7 @@
    "2025"
   ],
   "color": [
-   "yellow",
-   "cyan",
-   "magenta"
+   "yellow"
   ],
   "cualidad": [
    "dark",
@@ -8410,9 +8252,7 @@
    "01.gif"
   ],
   "color": [
-   "blue",
-   "green",
-   "red"
+   "blue"
   ],
   "cualidad": [
    "dark"
@@ -8547,9 +8387,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "magenta",
-   "cyan"
+   "red"
   ],
   "cualidad": [
    "smooth",
@@ -8643,9 +8481,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "yellow",
-   "lemon-lime"
+   "blue"
   ],
   "cualidad": [
    "glossy",
@@ -8691,9 +8527,7 @@
    "2025"
   ],
   "color": [
-   "magenta",
-   "green",
-   "blue"
+   "magenta"
   ],
   "cualidad": [
    "bright"
@@ -8738,8 +8572,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "red"
+   "green"
   ],
   "cualidad": [
    "glossy"
@@ -8784,8 +8617,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "cyan"
+   "green"
   ],
   "cualidad": [
    "pixelated"
@@ -8878,8 +8710,7 @@
    "2025"
   ],
   "color": [
-   "cyan",
-   "green"
+   "cyan"
   ],
   "cualidad": [
    "pixelated",
@@ -8975,8 +8806,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "magenta"
+   "blue"
   ],
   "cualidad": [
    "dark"
@@ -9018,9 +8848,7 @@
    "2025"
   ],
   "color": [
-   "cyan",
-   "red",
-   "orange"
+   "cyan"
   ],
   "cualidad": [
    "pixelated"
@@ -9063,9 +8891,7 @@
    "2025"
   ],
   "color": [
-   "cyan",
-   "blue",
-   "magenta"
+   "cyan"
   ],
   "cualidad": [],
   "estilo": [
@@ -9112,9 +8938,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "blue",
-   "green"
+   "red"
   ],
   "cualidad": [
    "dry"
@@ -9163,9 +8987,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "yellow",
-   "green"
+   "red"
   ],
   "cualidad": [
    "rough",
@@ -9213,9 +9035,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "red",
-   "blue"
+   "green"
   ],
   "cualidad": [
    "dry"
@@ -9309,8 +9129,7 @@
    "2025"
   ],
   "color": [
-   "green",
-   "blue"
+   "green"
   ],
   "cualidad": [
    "pixelated",
@@ -9449,8 +9268,7 @@
    "2025"
   ],
   "color": [
-   "gray",
-   "black"
+   "gray"
   ],
   "cualidad": [
    "smooth"
@@ -9493,7 +9311,6 @@
    "2025"
   ],
   "color": [
-   "red",
    "blue"
   ],
   "cualidad": [],
@@ -9539,8 +9356,7 @@
    "2025"
   ],
   "color": [
-   "white",
-   "gray"
+   "red"
   ],
   "cualidad": [
    "smooth",
@@ -9674,8 +9490,7 @@
    "2025"
   ],
   "color": [
-   "blue",
-   "yellow"
+   "blue"
   ],
   "cualidad": [
    "bright"
@@ -9719,8 +9534,7 @@
    "2025"
   ],
   "color": [
-   "yellow",
-   "orange"
+   "yellow"
   ],
   "cualidad": [
    "glossy"
@@ -9763,8 +9577,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "orange"
+   "red"
   ],
   "cualidad": [
    "intense"
@@ -9812,9 +9625,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "yellow",
-   "orange"
+   "red"
   ],
   "cualidad": [
    "glossy",
@@ -9859,9 +9670,7 @@
    "2025"
   ],
   "color": [
-   "cyan",
-   "orange",
-   "red"
+   "cyan"
   ],
   "cualidad": [],
   "estilo": [],
@@ -9899,8 +9708,7 @@
    "2025"
   ],
   "color": [
-   "blush",
-   "red"
+   "blush"
   ],
   "cualidad": [
    "pale"
@@ -9942,8 +9750,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "yellow"
+   "red"
   ],
   "cualidad": [],
   "estilo": [],
@@ -9984,8 +9791,7 @@
    "2025"
   ],
   "color": [
-   "red",
-   "yellow"
+   "red"
   ],
   "cualidad": [
    "smooth"
@@ -10032,8 +9838,7 @@
    "2025"
   ],
   "color": [
-   "white",
-   "gray"
+   "red"
   ],
   "cualidad": [
    "smooth",
@@ -10123,8 +9928,7 @@
    "2024"
   ],
   "color": [
-   "orange",
-   "blush"
+   "orange"
   ],
   "cualidad": [
    "muted"
@@ -10174,8 +9978,7 @@
   ],
   "color": [
    "gray",
-   "white",
-   "black"
+   "white"
   ],
   "cualidad": [
    "smooth"
@@ -10224,9 +10027,7 @@
    "2024"
   ],
   "color": [
-   "cyan",
-   "green",
-   "blue"
+   "cyan"
   ],
   "cualidad": [
    "bright"
@@ -10462,7 +10263,6 @@
    "2024"
   ],
   "color": [
-   "yellow",
    "orange"
   ],
   "cualidad": [
@@ -10509,9 +10309,7 @@
    "2024"
   ],
   "color": [
-   "blush",
-   "lemon-lime",
-   "orange"
+   "blush"
   ],
   "cualidad": [],
   "estilo": [
@@ -10554,9 +10352,7 @@
    "2024"
   ],
   "color": [
-   "blush",
-   "cyan",
-   "lemon-lime"
+   "blush"
   ],
   "cualidad": [],
   "estilo": [
@@ -10647,8 +10443,7 @@
    "2024"
   ],
   "color": [
-   "blue",
-   "cyan"
+   "blue"
   ],
   "cualidad": [],
   "estilo": [],
@@ -10735,8 +10530,7 @@
    "2024"
   ],
   "color": [
-   "orange",
-   "green"
+   "orange"
   ],
   "cualidad": [
    "dark"
@@ -10832,8 +10626,7 @@
    "2024"
   ],
   "color": [
-   "orange",
-   "blue"
+   "orange"
   ],
   "cualidad": [
    "smooth"
@@ -10977,8 +10770,7 @@
    "2024"
   ],
   "color": [
-   "black",
-   "gray"
+   "orange"
   ],
   "cualidad": [
    "dark"
@@ -11073,8 +10865,7 @@
    "2024"
   ],
   "color": [
-   "green",
-   "orange"
+   "green"
   ],
   "cualidad": [],
   "estilo": [],
@@ -11159,8 +10950,7 @@
    "2024"
   ],
   "color": [
-   "orange",
-   "blush"
+   "orange"
   ],
   "cualidad": [],
   "estilo": [],
@@ -11256,8 +11046,7 @@
    "01.mp4"
   ],
   "color": [
-   "orange",
-   "blush"
+   "orange"
   ],
   "motivo": [
    "figure"
@@ -11292,9 +11081,7 @@
    "2024"
   ],
   "color": [
-   "orange",
-   "red",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "muted"
@@ -11341,8 +11128,7 @@
    "2024"
   ],
   "color": [
-   "orange",
-   "red"
+   "orange"
   ],
   "cualidad": [],
   "estilo": [
@@ -11389,7 +11175,6 @@
    "2024"
   ],
   "color": [
-   "cyan",
    "orange"
   ],
   "cualidad": [
@@ -11432,9 +11217,7 @@
    "2024"
   ],
   "color": [
-   "lemon-lime",
-   "green",
-   "yellow"
+   "lemon-lime"
   ],
   "cualidad": [
    "rough"
@@ -11477,8 +11260,7 @@
    "2024"
   ],
   "color": [
-   "blue",
-   "green"
+   "blue"
   ],
   "cualidad": [
    "smooth"
@@ -11525,8 +11307,7 @@
    "2024"
   ],
   "color": [
-   "white",
-   "gray"
+   "white"
   ],
   "cualidad": [],
   "estilo": [],
@@ -11799,8 +11580,7 @@
    "2024"
   ],
   "color": [
-   "cyan",
-   "yellow"
+   "cyan"
   ],
   "cualidad": [],
   "estilo": [
@@ -11946,8 +11726,7 @@
   ],
   "color": [
    "green",
-   "orange",
-   "red"
+   "orange"
   ],
   "cualidad": [
    "rough"
@@ -11996,9 +11775,7 @@
    "2024"
   ],
   "color": [
-   "blush",
-   "yellow",
-   "orange"
+   "blush"
   ],
   "cualidad": [],
   "estilo": [
@@ -12043,8 +11820,7 @@
   ],
   "color": [
    "cyan",
-   "blue",
-   "lemon-lime"
+   "blue"
   ],
   "cualidad": [
    "bright"
@@ -12133,8 +11909,7 @@
    "2024"
   ],
   "color": [
-   "orange",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "rough"
@@ -12231,9 +12006,7 @@
    "2024"
   ],
   "color": [
-   "orange",
-   "yellow",
-   "red"
+   "orange"
   ],
   "cualidad": [
    "pixelated"
@@ -12323,8 +12096,7 @@
   ],
   "color": [
    "cyan",
-   "yellow",
-   "blue"
+   "yellow"
   ],
   "cualidad": [
    "smooth",
@@ -12374,8 +12146,7 @@
    "2024"
   ],
   "color": [
-   "yellow",
-   "cyan"
+   "yellow"
   ],
   "cualidad": [
    "smooth",
@@ -12426,8 +12197,7 @@
    "2024"
   ],
   "color": [
-   "yellow",
-   "cyan"
+   "yellow"
   ],
   "cualidad": [
    "smooth",
@@ -12476,9 +12246,7 @@
    "2024"
   ],
   "color": [
-   "yellow",
-   "cyan",
-   "blue"
+   "yellow"
   ],
   "cualidad": [
    "smooth",
@@ -12527,9 +12295,7 @@
    "2024"
   ],
   "color": [
-   "blue",
-   "lemon-lime",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "smooth",
@@ -12721,7 +12487,6 @@
   ],
   "color": [
    "white",
-   "black",
    "gray"
   ],
   "cualidad": [
@@ -12768,8 +12533,7 @@
   ],
   "color": [
    "black",
-   "white",
-   "gray"
+   "white"
   ],
   "cualidad": [
    "smooth",
@@ -12862,9 +12626,7 @@
    "2023"
   ],
   "color": [
-   "lemon-lime",
-   "cyan",
-   "blue"
+   "lemon-lime"
   ],
   "cualidad": [],
   "motivo": [
@@ -12905,8 +12667,7 @@
    "2023"
   ],
   "color": [
-   "green",
-   "blue"
+   "green"
   ],
   "cualidad": [],
   "motivo": [
@@ -12945,9 +12706,7 @@
    "02.jpg"
   ],
   "color": [
-   "blue",
-   "blush",
-   "yellow"
+   "blue"
   ],
   "animo": [
    "nervous"
@@ -12992,8 +12751,7 @@
    "02.jpg"
   ],
   "color": [
-   "orange",
-   "yellow"
+   "orange"
   ],
   "motivo": [
    "figure",
@@ -13041,9 +12799,7 @@
    "2023"
   ],
   "color": [
-   "blue",
-   "orange",
-   "yellow"
+   "blue"
   ],
   "cualidad": [
    "rough"
@@ -13089,8 +12845,7 @@
    "2022"
   ],
   "color": [
-   "lemon-lime",
-   "blue"
+   "lemon-lime"
   ],
   "cualidad": [
    "rough",
@@ -13210,8 +12965,7 @@
    "2022"
   ],
   "color": [
-   "orange",
-   "pink"
+   "orange"
   ],
   "cualidad": [
    "dark"
@@ -13297,8 +13051,7 @@
    "2022"
   ],
   "color": [
-   "lemon-lime",
-   "yellow"
+   "lemon-lime"
   ],
   "cualidad": [
    "muted"
@@ -13339,9 +13092,7 @@
    "2022"
   ],
   "color": [
-   "orange",
-   "red",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "bright"
@@ -13386,7 +13137,8 @@
    "2022"
   ],
   "color": [
-   "black"
+   "orange",
+   "blush"
   ],
   "cualidad": [
    "rough",
@@ -13475,8 +13227,7 @@
    "2022"
   ],
   "color": [
-   "pink",
-   "blue"
+   "pink"
   ],
   "cualidad": [],
   "estilo": [
@@ -13562,9 +13313,7 @@
    "2022"
   ],
   "color": [
-   "orange",
-   "cyan",
-   "red"
+   "orange"
   ],
   "cualidad": [
    "rough"
@@ -13603,8 +13352,7 @@
    "2022"
   ],
   "color": [
-   "red",
-   "cyan"
+   "red"
   ],
   "cualidad": [
    "rough"
@@ -13643,9 +13391,7 @@
    "2022"
   ],
   "color": [
-   "gray",
-   "black",
-   "white"
+   "gray"
   ],
   "cualidad": [
    "glossy"
@@ -13733,8 +13479,7 @@
   ],
   "color": [
    "gray",
-   "black",
-   "white"
+   "black"
   ],
   "cualidad": [],
   "animo": [],
@@ -13876,8 +13621,7 @@
    "2022"
   ],
   "color": [
-   "cyan",
-   "magenta"
+   "cyan"
   ],
   "cualidad": [
    "pixelated",
@@ -13966,8 +13710,7 @@
    "2022"
   ],
   "color": [
-   "yellow",
-   "blue"
+   "yellow"
   ],
   "cualidad": [
    "bright"
@@ -14010,9 +13753,7 @@
    "2022"
   ],
   "color": [
-   "yellow",
-   "orange",
-   "blue"
+   "yellow"
   ],
   "cualidad": [
    "bright"
@@ -14102,9 +13843,7 @@
    "2022"
   ],
   "color": [
-   "orange",
-   "yellow",
-   "blue"
+   "orange"
   ],
   "cualidad": [
    "bright"
@@ -14151,9 +13890,7 @@
    "2022"
   ],
   "color": [
-   "red",
-   "orange",
-   "pink"
+   "red"
   ],
   "cualidad": [
    "bright"
@@ -14287,9 +14024,7 @@
    "2022"
   ],
   "color": [
-   "yellow",
-   "blue",
-   "orange"
+   "yellow"
   ],
   "cualidad": [],
   "estilo": [],
@@ -14332,9 +14067,7 @@
    "2022"
   ],
   "color": [
-   "orange",
-   "yellow",
-   "blush"
+   "orange"
   ],
   "cualidad": [
    "rough"
@@ -14425,8 +14158,7 @@
   ],
   "color": [
    "cyan",
-   "orange",
-   "red"
+   "orange"
   ],
   "cualidad": [],
   "animo": [],
@@ -14561,8 +14293,7 @@
    "2022"
   ],
   "color": [
-   "blue",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "rough",
@@ -14608,9 +14339,7 @@
    "2022"
   ],
   "color": [
-   "orange",
-   "magenta",
-   "blue"
+   "orange"
   ],
   "cualidad": [
    "rough"
@@ -14739,9 +14468,7 @@
    "2021"
   ],
   "color": [
-   "blue",
-   "orange",
-   "red"
+   "blue"
   ],
   "cualidad": [
    "rough"
@@ -14832,9 +14559,7 @@
    "2021"
   ],
   "color": [
-   "yellow",
-   "pink",
-   "orange"
+   "yellow"
   ],
   "cualidad": [
    "rough",
@@ -15019,8 +14744,8 @@
    "2021"
   ],
   "color": [
-   "blue",
-   "green"
+   "green",
+   "blue"
   ],
   "cualidad": [
    "pixelated",
@@ -15117,8 +14842,7 @@
    "2021"
   ],
   "color": [
-   "orange",
-   "cyan"
+   "orange"
   ],
   "cualidad": [
    "pixelated",
@@ -15213,8 +14937,7 @@
    "2021"
   ],
   "color": [
-   "blue",
-   "red"
+   "blue"
   ],
   "cualidad": [
    "pixelated",
@@ -15265,8 +14988,7 @@
   ],
   "color": [
    "orange",
-   "red",
-   "pink"
+   "red"
   ],
   "cualidad": [
    "pixelated",
@@ -15362,8 +15084,7 @@
    "2021"
   ],
   "color": [
-   "red",
-   "yellow"
+   "red"
   ],
   "cualidad": [
    "pixelated",
@@ -15409,8 +15130,7 @@
    "2021"
   ],
   "color": [
-   "gray",
-   "black"
+   "gray"
   ],
   "cualidad": [
    "dry",
@@ -15499,9 +15219,7 @@
    "2021"
   ],
   "color": [
-   "yellow",
-   "orange",
-   "lemon-lime"
+   "yellow"
   ],
   "cualidad": [
    "rough",
@@ -15636,9 +15354,7 @@
    "2021"
   ],
   "color": [
-   "yellow",
-   "orange",
-   "red"
+   "yellow"
   ],
   "cualidad": [
    "rough"
@@ -15684,9 +15400,7 @@
    "2021"
   ],
   "color": [
-   "red",
-   "orange",
-   "yellow"
+   "red"
   ],
   "cualidad": [
    "rough",
@@ -15733,8 +15447,7 @@
    "2021"
   ],
   "color": [
-   "yellow",
-   "cyan"
+   "yellow"
   ],
   "cualidad": [
    "pale"
@@ -15780,9 +15493,7 @@
    "2021"
   ],
   "color": [
-   "yellow",
-   "orange",
-   "lemon-lime"
+   "yellow"
   ],
   "cualidad": [
    "rough",
@@ -15828,8 +15539,7 @@
   ],
   "color": [
    "yellow",
-   "orange",
-   "blush"
+   "orange"
   ],
   "cualidad": [
    "muted"
@@ -15920,8 +15630,7 @@
    "2021"
   ],
   "color": [
-   "yellow",
-   "orange"
+   "yellow"
   ],
   "cualidad": [],
   "animo": [],
@@ -15973,8 +15682,7 @@
    "2021"
   ],
   "color": [
-   "yellow",
-   "magenta"
+   "yellow"
   ],
   "formato": [
    "square"
@@ -16007,8 +15715,8 @@
    "2021"
   ],
   "color": [
-   "cyan",
-   "blush"
+   "blush",
+   "cyan"
   ],
   "cualidad": [],
   "motivo": [
@@ -16099,9 +15807,7 @@
    "2021"
   ],
   "color": [
-   "green",
-   "yellow",
-   "magenta"
+   "green"
   ],
   "cualidad": [
    "bright"
@@ -16148,8 +15854,7 @@
    "2021"
   ],
   "color": [
-   "green",
-   "orange"
+   "green"
   ],
   "cualidad": [],
   "estilo": [
@@ -16191,8 +15896,7 @@
   ],
   "color": [
    "black",
-   "gray",
-   "white"
+   "gray"
   ],
   "cualidad": [
    "glossy"
@@ -16238,8 +15942,7 @@
   ],
   "color": [
    "gray",
-   "white",
-   "black"
+   "white"
   ],
   "cualidad": [
    "pale"
@@ -16284,9 +15987,7 @@
    "2021"
   ],
   "color": [
-   "gray",
-   "black",
-   "white"
+   "gray"
   ],
   "cualidad": [],
   "estilo": [
@@ -16377,8 +16078,7 @@
    "2021"
   ],
   "color": [
-   "gray",
-   "white"
+   "gray"
   ],
   "cualidad": [
    "glossy"
@@ -16471,9 +16171,7 @@
    "2021"
   ],
   "color": [
-   "gray",
-   "black",
-   "white"
+   "orange"
   ],
   "cualidad": [
    "rough",
@@ -16519,8 +16217,7 @@
   ],
   "color": [
    "gray",
-   "black",
-   "white"
+   "black"
   ],
   "cualidad": [],
   "estilo": [
@@ -16607,9 +16304,7 @@
    "2021"
   ],
   "color": [
-   "gray",
-   "white",
-   "black"
+   "gray"
   ],
   "cualidad": [
    "pale"
@@ -16655,8 +16350,7 @@
    "2021"
   ],
   "color": [
-   "gray",
-   "black"
+   "gray"
   ],
   "cualidad": [
    "rough"
@@ -16702,8 +16396,7 @@
   ],
   "color": [
    "gray",
-   "white",
-   "black"
+   "white"
   ],
   "cualidad": [],
   "estilo": [
@@ -16746,9 +16439,7 @@
    "2021"
   ],
   "color": [
-   "gray",
-   "black",
-   "white"
+   "gray"
   ],
   "cualidad": [
    "pale"
@@ -16802,8 +16493,7 @@
    "2021"
   ],
   "color": [
-   "yellow",
-   "cyan"
+   "yellow"
   ],
   "formato": [
    "vertical"
@@ -16839,8 +16529,7 @@
   ],
   "color": [
    "black",
-   "gray",
-   "white"
+   "gray"
   ],
   "cualidad": [
    "rough"
@@ -16906,8 +16595,7 @@
   ],
   "animo": [],
   "color": [
-   "red",
-   "orange"
+   "red"
   ],
   "corriente": []
  },
@@ -16990,9 +16678,7 @@
   ],
   "animo": [],
   "color": [
-   "lemon-lime",
-   "yellow",
-   "blue"
+   "lemon-lime"
   ],
   "corriente": [
    "expressionized"
@@ -17099,8 +16785,7 @@
    "2021"
   ],
   "color": [
-   "blush",
-   "blue"
+   "blush"
   ],
   "cualidad": [
    "rough",
@@ -17187,8 +16872,7 @@
   ],
   "color": [
    "gray",
-   "black",
-   "white"
+   "black"
   ],
   "cualidad": [
    "dry",
@@ -17230,8 +16914,7 @@
    "2020"
   ],
   "color": [
-   "gray",
-   "black"
+   "gray"
   ],
   "cualidad": [
    "dry",
@@ -17358,9 +17041,7 @@
    "2020"
   ],
   "color": [
-   "cyan",
-   "blue",
-   "blush"
+   "cyan"
   ],
   "cualidad": [
    "rough",
@@ -17441,8 +17122,7 @@
    "2020"
   ],
   "color": [
-   "orange",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "rough"
@@ -17485,8 +17165,7 @@
    "2020"
   ],
   "color": [
-   "pink",
-   "blue"
+   "pink"
   ],
   "cualidad": [
    "bright"
@@ -17524,8 +17203,7 @@
    "2020"
   ],
   "color": [
-   "blue",
-   "yellow"
+   "blue"
   ],
   "cualidad": [],
   "estilo": [],
@@ -17563,8 +17241,7 @@
    "2020"
   ],
   "color": [
-   "red",
-   "yellow"
+   "red"
   ],
   "cualidad": [],
   "estilo": [],
@@ -17603,8 +17280,7 @@
   ],
   "color": [
    "yellow",
-   "blue",
-   "cyan"
+   "blue"
   ],
   "cualidad": [],
   "estilo": [],
@@ -17677,8 +17353,7 @@
    "2020"
   ],
   "color": [
-   "white",
-   "black"
+   "white"
   ],
   "cualidad": [
    "pixelated"
@@ -17765,8 +17440,7 @@
    "2020"
   ],
   "color": [
-   "blue",
-   "orange"
+   "blue"
   ],
   "cualidad": [],
   "motivo": [
@@ -17804,8 +17478,7 @@
    "2019"
   ],
   "color": [
-   "orange",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "rough",
@@ -17900,8 +17573,7 @@
    "2019"
   ],
   "color": [
-   "orange",
-   "blush"
+   "orange"
   ],
   "cualidad": [
    "rough",
@@ -17946,8 +17618,7 @@
    "2019"
   ],
   "color": [
-   "orange",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "muted"
@@ -17991,9 +17662,7 @@
    "2019"
   ],
   "color": [
-   "yellow",
-   "orange",
-   "red"
+   "yellow"
   ],
   "cualidad": [
    "rough"
@@ -18076,9 +17745,7 @@
    "2019"
   ],
   "color": [
-   "yellow",
-   "orange",
-   "lemon-lime"
+   "yellow"
   ],
   "cualidad": [
    "muted"
@@ -18121,8 +17788,8 @@
    "2019"
   ],
   "color": [
-   "yellow",
-   "orange"
+   "orange",
+   "yellow"
   ],
   "cualidad": [
    "rough",
@@ -18202,8 +17869,7 @@
    "2019"
   ],
   "color": [
-   "cyan",
-   "blue"
+   "cyan"
   ],
   "cualidad": [
    "dark"
@@ -18397,8 +18063,6 @@
    "2011"
   ],
   "color": [
-   "pink",
-   "magenta",
    "blue"
   ],
   "animo": [
@@ -18442,8 +18106,7 @@
    "2011"
   ],
   "color": [
-   "lemon-lime",
-   "green"
+   "lemon-lime"
   ],
   "animo": [
    "nostalgic"
@@ -18469,8 +18132,7 @@
    "2010"
   ],
   "color": [
-   "blue",
-   "orange"
+   "blue"
   ],
   "cualidad": [
    "dry",
@@ -18511,9 +18173,7 @@
    "2010"
   ],
   "color": [
-   "white",
-   "gray",
-   "black"
+   "white"
   ],
   "cualidad": [],
   "motivo": [
@@ -18608,8 +18268,8 @@
    "2010"
   ],
   "color": [
-   "orange",
-   "lemon-lime"
+   "lemon-lime",
+   "orange"
   ],
   "animo": [
    "nostalgic"
@@ -18687,8 +18347,7 @@
    "2010"
   ],
   "color": [
-   "yellow",
-   "orange"
+   "yellow"
   ],
   "cualidad": [
    "dry",
@@ -18784,9 +18443,7 @@
    "2010"
   ],
   "color": [
-   "orange",
-   "yellow",
-   "blush"
+   "orange"
   ],
   "animo": [],
   "formato": [
@@ -18813,9 +18470,7 @@
    "2020"
   ],
   "color": [
-   "cyan",
-   "pink",
-   "orange"
+   "cyan"
   ],
   "cualidad": [],
   "estilo": [],
@@ -18904,8 +18559,7 @@
    "2007"
   ],
   "color": [
-   "orange",
-   "blush"
+   "orange"
   ],
   "cualidad": [
    "muted"
@@ -18950,8 +18604,7 @@
    "2007"
   ],
   "color": [
-   "yellow",
-   "lemon-lime"
+   "yellow"
   ],
   "cualidad": [],
   "animo": [
@@ -18994,8 +18647,7 @@
    "2007"
   ],
   "color": [
-   "orange",
-   "blush"
+   "orange"
   ],
   "cualidad": [
    "muted"
@@ -19085,8 +18737,7 @@
    "2007"
   ],
   "color": [
-   "orange",
-   "red"
+   "orange"
   ],
   "cualidad": [
    "smooth",
@@ -19177,9 +18828,7 @@
    "2007"
   ],
   "color": [
-   "yellow",
-   "lemon-lime",
-   "orange"
+   "yellow"
   ],
   "cualidad": [
    "smooth"
@@ -19358,8 +19007,7 @@
    "2007"
   ],
   "color": [
-   "blue",
-   "green"
+   "blue"
   ],
   "cualidad": [
    "smooth",
@@ -19540,8 +19188,7 @@
    "2007"
   ],
   "color": [
-   "yellow",
-   "lemon-lime"
+   "yellow"
   ],
   "cualidad": [
    "smooth",
@@ -19671,8 +19318,7 @@
    "2007"
   ],
   "color": [
-   "cyan",
-   "blue"
+   "cyan"
   ],
   "cualidad": [
    "rough"
@@ -19713,9 +19359,7 @@
    "2007"
   ],
   "color": [
-   "orange",
-   "yellow",
-   "blush"
+   "orange"
   ],
   "cualidad": [
    "rough"
@@ -19798,8 +19442,7 @@
    "2007"
   ],
   "color": [
-   "cyan",
-   "green"
+   "cyan"
   ],
   "cualidad": [
    "smooth",
@@ -19887,7 +19530,7 @@
    "2007"
   ],
   "color": [
-   "lemon-lime"
+   "orange"
   ],
   "cualidad": [
    "smooth"
@@ -19934,8 +19577,7 @@
   ],
   "color": [
    "yellow",
-   "lemon-lime",
-   "green"
+   "lemon-lime"
   ],
   "cualidad": [
    "smooth",
@@ -19981,7 +19623,7 @@
    "2007"
   ],
   "color": [
-   "black"
+   "pink"
   ],
   "cualidad": [
    "smooth",
@@ -20073,7 +19715,8 @@
    "2007"
   ],
   "color": [
-   "green"
+   "gray",
+   "black"
   ],
   "cualidad": [
    "dry",
@@ -20244,7 +19887,8 @@
    "2007"
   ],
   "color": [
-   "black"
+   "cyan",
+   "green"
   ],
   "cualidad": [
    "smooth",
@@ -20422,9 +20066,7 @@
    "2007"
   ],
   "color": [
-   "orange",
-   "yellow",
-   "lemon-lime"
+   "orange"
   ],
   "formato": [
    "panoramic"
@@ -20514,8 +20156,7 @@
    "2007"
   ],
   "color": [
-   "lemon-lime",
-   "green"
+   "lemon-lime"
   ],
   "formato": [
    "panoramic"
@@ -20561,8 +20202,7 @@
   ],
   "color": [
    "orange",
-   "yellow",
-   "cyan"
+   "yellow"
   ],
   "formato": [
    "panoramic"
@@ -20782,9 +20422,7 @@
    "2007"
   ],
   "color": [
-   "yellow",
-   "lemon-lime",
-   "cyan"
+   "yellow"
   ],
   "formato": [
    "panoramic"
@@ -20874,8 +20512,7 @@
    "2007"
   ],
   "color": [
-   "lemon-lime",
-   "yellow"
+   "lemon-lime"
   ],
   "formato": [
    "panoramic"
@@ -21091,8 +20728,7 @@
   ],
   "color": [
    "yellow",
-   "lemon-lime",
-   "orange"
+   "lemon-lime"
   ],
   "cualidad": [
    "rough",
@@ -21140,8 +20776,7 @@
    "2007"
   ],
   "color": [
-   "orange",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "rough",
@@ -21230,7 +20865,7 @@
    "2007"
   ],
   "color": [
-   "red"
+   "white"
   ],
   "cualidad": [
    "smooth",
@@ -21273,9 +20908,7 @@
    "2007"
   ],
   "color": [
-   "green",
-   "lemon-lime",
-   "blue"
+   "green"
   ],
   "cualidad": [
    "smooth",
@@ -21406,9 +21039,8 @@
    "2006"
   ],
   "color": [
-   "black",
-   "white",
-   "gray"
+   "red",
+   "orange"
   ],
   "cualidad": [
    "dry"
@@ -21501,8 +21133,7 @@
    "2006"
   ],
   "color": [
-   "cyan",
-   "green"
+   "cyan"
   ],
   "cualidad": [
    "smooth",
@@ -21673,8 +21304,7 @@
    "2006"
   ],
   "color": [
-   "green",
-   "cyan"
+   "green"
   ],
   "cualidad": [],
   "animo": [],
@@ -21755,8 +21385,7 @@
    "2006"
   ],
   "color": [
-   "black",
-   "gray"
+   "green"
   ],
   "cualidad": [
    "dry",
@@ -21937,8 +21566,7 @@
    "2006"
   ],
   "color": [
-   "lemon-lime",
-   "green"
+   "lemon-lime"
   ],
   "cualidad": [
    "smooth",
@@ -22075,7 +21703,7 @@
    "2006"
   ],
   "color": [
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "smooth",
@@ -22314,8 +21942,7 @@
   ],
   "color": [
    "blue",
-   "green",
-   "magenta"
+   "green"
   ],
   "cualidad": [
    "smooth",
@@ -22407,8 +22034,7 @@
    "2006"
   ],
   "color": [
-   "blue",
-   "cyan"
+   "blue"
   ],
   "cualidad": [
    "dry"
@@ -22454,8 +22080,7 @@
    "2006"
   ],
   "color": [
-   "yellow",
-   "lemon-lime"
+   "yellow"
   ],
   "cualidad": [
    "dry"
@@ -22498,8 +22123,7 @@
    "2006"
   ],
   "color": [
-   "green",
-   "blue"
+   "green"
   ],
   "cualidad": [
    "smooth",
@@ -22549,8 +22173,7 @@
    "2006"
   ],
   "color": [
-   "yellow",
-   "orange"
+   "yellow"
   ],
   "cualidad": [
    "dry",
@@ -22841,9 +22464,7 @@
    "2005"
   ],
   "color": [
-   "red",
-   "orange",
-   "yellow"
+   "red"
   ],
   "cualidad": [],
   "animo": [],
@@ -22923,8 +22544,7 @@
   ],
   "color": [
    "black",
-   "gray",
-   "white"
+   "gray"
   ],
   "cualidad": [
    "rough",
@@ -22968,8 +22588,7 @@
    "2005"
   ],
   "color": [
-   "red",
-   "orange"
+   "red"
   ],
   "cualidad": [],
   "motivo": [
@@ -23050,7 +22669,7 @@
    "2005"
   ],
   "color": [
-   "gray"
+   "yellow"
   ],
   "cualidad": [],
   "motivo": [
@@ -23094,8 +22713,7 @@
   ],
   "color": [
    "white",
-   "gray",
-   "black"
+   "gray"
   ],
   "cualidad": [],
   "motivo": [
@@ -23140,9 +22758,7 @@
    "2005"
   ],
   "color": [
-   "orange",
-   "red",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "dry"
@@ -23184,8 +22800,7 @@
    "2005"
   ],
   "color": [
-   "yellow",
-   "orange"
+   "yellow"
   ],
   "cualidad": [],
   "motivo": [
@@ -23268,9 +22883,7 @@
    "2004"
   ],
   "color": [
-   "orange",
-   "red",
-   "yellow"
+   "orange"
   ],
   "cualidad": [
    "rough",
@@ -23312,8 +22925,7 @@
    "2003"
   ],
   "color": [
-   "white",
-   "gray"
+   "white"
   ],
   "cualidad": [],
   "animo": [
@@ -23821,8 +23433,7 @@
    "2003"
   ],
   "color": [
-   "green",
-   "orange"
+   "green"
   ],
   "cualidad": [],
   "animo": [],
@@ -23865,9 +23476,7 @@
    "2003"
   ],
   "color": [
-   "red",
-   "gray",
-   "white"
+   "red"
   ],
   "cualidad": [],
   "animo": [

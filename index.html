@@ -353,9 +353,22 @@ function apagar() {
 }
 
 // Videos: se reproducen solo mientras están en pantalla (ahorra datos en el celular).
+// Arrancan en fila, uno cada 80 ms: treinta a la vez congelaban la página (27/12/2026).
+const FILA = []; let andando = false;
+function siguiente() {
+  const v = FILA.shift();
+  if (!v) { andando = false; return; }
+  if (v.isConnected && v.enVista) { if (v.dataset.src) { v.src = v.dataset.src; delete v.dataset.src; } v.preload = 'auto'; v.play().catch(() => {}); setTimeout(siguiente, 80); } else siguiente();
+}
 const VISTA = new IntersectionObserver(es => es.forEach(e => {
-  const v = e.target;
-  if (e.isIntersecting) { v.preload = 'auto'; v.play().catch(() => {}); } else v.pause();
+  const v = e.target; v.enVista = e.isIntersecting;
+  if (v.enVista) { FILA.push(v); if (!andando) { andando = true; siguiente(); } } else v.pause();
+}), { rootMargin: '200px' });
+// La obra 3D trae un programa pesado: se carga al acercarse a la pantalla, no antes (27/12/2026).
+const VISTA3D = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  VISTA3D.unobserve(e.target);
+  if (!window.mvCargado) { window.mvCargado = 1; const sc = document.createElement('script'); sc.type = 'module'; sc.src = 'lib/model-viewer.min.js'; document.head.appendChild(sc); }
 }), { rootMargin: '200px' });
 // Bocina (23/12/2026): junto al idioma, apaga o prende el sonido de todas las obras. Se recuerda en este navegador.
 const BOCINA = {
@@ -393,6 +406,8 @@ addEventListener('resize', () => medir());
 function mostrarObras() {
   apagar();
   const caja = document.getElementById('obras');
+  // Soltar los videos del cruce anterior: quitarlos de la página no basta, el navegador los sigue cargando.
+  caja.querySelectorAll('video').forEach(v => { VISTA.unobserve(v); v.pause(); v.removeAttribute('src'); v.load(); });
   caja.innerHTML = '';
   if (!OBRAS || !CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús (o catálogo aún sin llegar)
   // Exposición sola en el cruce: se ven las fotos de sala (la exposición como sucedió), no las obras sueltas.
@@ -418,14 +433,18 @@ function mostrarObras() {
     for (const im of o.imagenes.concat(o.sola || [])) { // «sola»: imágenes que solo aparecen cuando la obra está sola
       let i;
       if (im.endsWith('.glb')) { // objeto 3D: se gira con el mouse o el dedo (model-viewer, solo se carga si hace falta)
-        if (!window.mvCargado) { window.mvCargado = 1; const sc = document.createElement('script'); sc.type = 'module'; sc.src = 'lib/model-viewer.min.js'; document.head.appendChild(sc); }
         i = document.createElement('model-viewer');
+        i.style.display = 'block'; VISTA3D.observe(i);
         i.setAttribute('src', o.carpeta + '/' + im);
         i.setAttribute('alt', tit(o.titulo, lang));
         i.setAttribute('camera-controls', ''); i.setAttribute('auto-rotate', '');
       } else if (im.endsWith('.mp4')) { // video: corre solo, en bucle y sin sonido, como un GIF
         i = document.createElement('video');
-        i.src = o.carpeta + '/' + im;
+        // Con varias obras, el video se pide al acercarse a la pantalla (27/12/2026); mientras, guarda su lugar.
+        if (elegidas.length > 1) {
+          i.dataset.src = o.carpeta + '/' + im; i.style.width = 'var(--h)';
+          i.addEventListener('loadedmetadata', () => { i.style.width = ''; });
+        } else i.src = o.carpeta + '/' + im;
         // Carga diferida (20/12/2026): solo baja el encabezado; corre cuando se ve y se pausa al salir de pantalla.
         i.preload = 'metadata'; i.loop = true; i.muted = true; i.playsInline = true;
         i.addEventListener('loadedmetadata', () => { i.style.maxHeight = 'min(var(--h), ' + i.videoHeight + 'px)'; }); // nunca más grande que su archivo
@@ -452,6 +471,12 @@ function mostrarObras() {
         i.src = o.carpeta + '/' + im;
         i.alt = tit(o.titulo, lang);
         i.loading = 'lazy';
+        // Lugar apartado mientras llega: sin él todas miden cero, caben en pantalla y se piden de golpe.
+        if (elegidas.length > 1) {
+          i.style.minWidth = i.style.minHeight = 'var(--h)';
+          const suelta = () => { i.style.minWidth = i.style.minHeight = ''; };
+          i.addEventListener('load', suelta); i.addEventListener('error', suelta);
+        }
       }
       // nunca más grande que su tamaño real (una imagen chica no se agranda)
       if (i.tagName === 'IMG') i.addEventListener('load', () => { i.style.maxHeight = 'min(var(--h), ' + i.naturalHeight + 'px)'; });
@@ -509,7 +534,8 @@ function mostrarObras() {
     const l3 = document.createElement('p');
     f.appendChild(l3);
     // texto en el idioma elegido (texto.es.txt / texto.en.txt / texto.fr.txt); si no existe, texto.txt
-    fetch(o.carpeta + '/texto.' + lang + '.txt').then(r => r.ok ? r.text() : fetch(o.carpeta + '/texto.txt').then(r2 => r2.ok ? r2.text() : '')).then(t => { l3.textContent = t.trim(); });
+    // Solo si la obra lo dice ("texto": true): pedirlo a todas eran dos peticiones inútiles por obra y trababa el navegador (27/12/2026).
+    if (o.texto) fetch(o.carpeta + '/texto.' + lang + '.txt').then(r => r.ok ? r.text() : fetch(o.carpeta + '/texto.txt').then(r2 => r2.ok ? r2.text() : '')).then(t => { l3.textContent = t.trim(); });
     d.appendChild(f);
     caja.appendChild(d);
   }

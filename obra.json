@@ -22742,20 +22742,7 @@
   "ano": [
    "2005"
   ],
-  "color": [
-   "black",
-   "blue",
-   "cyan",
-   "gray",
-   "green",
-   "lemon-lime",
-   "magenta",
-   "orange",
-   "pink",
-   "red",
-   "white",
-   "yellow"
-  ],
+  "color": [],
   "cualidad": [],
   "estilo": [],
   "motivo": [
@@ -22786,7 +22773,8 @@
   ],
   "corriente": [
    "minimized"
-  ]
+  ],
+  "medidas": "medidas variables"
  },
  {
   "id": "050527",
@@ -22871,9 +22859,9 @@
    "exhibido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura",
-  "tecnica_en": "painting",
-  "tecnica_fr": "peinture",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
   "medidas": "desconocidas",
   "imagen": "original",
   "exhibicion": [
@@ -22950,7 +22938,6 @@
   ],
   "destino": [
    "perdido",
-   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -22964,7 +22951,7 @@
  },
  {
   "id": "050003f",
-  "titulo": "Cruz & cara",
+  "titulo": "Scream & Cameron Jamie (Cruz & cara)",
   "carpeta": "obra/050003f_CruzCara",
   "imagenes": [
    "01.jpg"
@@ -23000,9 +22987,9 @@
   ],
   "serie": "Collages 2005",
   "rescate": "2026",
-  "tecnica": "collage sobre papel",
-  "tecnica_en": "collage on paper",
-  "tecnica_fr": "collage sur papier",
+  "tecnica": "collage de dos flyers",
+  "tecnica_en": "collage of two flyers",
+  "tecnica_fr": "collage de deux flyers",
   "medidas": "23 × 34 cm",
   "imagen": "rescatada",
   "corriente": []
@@ -23290,7 +23277,7 @@
    "dibujado"
   ],
   "destino": [
-   "sin destino"
+   "incierto"
   ],
   "rescate": "2026",
   "medidas": "29,7 × 21 cm",

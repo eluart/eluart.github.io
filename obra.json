@@ -2801,8 +2801,7 @@
    "baconiano"
   ],
   "motivo": [
-   "figure",
-   "genre scene"
+   "figure"
   ],
   "animo": [
    "sad"
@@ -7737,7 +7736,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "figure"
+   "figure",
+   "genre scene"
   ],
   "animo": [
    "nostalgic"
@@ -8068,7 +8068,8 @@
    "nervous"
   ],
   "motivo": [
-   "figure"
+   "figure",
+   "interior"
   ],
   "formato": [
    "square"
@@ -10942,7 +10943,8 @@
    "orange"
   ],
   "motivo": [
-   "figure"
+   "figure",
+   "genre scene"
   ],
   "animo": [
    "bored"
@@ -10980,7 +10982,8 @@
   "cualidad": [],
   "estilo": [],
   "motivo": [
-   "figure"
+   "figure",
+   "genre scene"
   ],
   "animo": [],
   "formato": [
@@ -11113,7 +11116,8 @@
   "estilo": [],
   "motivo": [
    "interior",
-   "figure"
+   "figure",
+   "genre scene"
   ],
   "animo": [
    "bored"
@@ -12667,7 +12671,9 @@
   "cualidad": [],
   "motivo": [
    "figure",
-   "landscape"
+   "landscape",
+   "animal",
+   "genre scene"
   ],
   "formato": [
    "horizontal"
@@ -12708,7 +12714,9 @@
   "cualidad": [],
   "motivo": [
    "landscape",
-   "figure"
+   "figure",
+   "animal",
+   "genre scene"
   ],
   "formato": [
    "horizontal"
@@ -20307,7 +20315,8 @@
    "Mobileye, Užice (Serbia), 2007"
   ],
   "motivo": [
-   "abstract"
+   "abstract",
+   "panorama"
   ],
   "animo": [
    "bored"
@@ -20571,7 +20580,8 @@
    "Mobileye, Užice (Serbia), 2007"
   ],
   "motivo": [
-   "architecture"
+   "architecture",
+   "panorama"
   ],
   "animo": [
    "bored"
@@ -20661,7 +20671,8 @@
    "Mobileye, Užice (Serbia), 2007"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "panorama"
   ],
   "animo": [
    "bored"
@@ -20704,7 +20715,8 @@
    "Mobileye, Užice (Serbia), 2007"
   ],
   "motivo": [
-   "landscape"
+   "landscape",
+   "panorama"
   ],
   "animo": [
    "bored"

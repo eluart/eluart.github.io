@@ -270,15 +270,13 @@ function dibujar() {
     etiqueta.append(c.n[lang] + ' ');
     const s = document.createElement('select');
     s.name = c.k;
-    s.add(new Option('', ''));
     const vals = ALFABETICAS.includes(c.k) ? [...c.v].sort((a, b) => a[COL[lang]].localeCompare(b[COL[lang]], lang)) : c.v;
     for (const x of vals) s.add(new Option(x[COL[lang]], x[0]));
-    s.value = estado[c.k] || '';
+    // Sin renglón vacío: sin elección el menú queda en blanco y la lista solo trae opciones. Quitar se hace en la línea del cruce (27/12/2026).
+    if (estado[c.k]) s.value = estado[c.k]; else s.selectedIndex = -1;
     s.addEventListener('change', () => {
-      if (s.value) elegir(c.k, s.value); else delete estado[c.k];
+      elegir(c.k, s.value);
       escribirDireccion();
-      // Vaciar todo es barajar de nuevo: el sitio nunca queda vacío (17/12/2026).
-      if (!CATEGORIAS.some(k => estado[k.k])) { cruceAlAzar(); dibujar(); return; }
       dibujar();
     });
     etiqueta.appendChild(s);
@@ -289,9 +287,25 @@ function dibujar() {
 }
 
 function mostrarCruce() {
-  const partes = CATEGORIAS.filter(c => estado[c.k]).map(c => c.v.find(x => x[0] === estado[c.k])[COL[lang]]);
+  // Arriba se escoge, aquí se suelta: tocar una palabra la quita del cruce (27/12/2026).
   const div = document.getElementById('cruce');
-  div.textContent = partes.join(' · ');
+  div.textContent = '';
+  for (const c of CATEGORIAS.filter(c => estado[c.k])) {
+    const a = document.createElement('a'); a.href = '#';
+    a.textContent = c.v.find(x => x[0] === estado[c.k])[COL[lang]];
+    a.title = { es: 'quitar', en: 'remove', fr: 'retirer' }[lang];
+    a.setAttribute('aria-label', a.title + ' ' + a.textContent);
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      delete estado[c.k];
+      escribirDireccion();
+      // Vaciar todo es barajar de nuevo: el sitio nunca queda vacío (17/12/2026).
+      if (!CATEGORIAS.some(k => estado[k.k])) cruceAlAzar();
+      dibujar();
+    });
+    if (div.childNodes.length) div.append(' · ');
+    div.append(a);
+  }
   mostrarObras();
   const c = estado.color;
   document.body.style.background = c ? FONDOS[c] : '';
@@ -317,7 +331,7 @@ function elegir(k, v) {
   const otros = [...VISTOS, ...CATEGORIAS.map(c => c.k).filter(x => !VISTOS.includes(x))].filter(x => x !== k);
   for (const x of otros) { if (hay()) break; delete estado[x]; }
 }
-// Compartido (27/12/2026): lo que tienen en común todas las obras a la vista, sin haberlo elegido. Se marca en gris.
+// Compartido (27/12/2026): lo que tienen en común todas las obras a la vista, sin haberlo elegido. Se marca con un punto gris en la columna lateral; los menús de arriba solo dicen lo elegido; sin elección van en blanco.
 // Es solo información: elegirlo se suma al cruce y no borra lo elegido (27/12/2026; antes era una puerta).
 const enCruce = () => (OBRAS || []).filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
 function compartido(k, v, vistas) {
@@ -338,10 +352,6 @@ function apagar() {
       const hay = OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
       op.style.color = hay ? '#000' : '#aaa';
     }
-    // Menú sin elegir: muestra en gris lo que comparten las obras a la vista.
-    const comun = estado[c.k] ? [] : c.v.filter(x => compartido(c.k, x[0], vistas)).map(x => x[COL[lang]]);
-    s.options[0].text = comun.join(' · ');
-    s.classList.toggle('compartido', comun.length > 0);
   }
   document.querySelectorAll('#paleta input').forEach(r => {
     const prueba = Object.assign({}, estado, { [r.name]: r.value });

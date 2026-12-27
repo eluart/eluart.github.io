@@ -2765,7 +2765,7 @@
   "serie": "Intro",
   "carpeta": "obra/250715_OpacidadesyOtrosDesafios",
   "imagenes": [
-   "01.jpg"
+   "02.mp4"
   ],
   "ano": [
    "2025"
@@ -2797,9 +2797,10 @@
   "tecnica_en": "video, digital painting and animation",
   "tecnica_fr": "vidéo, peinture numérique et animation",
   "medidas": "1304 × 1096 px, 5 s",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/13",
+  "sonido": true,
   "corriente": []
  },
  {

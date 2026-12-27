@@ -2976,7 +2976,9 @@
   "imagen": "original",
   "edicion": "4",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/5",
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "corriente": [
    "glitcheado"
   ]
@@ -4148,7 +4150,9 @@
   "cualidad": [
    "pixelated"
   ],
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "animo": [
    "nervous"
   ],
@@ -4293,7 +4297,9 @@
    "orange"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "motivo": [
    "figure",
    "abstract"
@@ -4589,7 +4595,9 @@
    "pixelated",
    "pale"
   ],
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -5150,9 +5158,7 @@
   "ano": [
    "2025"
   ],
-  "estilo": [
-   "neuroesco"
-  ],
+  "estilo": [],
   "animo": [
    "nervous"
   ],

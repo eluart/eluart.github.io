@@ -9,8 +9,9 @@
   "opticized": "la imagen se volvió vibración: una repetición geométrica de alto contraste (cuadrícula, ajedrez, zigzag, franjas, patrón) domina y no deja descansar al ojo. El ruido de color no cuenta.",
   "minimized": "a la imagen se le quitó casi todo: queda un campo, un degradado, un gesto o una forma sola, o casi nada sobre el blanco o el negro, y el vacío domina.",
   "barroquized": "horror al vacío: la superficie entera está saturada por la acumulación de muchas formas, trazos, fragmentos o figuras que se enciman; no hay zona de descanso y el exceso domina la imagen. No cuenta el ruido o el glitch (grano uniforme), ni una imagen solo muy colorida.",
-  "memeized": "domina una imagen o un personaje que ya circula como meme en internet, o la imagen entera funciona como chiste visual de un solo golpe. Si parece anuncio es popized; puede llevar las dos. No basta que el meme aparezca en una esquina, ni que el personaje sea solo famoso.",
-  "impressionized": "la imagen se deshizo en luz: toques sueltos y visibles de color construyen la escena, los contornos se abren y la luz o la atmósfera domina sobre el dibujo. La escena todavía se adivina. Si el gesto tuerce la figura es expressionized; si solo está barrida o desenfocada no entra; el ruido digital no cuenta. Puede llevar dos."
+  "memeized": "domina una imagen o un personaje que ya circula como meme en internet, o la obra retrabaja un meme de origen que se puede señalar. El chiste visual sin meme de origen ya no cuenta: si le quita lo solemne a algo es deformalized. No basta que el meme aparezca en una esquina, ni que el personaje sea solo famoso.",
+  "impressionized": "la imagen se deshizo en luz: toques sueltos y visibles de color construyen la escena, los contornos se abren y la luz o la atmósfera domina sobre el dibujo. La escena todavía se adivina. Si el gesto tuerce la figura es expressionized; si solo está barrida o desenfocada no entra; el ruido digital no cuenta. Puede llevar dos.",
+  "deformalized": "algo solemne (el poder, la muerte, la religión, el arte clásico) recibe una intervención visible que le quita la seriedad, y esa intervención domina. Se pierde la formalidad, no la forma: si la imagen solo se deshace o se borra no entra. Un personaje de película no cuenta como solemne. Puede llevar dos."
  },
  "obras": {
   "glitcheado": [
@@ -369,17 +370,8 @@
    "240201a",
    "211019",
    "220203",
-   "260110a",
-   "260110c",
-   "260119b",
-   "250731c",
-   "250113a",
-   "250115b",
-   "250509",
-   "250109b",
-   "250528b",
-   "250403b",
-   "250305"
+   "250305",
+   "250508"
   ],
   "impressionized": [
    "100413",
@@ -390,6 +382,22 @@
    "240108a",
    "240108b",
    "250705d"
+  ],
+  "deformalized": [
+   "250509",
+   "260110a",
+   "260110c",
+   "260119b",
+   "250528b",
+   "250731c",
+   "240311",
+   "250108",
+   "250107",
+   "250119",
+   "250403b",
+   "240307",
+   "250325",
+   "250125"
   ]
  },
  "barroquized": {
@@ -444,7 +452,8 @@
    "250107 FREE",
    "250108 SALE",
    "250119 50%"
-  ]
+  ],
+  "cambio": "26/12/2026: la regla se cerró a memes con origen. Salieron hacia deformalized: 250509, 260110a, 260110c, 260119b, 250528b, 250731c, 250403b. Salieron sin reemplazo: 250113a IRON PRIME y 250115b SUBLIMINAL BEHAVIOR (siguen popized), 250109b Becoming Tom (queda sin manera). Entró 250508 La clave del éxito por declaración de Eluart: el archivo de origen se llama Ear_meme; la máquina no reconoció el meme."
  },
  "impressionized": {
   "fecha": "26/12/2026",
@@ -460,6 +469,23 @@
    "060001 y sus paisajes: degradado y barrido, no toque suelto",
    "170813 naturaleza muerta: gesto",
    "100415 Quinta fachada: barrida"
+  ]
+ },
+ "deformalized": {
+  "fecha": "26/12/2026",
+  "origen": "palabra propuesta por Eluart, pareja de formalized: uno le impone el trámite a la imagen, el otro se lo quita.",
+  "lectura": "todo el catálogo en miniaturas (hojas del mismo día), candidatas ampliadas. No fue a ciegas.",
+  "limite_dentro": [
+   "250325 Travesura de Ratones: el coloso en carreta",
+   "250125 Crucifixión: la cruz armada con un tornillo",
+   "240307 Time Is On Your Side"
+  ],
+  "limite_fuera": [
+   "250806 Coke Punk Bot y 250811 Down by the River: caricatura",
+   "250319 The Invisible Body: el retrato sigue serio",
+   "260219 Dato Mata Relato: al revés, vuelve solemne a un futbolista",
+   "240226b Terminator",
+   "230608b Cool Meditations"
   ]
  }
 }

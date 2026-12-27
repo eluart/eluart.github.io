@@ -17237,7 +17237,8 @@
   "imagen": "original",
   "corriente": [
    "expressionized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "201126b",
@@ -17281,7 +17282,8 @@
   "imagen": "original",
   "corriente": [
    "expressionized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "201126a",
@@ -17324,7 +17326,8 @@
   "imagen": "original",
   "corriente": [
    "expressionized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "201116",
@@ -23163,7 +23166,8 @@
   "tecnica_en": "postcard on advertising card",
   "tecnica_fr": "carte postale sur carte publicitaire",
   "imagen": "rescatada",
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "050003d",
@@ -23204,7 +23208,8 @@
   "tecnica_fr": "publicité trouée sur carte postale",
   "imagen": "rescatada",
   "estilo": [],
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "050003c",
@@ -23379,7 +23384,8 @@
   "serie": "Collages 2005",
   "corriente": [
    "popized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "050001",

@@ -2881,7 +2881,8 @@
    "horizontal"
   ],
   "procedimiento": [
-   "fotografiado",
+   "escaneado",
+   "generado",
    "pintado",
    "recortado o pegado"
   ],
@@ -2889,9 +2890,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "escaneo, foto y pintura digital",
-  "tecnica_en": "scan, photo and digital painting",
-  "tecnica_fr": "scan, photo et peinture numérique",
+  "tecnica": "escaneo, imagen generada y pintura digital",
+  "tecnica_en": "scan, generated image and digital painting",
+  "tecnica_fr": "scan, image générée et peinture numérique",
   "medidas": "2858 × 3500 px",
   "imagen": "original",
   "edicion": "10",
@@ -3603,7 +3604,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4048,7 +4048,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4094,7 +4093,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4142,7 +4140,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4386,7 +4383,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4634,7 +4630,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4686,7 +4681,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4735,7 +4729,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4785,7 +4778,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4835,7 +4827,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4885,7 +4876,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -4983,7 +4973,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "escaneado",
    "animado"
@@ -5321,6 +5310,7 @@
    "horizontal"
   ],
   "procedimiento": [
+   "escaneado",
    "fotografiado",
    "pintado",
    "animado",
@@ -10564,7 +10554,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "pintado",
    "animado"
@@ -10608,7 +10597,6 @@
    "panoramic"
   ],
   "procedimiento": [
-   "fotografiado",
    "encontrado",
    "pintado",
    "animado"
@@ -10651,7 +10639,6 @@
    "horizontal"
   ],
   "procedimiento": [
-   "fotografiado",
    "dibujado",
    "recortado o pegado",
    "encontrado"
@@ -23083,7 +23070,6 @@
   ],
   "animo": [],
   "procedimiento": [
-   "fotografiado",
    "recortado o pegado",
    "encontrado",
    "enmarcado"
@@ -23125,7 +23111,6 @@
    "nostalgic"
   ],
   "procedimiento": [
-   "fotografiado",
    "recortado o pegado",
    "encontrado",
    "enmarcado"
@@ -23217,7 +23202,6 @@
   ],
   "animo": [],
   "procedimiento": [
-   "fotografiado",
    "recortado o pegado",
    "encontrado",
    "enmarcado"

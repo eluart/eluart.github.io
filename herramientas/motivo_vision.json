@@ -4,5 +4,6 @@
  "figure": "domina un cuerpo humano o una figura con forma humana (esqueleto, estatua, muñeco, caricatura), entero o en buena parte; también cuando dominan fragmentos del cuerpo que actúan (manos, pies). Si lo que domina es la cara, es portrait. Varias figuras chicas que pueblan la imagen también cuentan (regla doble con abstract).",
  "portrait": "domina una cara: humana o con forma de cara (busto, calavera, máscara, cabeza esculpida), o un fragmento de la cara que la representa (ojo, boca). El título no decide: Mexi Co. (Portrait sentimental) no muestra una cara.",
  "landscape": "domina un lugar abierto: horizonte, terreno, cielo, agua, vegetación. Si domina un edificio es architecture; si es un espacio cerrado, interior. Un paisaje que se volvió casi abstracto lleva las dos (regla doble).",
- "still life": "domina un objeto o un grupo de objetos inanimados (piedra, tele, mueble, comida, herramienta, calavera puesta como cosa), aislados o sobre una mesa. Un mueble solo sobre fondo neutro es still life aunque sugiera un cuarto."
+ "still life": "domina un objeto o un grupo de objetos inanimados (piedra, tele, mueble, comida, herramienta, calavera puesta como cosa), aislados o sobre una mesa. Un mueble solo sobre fondo neutro es still life aunque sugiera un cuarto.",
+ "architecture": "domina un edificio o una construcción vista desde fuera (fachada, casa, ciudad, estructura). Si domina el espacio de adentro, es interior."
 }

@@ -2260,6 +2260,7 @@
   "estilo": [
    "baldessariano",
    "dechiriquiano",
+   "duchampiano",
    "lichtensteiniano"
   ],
   "motivo": [
@@ -3570,7 +3571,9 @@
   "cualidad": [
    "pixelated"
   ],
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "motivo": [
    "figure"
   ],
@@ -3760,6 +3763,7 @@
    "dark"
   ],
   "estilo": [
+   "duchampiano",
    "richteriano"
   ],
   "motivo": [
@@ -3909,6 +3913,7 @@
    "dry"
   ],
   "estilo": [
+   "duchampiano",
    "magrittiano"
   ],
   "animo": [
@@ -4192,7 +4197,9 @@
   "cualidad": [
    "pixelated"
   ],
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -4335,7 +4342,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "animo": [],
   "motivo": [
    "architecture",
@@ -4477,7 +4486,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "animo": [
    "nervous"
   ],
@@ -4527,7 +4538,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -4622,7 +4635,9 @@
    "magenta"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -5135,7 +5150,9 @@
   "ano": [
    "2025"
   ],
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "animo": [
    "nervous"
   ],
@@ -8575,7 +8592,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "duchampiano"
+  ],
   "animo": [
    "nervous"
   ],
@@ -8946,7 +8965,8 @@
   ],
   "cualidad": [],
   "estilo": [
-   "baldessariano"
+   "baldessariano",
+   "duchampiano"
   ],
   "animo": [
    "calm"
@@ -13758,7 +13778,9 @@
   "imagen": "original",
   "edicion": "18",
   "link": "https://objkt.com/tokens/KT1CXybSvvZmhyJ7o44JB69JFpRYkjjo2WqV/16",
-  "estilo": [],
+  "estilo": [
+   "neuroesco"
+  ],
   "corriente": []
  },
  {
@@ -13866,7 +13888,9 @@
   "cualidad": [
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "duchampiano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -17870,7 +17894,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "duchampiano"
+  ],
   "motivo": [
    "still life"
   ],
@@ -22615,7 +22641,9 @@
    "rough",
    "dry"
   ],
-  "estilo": [],
+  "estilo": [
+   "duchampiano"
+  ],
   "motivo": [
    "still life"
   ],
@@ -23735,6 +23763,7 @@
    "École d'Arts de Rueil-Malmaison, 2003"
   ],
   "estilo": [
+   "duchampiano",
    "warholiano"
   ],
   "sola": [

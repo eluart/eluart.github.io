@@ -22995,7 +22995,7 @@
    "encontrado"
   ],
   "destino": [
-   "desconocido",
+   "incierto",
    "rescatado"
   ],
   "serie": "Collages 2005",
@@ -23036,7 +23036,7 @@
    "encontrado"
   ],
   "destino": [
-   "desconocido",
+   "incierto",
    "rescatado"
   ],
   "serie": "Collages 2005",
@@ -23076,7 +23076,7 @@
    "enmarcado"
   ],
   "destino": [
-   "desconocido",
+   "incierto",
    "rescatado"
   ],
   "serie": "Collages 2005",
@@ -23117,7 +23117,7 @@
    "enmarcado"
   ],
   "destino": [
-   "desconocido",
+   "incierto",
    "rescatado"
   ],
   "serie": "Collages 2005",
@@ -23165,7 +23165,7 @@
    "encontrado"
   ],
   "destino": [
-   "desconocido",
+   "incierto",
    "rescatado"
   ],
   "serie": "Collages 2005",
@@ -23208,7 +23208,7 @@
    "enmarcado"
   ],
   "destino": [
-   "desconocido",
+   "incierto",
    "rescatado"
   ],
   "serie": "Collages 2005",
@@ -23251,7 +23251,7 @@
   "tecnica_fr": "letraset sur carte postale",
   "imagen": "rescatada",
   "destino": [
-   "desconocido",
+   "incierto",
    "rescatado"
   ],
   "animo": [],
@@ -23373,6 +23373,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23418,6 +23419,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23463,6 +23465,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23508,6 +23511,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23553,6 +23557,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23598,6 +23603,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23643,6 +23649,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23688,6 +23695,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23733,6 +23741,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23778,6 +23787,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23823,6 +23833,7 @@
   ],
   "destino": [
    "exhibido",
+   "incierto",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23870,6 +23881,7 @@
   ],
   "destino": [
    "exhibido",
+   "perdido",
    "rescatado"
   ],
   "rescate": "2026",
@@ -23903,13 +23915,15 @@
    "calm"
   ],
   "motivo": [
-   "still life"
+   "still life",
+   "portrait"
   ],
   "formato": [
    "horizontal"
   ],
   "procedimiento": [
    "dibujado",
+   "construido",
    "encontrado"
   ],
   "destino": [

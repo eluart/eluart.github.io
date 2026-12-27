@@ -70,3 +70,8 @@ body.oscuro a:hover { color: #ff0000; }
 #paleta .muestra.intense { border: none; background: none; } #paleta .muestra.intense svg { width: 100%; height: 100%; display: block; }
 #paleta .muestra.pixelated { background: conic-gradient(#000 25%, #fff 0 50%, #000 0 75%, #fff 0) 0 0 / 5px 5px; }
 #bocina { margin-left: .6em; vertical-align: -.1em; } #aviso { margin-left: .5em; cursor: help; } #aviso-texto { margin-left: .4em; font-size: .85em; } .ojito svg { width: .9em; height: .85em; vertical-align: -.05em; } #aviso svg { vertical-align: middle; } #bocina svg { vertical-align: middle; }
+/* compartido (27/12/2026): punto y texto gris = lo tienen todas las obras a la vista; lo elegido sigue con el punto del navegador */
+#paleta label { position: relative; }
+#paleta .compartido input { position: relative; }
+#paleta .compartido input::after { content: ""; position: absolute; inset: 0; margin: auto; width: 7px; height: 7px; border-radius: 50%; background: #888; }
+#menus select.compartido { color: #777; }

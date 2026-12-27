@@ -14,7 +14,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="noestilo.css?v=21">
+<link rel="stylesheet" href="noestilo.css?v=22">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -312,14 +312,24 @@ let SALAS = []; // fotos de sala por exposición (exposiciones.json)
 // Elegir nunca se bloquea (20/12/2026): si lo elegido no cruza con lo demás, se sueltan los otros filtros
 // (primero lo que se ve: color, formato) hasta que haya obra. Así Laskian se puede ver sin fondo de color.
 function elegir(k, v) {
+  if (compartido(k, v)) for (const c of CATEGORIAS) delete estado[c.k]; // puerta: sale del cruce y abre todo lo que comparte ese valor
   estado[k] = v;
   const hay = () => OBRAS.some(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
   const otros = [...VISTOS, ...CATEGORIAS.map(c => c.k).filter(x => !VISTOS.includes(x))].filter(x => x !== k);
   for (const x of otros) { if (hay()) break; delete estado[x]; }
 }
+// Compartido (27/12/2026): lo que tienen en común todas las obras a la vista, sin haberlo elegido. Se marca en gris.
+// Sumarlo al cruce no cambiaría nada; por eso es una puerta: elegirlo suelta lo demás y lleva a otras obras.
+const enCruce = () => (OBRAS || []).filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
+function compartido(k, v, vistas) {
+  if (estado[k] === v || !CATEGORIAS.some(c => estado[c.k])) return false;
+  const l = vistas || enCruce();
+  return l.length > 0 && l.every(o => (o[k] || []).includes(v));
+}
 // Los valores que no cruzan con lo elegido se ven en gris, pero se pueden elegir: elegirlos suelta lo que estorba.
 function apagar() {
   if (!OBRAS) return;
+  const vistas = enCruce();
   for (const c of CATEGORIAS) {
     const s = document.querySelector('#menus select[name="' + c.k + '"]');
     if (!s) continue;
@@ -327,13 +337,18 @@ function apagar() {
       if (!op.value) continue;
       const prueba = Object.assign({}, estado, { [c.k]: op.value });
       const hay = OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
-      op.style.color = hay ? '' : '#aaa';
+      op.style.color = hay ? '#000' : '#aaa';
     }
+    // Menú sin elegir: muestra en gris lo que comparten las obras a la vista.
+    const comun = estado[c.k] ? [] : c.v.filter(x => compartido(c.k, x[0], vistas)).map(x => x[COL[lang]]);
+    s.options[0].text = comun.join(' · ');
+    s.classList.toggle('compartido', comun.length > 0);
   }
   document.querySelectorAll('#paleta input').forEach(r => {
     const prueba = Object.assign({}, estado, { [r.name]: r.value });
     const hay = OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
     r.parentNode.classList.toggle('apagado', !hay);
+    r.parentNode.classList.toggle('compartido', compartido(r.name, r.value, vistas));
   });
 }
 

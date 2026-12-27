@@ -8,7 +8,8 @@
   "cartoonized": "la imagen se redujo a caricatura: contorno cerrado, rasgos exagerados y simplificados, ojos y bocas de dibujo animado.",
   "opticized": "la imagen se volvió vibración: una repetición geométrica de alto contraste (cuadrícula, ajedrez, zigzag, franjas, patrón) domina y no deja descansar al ojo. El ruido de color no cuenta.",
   "minimized": "a la imagen se le quitó casi todo: queda un campo, un degradado, un gesto o una forma sola, o casi nada sobre el blanco o el negro, y el vacío domina.",
-  "barroquized": "horror al vacío: la superficie entera está saturada por la acumulación de muchas formas, trazos, fragmentos o figuras que se enciman; no hay zona de descanso y el exceso domina la imagen. No cuenta el ruido o el glitch (grano uniforme), ni una imagen solo muy colorida."
+  "barroquized": "horror al vacío: la superficie entera está saturada por la acumulación de muchas formas, trazos, fragmentos o figuras que se enciman; no hay zona de descanso y el exceso domina la imagen. No cuenta el ruido o el glitch (grano uniforme), ni una imagen solo muy colorida.",
+  "memeized": "domina una imagen o un personaje que ya circula como meme en internet, o la imagen entera funciona como chiste visual de un solo golpe. Si parece anuncio es popized; puede llevar las dos. No basta que el meme aparezca en una esquina, ni que el personaje sea solo famoso."
  },
  "obras": {
   "glitcheado": [
@@ -361,6 +362,23 @@
   ],
   "barroquized": [
    "250505"
+  ],
+  "memeized": [
+   "240229",
+   "240201a",
+   "211019",
+   "220203",
+   "260110a",
+   "260110c",
+   "260119b",
+   "250731c",
+   "250113a",
+   "250115b",
+   "250509",
+   "250109b",
+   "250528b",
+   "250403b",
+   "250305"
   ]
  },
  "barroquized": {
@@ -397,5 +415,24 @@
   "nota": "BARROQUE, Levi's y Romantic Fervor no entran: su título o su colección son barrocos, su imagen no. La intención es un dato."
  },
  "nota_ized": "23/12/2026: toda la manera pasa a -ized y a control de la máquina, sin referencias del disco. La manera dice qué se le hizo a la imagen.",
- "videos": "23/12/2026: videos y GIF animados se juzgan por su contenido general (6 cuadros repartidos en la duración), no por el primer cuadro."
+ "videos": "23/12/2026: videos y GIF animados se juzgan por su contenido general (6 cuadros repartidos en la duración), no por el primer cuadro.",
+ "memeized": {
+  "fecha": "26/12/2026",
+  "lectura": "todo el catálogo, en miniaturas; las cercanas a la regla, ampliadas y en varios cuadros si son video. No fue a ciegas. Activision la señaló Eluart y la regla la confirma.",
+  "pepes": {
+   "240229 Activision": "entra: Pepe hecho en Paint con rectángulos",
+   "240201a Leather": "entra, en el límite: verde, ojo saltón y rojo; Pepe deshecho",
+   "240131b Hombre Nube": "no entra: Pepe reconocible pero en una esquina, no domina",
+   "240201c Eye in the Sky": "no entra: solo un ojo sobre verde",
+   "240202 Mask": "no entra: la carpeta del disco se llama Eyeball Pepe, pero en la imagen ya no se reconoce"
+  },
+  "limite_fuera": [
+   "240124 200 Pixel Brush Bart Simpson",
+   "250115a WHY PAINT IF YOU CAN PASTE IT",
+   "250513 artista_superficial",
+   "250107 FREE",
+   "250108 SALE",
+   "250119 50%"
+  ]
+ }
 }

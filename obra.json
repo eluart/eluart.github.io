@@ -828,7 +828,9 @@
   "imagen": "original",
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/15",
-  "corriente": []
+  "corriente": [
+   "memeized"
+  ]
  },
  {
   "id": "260119a",
@@ -1169,7 +1171,9 @@
   "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/10",
-  "corriente": []
+  "corriente": [
+   "memeized"
+  ]
  },
  {
   "id": "260110b",
@@ -1262,7 +1266,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1JM6Eb3RzrNSkqm8o6P2h1i9AF1o62biR4/8",
   "corriente": [
-   "formalized"
+   "formalized",
+   "memeized"
   ]
  },
  {
@@ -2238,7 +2243,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Nhc8XzP2d8WhcYJ95UrpAjtfqDgULdtcU/4",
-  "corriente": []
+  "corriente": [
+   "memeized"
+  ]
  },
  {
   "id": "250731b",
@@ -4041,7 +4048,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1DeGwNomPJxmeMAWbgYcfgGDGF6wn6YgNN/17",
-  "corriente": []
+  "corriente": [
+   "memeized"
+  ]
  },
  {
   "id": "250528a",
@@ -5157,7 +5166,9 @@
   "imagen": "rescatada",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1EPn3h2UWoSEbhnC1qwcQVMyYopJLW9Nab/2",
-  "corriente": []
+  "corriente": [
+   "memeized"
+  ]
  },
  {
   "id": "250508",
@@ -6554,7 +6565,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1GvcdmVooBgskV6iUAGpRq8HacrTydMjQx/2",
-  "corriente": []
+  "corriente": [
+   "memeized"
+  ]
  },
  {
   "id": "250403",
@@ -7386,7 +7399,9 @@
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/11",
   "sonido": true,
-  "corriente": []
+  "corriente": [
+   "memeized"
+  ]
  },
  {
   "id": "250302",
@@ -9654,7 +9669,8 @@
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "corriente": [
-   "popized"
+   "popized",
+   "memeized"
   ]
  },
  {
@@ -9790,7 +9806,8 @@
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "corriente": [
-   "popized"
+   "popized",
+   "memeized"
   ]
  },
  {
@@ -9873,7 +9890,9 @@
   "tecnica_fr": "GIF, peinture numérique animée",
   "medidas": "2000 × 2000 px",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "memeized"
+  ]
  },
  {
   "id": "250109a",
@@ -11197,7 +11216,8 @@
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/1",
   "corriente": [
-   "cartoonized"
+   "cartoonized",
+   "memeized"
   ]
  },
  {
@@ -11566,7 +11586,8 @@
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/4",
   "corriente": [
-   "cartoonized"
+   "cartoonized",
+   "memeized"
   ]
  },
  {
@@ -14329,7 +14350,9 @@
   "edicion": "6",
   "link": "https://objkt.com/tokens/KT1KN8qA3JKBfHr3uKAZLVEBL6nanhWv2wxG/3",
   "serie": "Proof of Work",
-  "corriente": []
+  "corriente": [
+   "memeized"
+  ]
  },
  {
   "id": "220129b",
@@ -15987,7 +16010,8 @@
    "laskeriano"
   ],
   "corriente": [
-   "cartoonized"
+   "cartoonized",
+   "memeized"
   ]
  },
  {

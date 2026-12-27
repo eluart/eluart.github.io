@@ -672,7 +672,6 @@
   ],
   "animo": [],
   "motivo": [
-   "portrait",
    "interior",
    "figure"
   ],
@@ -713,7 +712,6 @@
   "animo": [],
   "motivo": [
    "figure",
-   "portrait",
    "interior"
   ],
   "formato": [
@@ -2052,7 +2050,8 @@
   "estilo": [],
   "motivo": [
    "figure",
-   "interior"
+   "interior",
+   "portrait"
   ],
   "animo": [
    "happy"
@@ -3978,7 +3977,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "still life"
+   "still life",
+   "portrait"
   ],
   "animo": [
    "happy"
@@ -7952,7 +7952,8 @@
    "nervous"
   ],
   "motivo": [
-   "figure"
+   "figure",
+   "portrait"
   ],
   "formato": [
    "square"
@@ -9795,7 +9796,8 @@
    "warholiano"
   ],
   "motivo": [
-   "still life"
+   "still life",
+   "portrait"
   ],
   "animo": [],
   "formato": [
@@ -9840,7 +9842,8 @@
    "baldessariano"
   ],
   "motivo": [
-   "still life"
+   "still life",
+   "portrait"
   ],
   "animo": [],
   "formato": [
@@ -9974,7 +9977,8 @@
    "magrittiano"
   ],
   "motivo": [
-   "architecture"
+   "architecture",
+   "portrait"
   ],
   "animo": [
    "happy"
@@ -10167,7 +10171,8 @@
    "naumaniano"
   ],
   "motivo": [
-   "still life"
+   "still life",
+   "portrait"
   ],
   "animo": [
    "calm"
@@ -10260,7 +10265,7 @@
   ],
   "estilo": [],
   "motivo": [
-   "abstract"
+   "portrait"
   ],
   "animo": [
    "happy"
@@ -10621,7 +10626,9 @@
    "smooth"
   ],
   "estilo": [],
-  "motivo": [],
+  "motivo": [
+   "portrait"
+  ],
   "animo": [],
   "formato": [
    "square"
@@ -10812,7 +10819,8 @@
    "baldessariano"
   ],
   "motivo": [
-   "still life"
+   "still life",
+   "portrait"
   ],
   "animo": [
    "calm"
@@ -10855,7 +10863,8 @@
   "cualidad": [],
   "estilo": [],
   "motivo": [
-   "still life"
+   "still life",
+   "portrait"
   ],
   "animo": [],
   "formato": [
@@ -11621,7 +11630,6 @@
    "picassiano"
   ],
   "motivo": [
-   "portrait",
    "figure"
   ],
   "animo": [],
@@ -17135,7 +17143,8 @@
   "estilo": [],
   "motivo": [
    "landscape",
-   "abstract"
+   "abstract",
+   "portrait"
   ],
   "animo": [],
   "formato": [
@@ -17928,7 +17937,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "still life"
+   "still life",
+   "portrait"
   ],
   "animo": [],
   "formato": [
@@ -22563,7 +22573,6 @@
   "cualidad": [],
   "animo": [],
   "motivo": [
-   "portrait",
    "figure"
   ],
   "formato": [
@@ -23564,7 +23573,7 @@
    "calm"
   ],
   "motivo": [
-   "portrait"
+   "still life"
   ],
   "formato": [
    "horizontal"

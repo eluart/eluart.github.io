@@ -18532,7 +18532,8 @@
    "horizontal"
   ],
   "procedimiento": [
-   "dibujado"
+   "dibujado",
+   "escaneado"
   ],
   "destino": [
    "publicado"
@@ -18546,7 +18547,8 @@
   "estilo": [
    "picabiano"
   ],
-  "corriente": []
+  "corriente": [],
+  "medidas": "3300 × 5100 px"
  },
  {
   "cualidad": [
@@ -18565,7 +18567,7 @@
   "tecnica_fr": "huile sur toile",
   "estilo": [],
   "id": "100730",
-  "titulo": "Terraza con león",
+  "titulo": "Terraza con león (León en la terraza)",
   "carpeta": "obra/100730_Leonenlaterraza",
   "imagenes": [
    "01.jpg"
@@ -18628,8 +18630,8 @@
    "horizontal"
   ],
   "destino": [
-   "desconocido",
-   "exhibido"
+   "exhibido",
+   "vendido"
   ],
   "imagen": "original",
   "medidas": "103,5 × 177 cm",
@@ -18671,7 +18673,8 @@
    "pintado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "sin destino"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -18713,7 +18716,7 @@
    "calm"
   ],
   "formato": [
-   "panoramic"
+   "horizontal"
   ],
   "procedimiento": [
    "pintado"
@@ -18766,7 +18769,7 @@
    "horizontal"
   ],
   "destino": [
-   "desconocido"
+   "vendido"
   ],
   "imagen": "original",
   "medidas": "107 × 170 cm",
@@ -18790,7 +18793,7 @@
   "tecnica_fr": "huile sur toile",
   "estilo": [],
   "id": "100002",
-  "titulo": "Celosía triangular / Celosía fachada",
+  "titulo": "Celosía triangular (Celosía fachada)",
   "carpeta": "obra/100002_Celosiafachada",
   "imagenes": [
    "01.jpg"

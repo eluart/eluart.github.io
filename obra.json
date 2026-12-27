@@ -12160,6 +12160,7 @@
    "muted"
   ],
   "estilo": [
+   "constabliano",
    "richteriano"
   ],
   "motivo": [
@@ -12210,6 +12211,7 @@
    "muted"
   ],
   "estilo": [
+   "constabliano",
    "richteriano"
   ],
   "motivo": [
@@ -21273,7 +21275,9 @@
   "tecnica_fr": "diptyque, huile sur toile",
   "medidas": "46 × 122 cm",
   "imagen": "rescatada",
-  "estilo": [],
+  "estilo": [
+   "constabliano"
+  ],
   "exhibicion": [
    "Novembre à Vitry, Vitry-sur-Seine, 2007"
   ],
@@ -21411,7 +21415,9 @@
   "tecnica": "arena y técnica mixta sobre masonite",
   "tecnica_en": "sand and mixed media on masonite",
   "tecnica_fr": "sable et technique mixte sur masonite",
-  "estilo": [],
+  "estilo": [
+   "constabliano"
+  ],
   "corriente": []
  },
  {
@@ -21680,7 +21686,9 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [],
+  "estilo": [
+   "constabliano"
+  ],
   "corriente": []
  },
  {
@@ -22006,7 +22014,9 @@
   "sola": [
    "10_sala.jpg"
   ],
-  "estilo": [],
+  "estilo": [
+   "constabliano"
+  ],
   "corriente": []
  },
  {
@@ -22154,6 +22164,7 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "estilo": [
+   "constabliano",
    "richteriano"
   ],
   "corriente": []
@@ -22250,7 +22261,9 @@
   "sola": [
    "05_sala.jpg"
   ],
-  "estilo": [],
+  "estilo": [
+   "constabliano"
+  ],
   "corriente": []
  },
  {
@@ -22295,7 +22308,9 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "estilo": [],
+  "estilo": [
+   "constabliano"
+  ],
   "corriente": []
  },
  {
@@ -22346,6 +22361,7 @@
    "03_sala.jpg"
   ],
   "estilo": [
+   "constabliano",
    "richteriano"
   ],
   "corriente": []

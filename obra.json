@@ -18862,7 +18862,7 @@
   "titulo": "Paris sous la neige",
   "carpeta": "obra/080001_Parissouslaneige",
   "imagenes": [
-   "01.jpg"
+   "02.jpg"
   ],
   "ano": [
    "2008"
@@ -18886,11 +18886,10 @@
    "pintado"
   ],
   "rescate": "2026",
-  "imagen": "rescatada",
-  "medidas": "60 × 45 cm",
+  "imagen": "original",
+  "medidas": "50 × 40 cm",
   "destino": [
-   "prestado",
-   "rescatado"
+   "prestado"
   ],
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",

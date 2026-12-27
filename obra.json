@@ -756,6 +756,7 @@
    "muted"
   ],
   "estilo": [
+   "davidiano",
    "picassiano"
   ],
   "animo": [],
@@ -801,7 +802,8 @@
    "dark"
   ],
   "estilo": [
-   "baconiano"
+   "baconiano",
+   "davidiano"
   ],
   "animo": [],
   "motivo": [
@@ -5058,7 +5060,9 @@
    "orange"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "davidiano"
+  ],
   "animo": [
    "happy"
   ],
@@ -11988,7 +11992,6 @@
   ],
   "estilo": [
    "beckmanniano",
-   "davidiano",
    "gustoniano"
   ],
   "motivo": [

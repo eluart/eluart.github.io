@@ -2783,7 +2783,8 @@
    "vertical"
   ],
   "procedimiento": [
-   "construido",
+   "pintado",
+   "generado",
    "animado",
    "sonorizado"
   ],
@@ -2792,9 +2793,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video, 3D y collage",
-  "tecnica_en": "video, 3D and collage",
-  "tecnica_fr": "vidéo, 3D et collage",
+  "tecnica": "video, pintura digital y animación",
+  "tecnica_en": "video, digital painting and animation",
+  "tecnica_fr": "vidéo, peinture numérique et animation",
   "medidas": "1304 × 1096 px, 5 s",
   "imagen": "provisional",
   "edicion": "10",

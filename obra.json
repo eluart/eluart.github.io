@@ -813,9 +813,9 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "recortado o pegado"
+   "encontrado",
+   "recortado o pegado",
+   "pintado"
   ],
   "destino": [
    "publicado",
@@ -911,9 +911,9 @@
    "vertical"
   ],
   "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "recortado o pegado"
+   "escaneado",
+   "recortado o pegado",
+   "pintado"
   ],
   "destino": [
    "publicado"
@@ -1159,17 +1159,15 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "recortado o pegado"
+   "pintado"
   ],
   "destino": [
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "collage y pintura con mouse",
-  "tecnica_en": "collage and mouse painting",
-  "tecnica_fr": "collage et peinture à la souris",
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
   "medidas": "2000 × 2000 px",
   "imagen": "original",
   "edicion": "10",
@@ -3073,9 +3071,9 @@
    "horizontal"
   ],
   "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "generado"
+   "escaneado",
+   "generado",
+   "pintado"
   ],
   "destino": [
    "publicado",
@@ -3460,9 +3458,9 @@
    "horizontal"
   ],
   "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "generado"
+   "escaneado",
+   "generado",
+   "pintado"
   ],
   "destino": [
    "publicado",
@@ -3999,7 +3997,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "escaneado",
    "animado"
   ],
@@ -5169,7 +5166,7 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
+   "encontrado",
    "animado"
   ],
   "destino": [
@@ -10555,6 +10552,7 @@
   ],
   "procedimiento": [
    "encontrado",
+   "recortado o pegado",
    "pintado",
    "animado"
   ],
@@ -11191,7 +11189,7 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
+   "encontrado",
    "pintado",
    "animado"
   ],
@@ -11235,7 +11233,7 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
+   "encontrado",
    "pintado",
    "animado"
   ],

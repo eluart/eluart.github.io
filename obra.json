@@ -10001,6 +10001,51 @@
   "corriente": []
  },
  {
+  "id": "250103",
+  "titulo": "Persona de Interés",
+  "carpeta": "obra/250103_PersonadeInteres",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "sola": [
+   "02.jpg"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "gray"
+  ],
+  "cualidad": [
+   "muted",
+   "dry"
+  ],
+  "estilo": [],
+  "motivo": [
+   "portrait"
+  ],
+  "animo": [],
+  "formato": [
+   "vertical"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "destino": [
+   "exhibido"
+  ],
+  "rescate": "2026",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "25 × 20 cm",
+  "imagen": "original",
+  "exhibicion": [
+   "«Ruido Influencia», Galería Espacio Libre, CDMX, 2025"
+  ],
+  "corriente": []
+ },
+ {
   "id": "241227",
   "titulo": "Marble portrait head of the Emperor Constantine I",
   "serie": "Not Sculptures",

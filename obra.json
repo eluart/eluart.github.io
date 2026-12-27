@@ -17954,7 +17954,7 @@
  },
  {
   "id": "190323a",
-  "titulo": "Ensayo para Pancho / Estudio para Pancho",
+  "titulo": "Estudio para Pancho (Ensayo para Pancho)",
   "carpeta": "obra/190323a_EnsayoparaPancho",
   "imagenes": [
    "01.jpg"
@@ -17988,13 +17988,14 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
+  "tecnica": "estudio, óleo sobre tela",
+  "tecnica_en": "study, oil on canvas",
+  "tecnica_fr": "étude, huile sur toile",
   "imagen": "original",
   "corriente": [
    "expressionized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "190312",
@@ -18077,7 +18078,8 @@
   "tecnica_en": "acrylic and oil on canvas",
   "tecnica_fr": "acrylique et huile sur toile",
   "imagen": "original",
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "190220",
@@ -18240,13 +18242,14 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "óleo sobre tela, encargo",
-  "tecnica_en": "oil on canvas, commission",
-  "tecnica_fr": "huile sur toile, commande",
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
   "imagen": "provisional",
   "corriente": [
    "expressionized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "170813",

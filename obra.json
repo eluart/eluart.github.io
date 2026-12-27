@@ -2797,7 +2797,9 @@
    "rough",
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "baconiano"
+  ],
   "motivo": [
    "figure",
    "genre scene"

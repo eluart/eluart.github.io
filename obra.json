@@ -2383,9 +2383,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "video, 3D sobre imagen de museo",
-  "tecnica_en": "video, 3D on museum image",
-  "tecnica_fr": "vidéo, 3D sur image de musée",
+  "tecnica": "video, 3D generado y pintura digital sobre foto",
+  "tecnica_en": "video, generated 3D and digital painting on photo",
+  "tecnica_fr": "vidéo, 3D générée et peinture numérique sur photo",
   "medidas": "742 × 1630 px, 10 s",
   "imagen": "original",
   "edicion": "1",
@@ -2661,7 +2661,7 @@
   "tecnica": "video",
   "tecnica_en": "video",
   "tecnica_fr": "vidéo",
-  "medidas": "1556 × 2048 px",
+  "medidas": "1556 × 2048 px, 2 s",
   "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1PaHY2YAEF2ouqAKyfVzdiEmfCy8c8G5QA/6",
@@ -2685,7 +2685,7 @@
   "titulo": "Piano",
   "carpeta": "obra/250718_Piano",
   "imagenes": [
-   "01.jpg"
+   "01_original.jpg"
   ],
   "color": [
    "lemon-lime"
@@ -2708,7 +2708,7 @@
   "tecnica_en": "digital painting",
   "tecnica_fr": "peinture numérique",
   "medidas": "2500 × 4794 px",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1DGDKJAjqR6e32RKzVNzaEVnVnCTZJ1Bvh/3",
   "corriente": []
@@ -2793,9 +2793,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video, pintura digital y animación",
-  "tecnica_en": "video, digital painting and animation",
-  "tecnica_fr": "vidéo, peinture numérique et animation",
+  "tecnica": "video, pintura digital",
+  "tecnica_en": "video, digital painting",
+  "tecnica_fr": "vidéo, peinture numérique",
   "medidas": "1304 × 1096 px, 5 s",
   "imagen": "original",
   "edicion": "10",
@@ -2930,7 +2930,8 @@
   ],
   "procedimiento": [
    "pintado",
-   "generado"
+   "generado",
+   "escaneado"
   ],
   "destino": [
    "publicado",
@@ -3026,7 +3027,8 @@
   ],
   "procedimiento": [
    "pintado",
-   "generado"
+   "generado",
+   "escaneado"
   ],
   "destino": [
    "publicado"
@@ -3127,7 +3129,8 @@
   ],
   "procedimiento": [
    "pintado",
-   "generado"
+   "generado",
+   "escaneado"
   ],
   "destino": [
    "publicado",
@@ -3176,7 +3179,8 @@
   ],
   "procedimiento": [
    "pintado",
-   "generado"
+   "generado",
+   "escaneado"
   ],
   "destino": [
    "publicado",
@@ -3227,7 +3231,8 @@
   ],
   "procedimiento": [
    "pintado",
-   "generado"
+   "generado",
+   "escaneado"
   ],
   "destino": [
    "publicado",
@@ -3276,7 +3281,8 @@
   ],
   "procedimiento": [
    "pintado",
-   "generado"
+   "generado",
+   "escaneado"
   ],
   "destino": [
    "publicado"
@@ -3326,7 +3332,8 @@
   ],
   "procedimiento": [
    "pintado",
-   "generado"
+   "generado",
+   "escaneado"
   ],
   "destino": [
    "publicado",
@@ -3374,7 +3381,8 @@
   ],
   "procedimiento": [
    "pintado",
-   "generado"
+   "generado",
+   "escaneado"
   ],
   "destino": [
    "publicado",
@@ -3420,7 +3428,8 @@
   ],
   "procedimiento": [
    "pintado",
-   "generado"
+   "generado",
+   "escaneado"
   ],
   "destino": [
    "publicado"
@@ -3660,9 +3669,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, polaroid escaneada y animada",
-  "tecnica_en": "GIF, animated scanned polaroid",
-  "tecnica_fr": "GIF, polaroïd scanné et animé",
+  "tecnica": "GIF, polaroid escaneada y alteración generada",
+  "tecnica_en": "GIF, scanned polaroid and generated alteration",
+  "tecnica_fr": "GIF, polaroïd scanné et altération générée",
   "medidas": "630 × 520 px",
   "imagen": "original",
   "edicion": "10",
@@ -3705,9 +3714,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, polaroid escaneada y animada",
-  "tecnica_en": "GIF, animated scanned polaroid",
-  "tecnica_fr": "GIF, polaroïd scanné et animé",
+  "tecnica": "GIF, polaroid escaneada y alteración generada",
+  "tecnica_en": "GIF, scanned polaroid and generated alteration",
+  "tecnica_fr": "GIF, polaroïd scanné et altération générée",
   "medidas": "630 × 520 px",
   "imagen": "original",
   "edicion": "10",
@@ -3754,9 +3763,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, polaroid escaneada y animada",
-  "tecnica_en": "GIF, animated scanned polaroid",
-  "tecnica_fr": "GIF, polaroïd scanné et animé",
+  "tecnica": "GIF, polaroid escaneada y alteración generada",
+  "tecnica_en": "GIF, scanned polaroid and generated alteration",
+  "tecnica_fr": "GIF, polaroïd scanné et altération générée",
   "medidas": "630 × 520 px",
   "imagen": "original",
   "edicion": "10",
@@ -3807,9 +3816,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, polaroid escaneada y animada",
-  "tecnica_en": "GIF, animated scanned polaroid",
-  "tecnica_fr": "GIF, polaroïd scanné et animé",
+  "tecnica": "GIF, polaroid escaneada y alteración generada",
+  "tecnica_en": "GIF, scanned polaroid and generated alteration",
+  "tecnica_fr": "GIF, polaroïd scanné et altération générée",
   "medidas": "630 × 520 px",
   "imagen": "original",
   "edicion": "10",
@@ -3852,16 +3861,17 @@
    "escaneado",
    "generado",
    "recortado o pegado",
-   "animado"
+   "animado",
+   "encontrado"
   ],
   "destino": [
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, imagen escaneada",
-  "tecnica_en": "GIF, scanned image",
-  "tecnica_fr": "GIF, image scannée",
-  "medidas": "959 × 622 px, 8 s",
+  "tecnica": "GIF, imagen escaneada, collage y video generado",
+  "tecnica_en": "GIF, scanned image, collage and generated video",
+  "tecnica_fr": "GIF, image scannée, collage et vidéo générée",
+  "medidas": "959 × 622 px",
   "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1Gt3b5e1E7ZBYb6SUTazEorZzLjcFn1ygq/3",
@@ -3906,9 +3916,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "video, fotografía escaneada e imágenes generadas",
-  "tecnica_en": "video, scanned photograph and generated images",
-  "tecnica_fr": "vidéo, photographie scannée et images générées",
+  "tecnica": "video, foto escaneada y videos generados",
+  "tecnica_en": "video, scanned photo and generated videos",
+  "tecnica_fr": "vidéo, photo scannée et vidéos générées",
   "medidas": "1212 × 1802 px, 15 s",
   "imagen": "original",
   "edicion": "3",
@@ -3951,7 +3961,8 @@
   ],
   "procedimiento": [
    "escaneado",
-   "animado"
+   "animado",
+   "encontrado"
   ],
   "destino": [
    "publicado",
@@ -3997,11 +4008,12 @@
    "landscape"
   ],
   "formato": [
-   "square"
+   "vertical"
   ],
   "procedimiento": [
    "escaneado",
-   "animado"
+   "animado",
+   "encontrado"
   ],
   "destino": [
    "publicado",
@@ -4011,10 +4023,10 @@
   "tecnica": "GIF, imagen escaneada",
   "tecnica_en": "GIF, scanned image",
   "tecnica_fr": "GIF, image scannée",
-  "medidas": "700 × 700 px",
+  "medidas": "970 × 718 px",
   "imagen": "original",
-  "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/2",
+  "edicion": "10",
+  "link": "https://objkt.com/tokens/KT1Py3ZPF6xTBcebRd6WguwDiw8Em1n48vpM/3",
   "corriente": [
    "popized"
   ]
@@ -4191,15 +4203,16 @@
    "escaneado",
    "generado",
    "animado",
-   "sonorizado"
+   "sonorizado",
+   "encontrado"
   ],
   "destino": [
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "video",
-  "tecnica_en": "video",
-  "tecnica_fr": "vidéo",
+  "tecnica": "video, imagen escaneada",
+  "tecnica_en": "video, scanned image",
+  "tecnica_fr": "vidéo, image scannée",
   "medidas": "482 × 720 px, 14 s",
   "imagen": "original",
   "edicion": "1",
@@ -4394,7 +4407,7 @@
   "tecnica": "video, imagen escaneada",
   "tecnica_en": "video, scanned image",
   "tecnica_fr": "vidéo, image scannée",
-  "medidas": "700 × 700 px",
+  "medidas": "700 × 700 px, 1 s",
   "imagen": "original",
   "edicion": "1",
   "link": "https://www.transient.xyz/nfts/ethereum/0x93a7b0fd09d9f94a55276618db3f88c7db94517f/1",
@@ -4433,16 +4446,17 @@
   ],
   "procedimiento": [
    "escaneado",
-   "animado"
+   "animado",
+   "encontrado"
   ],
   "destino": [
    "publicado",
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF",
-  "tecnica_en": "GIF",
-  "tecnica_fr": "GIF",
+  "tecnica": "GIF, imagen escaneada",
+  "tecnica_en": "GIF, scanned image",
+  "tecnica_fr": "GIF, image scannée",
   "medidas": "1556 × 2048 px",
   "imagen": "provisional",
   "edicion": "5",
@@ -4477,7 +4491,9 @@
    "vertical"
   ],
   "procedimiento": [
-   "animado"
+   "animado",
+   "encontrado",
+   "escaneado"
   ],
   "rescate": "2026",
   "imagen": "original",
@@ -4492,9 +4508,9 @@
   "animo": [
    "nervous"
   ],
-  "tecnica": "GIF",
-  "tecnica_en": "GIF",
-  "tecnica_fr": "GIF",
+  "tecnica": "GIF, imagen escaneada",
+  "tecnica_en": "GIF, scanned image",
+  "tecnica_fr": "GIF, image scannée",
   "estilo": [],
   "corriente": []
  },
@@ -4579,7 +4595,8 @@
   ],
   "procedimiento": [
    "escaneado",
-   "animado"
+   "animado",
+   "encontrado"
   ],
   "destino": [
    "publicado",
@@ -4931,9 +4948,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video",
-  "tecnica_en": "video",
-  "tecnica_fr": "vidéo",
+  "tecnica": "video, foto y alteración generada",
+  "tecnica_en": "video, photo and generated alteration",
+  "tecnica_fr": "vidéo, photo et altération générée",
   "medidas": "480 × 740 px, 3 s",
   "imagen": "original",
   "edicion": "1",
@@ -5030,9 +5047,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video",
-  "tecnica_en": "video",
-  "tecnica_fr": "vidéo",
+  "tecnica": "video, pintura digital",
+  "tecnica_en": "video, digital painting",
+  "tecnica_fr": "vidéo, peinture numérique",
   "medidas": "480 × 720 px, 20 s",
   "imagen": "original",
   "edicion": "6",
@@ -5045,7 +5062,7 @@
  },
  {
   "id": "250512",
-  "titulo": "Already merit / Ya merito",
+  "titulo": "Already merit (Ya merito)",
   "serie": "VIDEOGIF's 720x480 px",
   "carpeta": "obra/250512_YaMerito",
   "imagenes": [
@@ -5080,9 +5097,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video",
-  "tecnica_en": "video",
-  "tecnica_fr": "vidéo",
+  "tecnica": "video, pintura digital",
+  "tecnica_en": "video, digital painting",
+  "tecnica_fr": "vidéo, peinture numérique",
   "medidas": "480 × 720 px, 2 s",
   "imagen": "original",
   "edicion": "3",
@@ -5130,9 +5147,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "video",
-  "tecnica_en": "video",
-  "tecnica_fr": "vidéo",
+  "tecnica": "video, pintura digital",
+  "tecnica_en": "video, digital painting",
+  "tecnica_fr": "vidéo, peinture numérique",
   "medidas": "480 × 720 px, 12 s",
   "imagen": "original",
   "edicion": "3",
@@ -5176,10 +5193,10 @@
    "rescatado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF",
-  "tecnica_en": "GIF",
-  "tecnica_fr": "GIF",
-  "medidas": "600 × 600 px, 3 s",
+  "tecnica": "GIF, foto encontrada",
+  "tecnica_en": "GIF, found photo",
+  "tecnica_fr": "GIF, photo trouvée",
+  "medidas": "600 × 600 px",
   "imagen": "rescatada",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1EPn3h2UWoSEbhnC1qwcQVMyYopJLW9Nab/2",
@@ -5220,10 +5237,10 @@
    "rescatado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF",
-  "tecnica_en": "GIF",
-  "tecnica_fr": "GIF",
-  "medidas": "600 × 600 px, 2 s",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
+  "medidas": "600 × 600 px",
   "imagen": "rescatada",
   "edicion": "20",
   "link": "https://objkt.com/tokens/KT1EPn3h2UWoSEbhnC1qwcQVMyYopJLW9Nab/1",
@@ -5270,9 +5287,9 @@
    "publicado",
    "vendido"
   ],
-  "tecnica": "video",
-  "tecnica_en": "video",
-  "tecnica_fr": "vidéo",
+  "tecnica": "video, pintura digital sobre foto",
+  "tecnica_en": "video, digital painting on photo",
+  "tecnica_fr": "vidéo, peinture numérique sur photo",
   "medidas": "480 × 720 px, 6 s",
   "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/1",
   "corriente": [
@@ -5320,10 +5337,10 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video",
-  "tecnica_en": "video",
-  "tecnica_fr": "vidéo",
-  "medidas": "480 × 740 px",
+  "tecnica": "video, brocha escaneada y pintura digital sobre foto",
+  "tecnica_en": "video, scanned brush and digital painting on photo",
+  "tecnica_fr": "vidéo, brosse scannée et peinture numérique sur photo",
+  "medidas": "480 × 740 px, 12 s",
   "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1TYDtWRmXaccTiSapKmzWVc197q2pTwRob/2",
@@ -5371,9 +5388,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video, fotografía y pintura digital",
-  "tecnica_en": "video, photography and digital painting",
-  "tecnica_fr": "vidéo, photographie et peinture numérique",
+  "tecnica": "video, foto, ruido filmado y pintura digital",
+  "tecnica_en": "video, photo, filmed noise and digital painting",
+  "tecnica_fr": "vidéo, photo, bruit filmé et peinture numérique",
   "medidas": "480 × 720 px, 9 s",
   "imagen": "original",
   "edicion": "10",
@@ -5562,9 +5579,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF",
-  "tecnica_en": "GIF",
-  "tecnica_fr": "GIF",
+  "tecnica": "GIF, foto",
+  "tecnica_en": "GIF, photo",
+  "tecnica_fr": "GIF, photo",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -5573,7 +5590,7 @@
  },
  {
   "id": "250427d",
-  "titulo": "singas singas",
+  "titulo": "singas",
   "serie": "La mano invisible",
   "carpeta": "obra/250427d_singas",
   "imagenes": [
@@ -5826,9 +5843,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF",
-  "tecnica_en": "GIF",
-  "tecnica_fr": "GIF",
+  "tecnica": "GIF, foto",
+  "tecnica_en": "GIF, photo",
+  "tecnica_fr": "GIF, photo",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "3",
@@ -6399,10 +6416,10 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, fotografía quemada y escaneo",
-  "tecnica_en": "GIF, burned photograph and scan",
-  "tecnica_fr": "GIF, photographie brûlée et scan",
-  "medidas": "432 × 648 px, 5 s",
+  "tecnica": "GIF, foto quemada y escaneada",
+  "tecnica_en": "GIF, burned and scanned photo",
+  "tecnica_fr": "GIF, photo brûlée et scannée",
+  "medidas": "432 × 648 px",
   "imagen": "original",
   "edicion": "7",
   "link": "https://objkt.com/tokens/KT1Gt3b5e1E7ZBYb6SUTazEorZzLjcFn1ygq/0",
@@ -6539,9 +6556,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "títere de barro e imagen generada",
-  "tecnica_en": "clay puppet and generated image",
-  "tecnica_fr": "marionnette en argile et image générée",
+  "tecnica": "títere de barro fotografiado y alteración generada",
+  "tecnica_en": "photographed clay puppet and generated alteration",
+  "tecnica_fr": "marionnette en argile photographiée et altération générée",
   "medidas": "917 × 688 px",
   "imagen": "original",
   "edicion": "1",
@@ -7244,7 +7261,7 @@
  },
  {
   "id": "250317",
-  "titulo": "Arma Personal Para Ratones / Personal Weapon for Mice",
+  "titulo": "Arma Personal Para Ratones (Personal Weapon for Mice)",
   "serie": "I might be a rat",
   "carpeta": "obra/250317_ArmaPersonalParaRatones",
   "imagenes": [
@@ -7377,7 +7394,7 @@
   "tecnica": "cartel, composición digital",
   "tecnica_en": "poster, digital composition",
   "tecnica_fr": "affiche, composition numérique",
-  "medidas": "27 × 40 in",
+  "medidas": "40 × 27 in",
   "imagen": "provisional",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/6",
@@ -7893,9 +7910,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital",
-  "tecnica_en": "digital painting",
-  "tecnica_fr": "peinture numérique",
+  "tecnica": "pintura con mouse",
+  "tecnica_en": "mouse painting",
+  "tecnica_fr": "peinture à la souris",
   "medidas": "2000 × 2000 px",
   "imagen": "original",
   "edicion": "1",
@@ -7938,9 +7955,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital",
-  "tecnica_en": "digital painting",
-  "tecnica_fr": "peinture numérique",
+  "tecnica": "pintura con mouse",
+  "tecnica_en": "mouse painting",
+  "tecnica_fr": "peinture à la souris",
   "medidas": "2000 × 2000 px",
   "imagen": "original",
   "edicion": "1",
@@ -8039,7 +8056,7 @@
   "medidas": "4000 × 4000 px",
   "imagen": "original",
   "edicion": "1",
-  "link": "https://objkt.com/tokens/KT1XkQXtq4apHzceQpGgasddg1tXbtN38Rx7/4",
+  "link": "https://objkt.com/tokens/KT1XkQXtq4apHzceQpGgasddg1tXbtN38Rx7/6",
   "corriente": [
    "popized"
   ]
@@ -8663,7 +8680,7 @@
   "tecnica": "video, pintura digital",
   "tecnica_en": "video, digital painting",
   "tecnica_fr": "vidéo, peinture numérique",
-  "medidas": "2000 × 2000 px",
+  "medidas": "2000 × 2000 px, 5 s",
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1L8avmSmzPfa7jo85CyD4sE8oae3cB4UxN/3",
@@ -9034,9 +9051,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "10",
@@ -9329,9 +9346,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video, pintura digital y animación",
-  "tecnica_en": "video, digital painting and animation",
-  "tecnica_fr": "vidéo, peinture numérique et animation",
+  "tecnica": "video, pintura digital",
+  "tecnica_en": "video, digital painting",
+  "tecnica_fr": "vidéo, peinture numérique",
   "medidas": "1000 × 1000 px, 1 s",
   "imagen": "original",
   "edicion": "3",
@@ -9377,9 +9394,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, animación y pintura digital",
-  "tecnica_en": "GIF, animation and digital painting",
-  "tecnica_fr": "GIF, animation et peinture numérique",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9424,9 +9441,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital y animación",
-  "tecnica_en": "GIF, digital painting and animation",
-  "tecnica_fr": "GIF, peinture numérique et animation",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9460,16 +9477,17 @@
    "square"
   ],
   "procedimiento": [
-   "animado"
+   "animado",
+   "pintado"
   ],
   "destino": [
    "publicado",
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, animación digital",
-  "tecnica_en": "GIF, digital animation",
-  "tecnica_fr": "GIF, animation numérique",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9513,9 +9531,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital y animación",
-  "tecnica_en": "GIF, digital painting and animation",
-  "tecnica_fr": "GIF, peinture numérique et animation",
+  "tecnica": "GIF, collage y pintura digital",
+  "tecnica_en": "GIF, collage and digital painting",
+  "tecnica_fr": "GIF, collage et peinture numérique",
   "medidas": "1000 × 2000 px",
   "imagen": "original",
   "edicion": "1",
@@ -9559,9 +9577,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1100 × 1100 px",
   "imagen": "original",
   "corriente": [
@@ -9604,9 +9622,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1200 × 1000 px",
   "imagen": "original",
   "corriente": [
@@ -9650,9 +9668,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1200 × 1000 px",
   "imagen": "original",
   "corriente": [
@@ -9695,9 +9713,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "corriente": [
@@ -9740,9 +9758,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, collage digital y pintura digital animados",
-  "tecnica_en": "GIF, animated digital painting and collage",
-  "tecnica_fr": "GIF, collage et peinture numériques animés",
+  "tecnica": "GIF, collage y pintura digital",
+  "tecnica_en": "GIF, collage and digital painting",
+  "tecnica_fr": "GIF, collage et peinture numérique",
   "medidas": "1100 × 1000 px",
   "imagen": "original",
   "corriente": []
@@ -9784,9 +9802,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1001 × 904 px",
   "imagen": "original",
   "corriente": [
@@ -9831,9 +9849,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "corriente": [
@@ -9873,10 +9891,10 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "video, pintura digital y animación",
-  "tecnica_en": "video, digital painting and animation",
-  "tecnica_fr": "vidéo, peinture numérique et animation",
-  "medidas": "2000 × 3000 px",
+  "tecnica": "video, pintura digital",
+  "tecnica_en": "video, digital painting",
+  "tecnica_fr": "vidéo, peinture numérique",
+  "medidas": "2000 × 3000 px, 5 s",
   "imagen": "original",
   "corriente": []
  },
@@ -9915,9 +9933,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "2000 × 2000 px",
   "imagen": "original",
   "corriente": []
@@ -9998,9 +10016,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "2200 × 2200 px",
   "imagen": "original",
   "corriente": [
@@ -10045,9 +10063,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "2200 × 2200 px",
   "imagen": "original",
   "corriente": [
@@ -10087,9 +10105,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, 3D",
-  "tecnica_en": "GIF, 3D",
-  "tecnica_fr": "GIF, 3D",
+  "tecnica": "GIF, animación 3D",
+  "tecnica_en": "GIF, 3D animation",
+  "tecnica_fr": "GIF, animation 3D",
   "medidas": "540 × 960 px",
   "imagen": "provisional",
   "edicion": "1",
@@ -10241,7 +10259,7 @@
  },
  {
   "id": "240425",
-  "titulo": "No Dreams for Joe",
+  "titulo": "No Dreams For Joe",
   "serie": "Intro",
   "carpeta": "obra/240425_NoDreamsForJoe",
   "imagenes": [
@@ -10331,7 +10349,8 @@
   "link": "https://objkt.com/tokens/KT1PNxxmkLZGfSg4efQD7ghnuwJCntoG6LPM/11",
   "corriente": [
    "minimized"
-  ]
+  ],
+  "medidas": "medidas variables"
  },
  {
   "id": "240405",
@@ -10563,9 +10582,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, collage y pintura digital",
+  "tecnica_en": "GIF, collage and digital painting",
+  "tecnica_fr": "GIF, collage et peinture numérique",
   "medidas": "1600 × 1600 px",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/3",
@@ -10606,9 +10625,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital sobre foto",
+  "tecnica_en": "GIF, digital painting on photo",
+  "tecnica_fr": "GIF, peinture numérique sur photo",
   "medidas": "315 × 700 px",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/2",
@@ -10652,7 +10671,7 @@
   "tecnica": "dibujo digital sobre foto",
   "tecnica_en": "digital drawing on photo",
   "tecnica_fr": "dessin numérique sur photo",
-  "medidas": "1473 × 882 px",
+  "medidas": "882 × 1473 px",
   "imagen": "original",
   "link": "https://objkt.com/tokens/KT1HcgWimMQ9yK4JGAg89GhARiea2b9mx3wk/8",
   "estilo": [],
@@ -11069,9 +11088,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "video, pintura digital y animación",
-  "tecnica_en": "video, digital painting and animation",
-  "tecnica_fr": "vidéo, peinture numérique et animation",
+  "tecnica": "video, pintura digital",
+  "tecnica_en": "video, digital painting",
+  "tecnica_fr": "vidéo, peinture numérique",
   "medidas": "1000 × 1000 px, 8 s",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x918d0f6e209813470d84ea6a6cd61a7880c4a8e1/2",
@@ -11112,9 +11131,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "560 × 560 px",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x918d0f6e209813470d84ea6a6cd61a7880c4a8e1/1",
@@ -11200,9 +11219,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, animación",
-  "tecnica_en": "GIF, animation",
-  "tecnica_fr": "GIF, animation",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "500 × 500 px",
   "imagen": "original",
   "edicion": "8",
@@ -11244,9 +11263,9 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "video, pintura digital y animación",
-  "tecnica_en": "video, digital painting and animation",
-  "tecnica_fr": "vidéo, peinture numérique et animation",
+  "tecnica": "video, pintura digital",
+  "tecnica_en": "video, digital painting",
+  "tecnica_fr": "vidéo, peinture numérique",
   "medidas": "1000 × 1000 px, 26 s",
   "imagen": "original",
   "link": "https://zora.co/collect/zora:0x3234d43ca03aa608892f588f71316decf082cf70/1",
@@ -11292,9 +11311,9 @@
    "publicado",
    "destruido"
   ],
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "500 × 500 px",
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1CVtAkCcBemC2g4MmwB9DaZ8vVX2PV1gxK/2",
@@ -11333,7 +11352,8 @@
    "horizontal"
   ],
   "procedimiento": [
-   "pintado"
+   "pintado",
+   "generado"
   ],
   "destino": [
    "publicado",
@@ -11432,10 +11452,10 @@
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "video, 3D y animación",
-  "tecnica_en": "video, 3D and animation",
-  "tecnica_fr": "vidéo, 3D et animation",
-  "medidas": "2000 × 2000 px",
+  "tecnica": "video, animación 3D",
+  "tecnica_en": "video, 3D animation",
+  "tecnica_fr": "vidéo, animation 3D",
+  "medidas": "2000 × 2000 px, 2 s",
   "imagen": "original",
   "edicion": "25",
   "link": "https://objkt.com/tokens/KT1FAQUiVHpv5hsbPnoWbmFcu4sWtuKueZeG/0",
@@ -11852,7 +11872,7 @@
   "tecnica": "pintura en Paint 3D",
   "tecnica_en": "Paint 3D painting",
   "tecnica_fr": "peinture sur Paint 3D",
-  "medidas": "1180 × 664 px",
+  "medidas": "664 × 1180 px",
   "imagen": "rescatada",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/0",

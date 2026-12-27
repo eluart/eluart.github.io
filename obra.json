@@ -5132,7 +5132,9 @@
    "blush"
   ],
   "cualidad": [],
-  "motivo": [],
+  "motivo": [
+   "abstract"
+  ],
   "formato": [
    "horizontal"
   ],
@@ -6113,7 +6115,9 @@
   "animo": [
    "nervous"
   ],
-  "motivo": [],
+  "motivo": [
+   "abstract"
+  ],
   "formato": [
    "square"
   ],
@@ -6347,7 +6351,9 @@
   "animo": [
    "nervous"
   ],
-  "motivo": [],
+  "motivo": [
+   "abstract"
+  ],
   "formato": [
    "horizontal"
   ],
@@ -8447,7 +8453,8 @@
    "bored"
   ],
   "motivo": [
-   "interior"
+   "interior",
+   "still life"
   ],
   "formato": [
    "square"
@@ -8495,7 +8502,8 @@
    "bored"
   ],
   "motivo": [
-   "interior"
+   "interior",
+   "still life"
   ],
   "formato": [
    "square"
@@ -8540,7 +8548,8 @@
    "nervous"
   ],
   "motivo": [
-   "interior"
+   "interior",
+   "still life"
   ],
   "formato": [
    "square"
@@ -8587,7 +8596,8 @@
    "bored"
   ],
   "motivo": [
-   "interior"
+   "interior",
+   "still life"
   ],
   "formato": [
    "square"
@@ -8909,7 +8919,9 @@
   "animo": [
    "calm"
   ],
-  "motivo": [],
+  "motivo": [
+   "still life"
+  ],
   "formato": [
    "square"
   ],
@@ -8956,7 +8968,9 @@
   "animo": [
    "calm"
   ],
-  "motivo": [],
+  "motivo": [
+   "still life"
+  ],
   "formato": [
    "square"
   ],
@@ -9004,7 +9018,9 @@
   "animo": [
    "calm"
   ],
-  "motivo": [],
+  "motivo": [
+   "still life"
+  ],
   "formato": [
    "square"
   ],
@@ -9051,7 +9067,9 @@
   "animo": [
    "calm"
   ],
-  "motivo": [],
+  "motivo": [
+   "still life"
+  ],
   "formato": [
    "square"
   ],
@@ -11276,7 +11294,9 @@
   "estilo": [
    "magrittiano"
   ],
-  "motivo": [],
+  "motivo": [
+   "portrait"
+  ],
   "animo": [
    "calm"
   ],
@@ -11364,7 +11384,9 @@
    "glossy"
   ],
   "estilo": [],
-  "motivo": [],
+  "motivo": [
+   "abstract"
+  ],
   "animo": [],
   "formato": [
    "square"
@@ -13932,7 +13954,9 @@
    "bright"
   ],
   "estilo": [],
-  "motivo": [],
+  "motivo": [
+   "still life"
+  ],
   "animo": [
    "nervous"
   ],
@@ -13977,7 +14001,9 @@
    "bright"
   ],
   "estilo": [],
-  "motivo": [],
+  "motivo": [
+   "architecture"
+  ],
   "animo": [
    "nervous"
   ],
@@ -14150,7 +14176,9 @@
    "rough"
   ],
   "estilo": [],
-  "motivo": [],
+  "motivo": [
+   "architecture"
+  ],
   "animo": [
    "calm"
   ],
@@ -20190,7 +20218,9 @@
   "exhibicion": [
    "Mobileye, Užice (Serbia), 2007"
   ],
-  "motivo": [],
+  "motivo": [
+   "figure"
+  ],
   "animo": [
    "nervous"
   ],
@@ -20541,7 +20571,9 @@
   "exhibicion": [
    "Mobileye, Užice (Serbia), 2007"
   ],
-  "motivo": [],
+  "motivo": [
+   "architecture"
+  ],
   "animo": [
    "bored"
   ],

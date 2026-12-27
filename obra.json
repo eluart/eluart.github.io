@@ -6574,16 +6574,15 @@
   "procedimiento": [
    "construido",
    "fotografiado",
-   "pintado",
    "generado"
   ],
   "destino": [
    "publicado"
   ],
   "rescate": "2026",
-  "tecnica": "escultura de barro, pintura con mouse e imagen generada",
-  "tecnica_en": "clay sculpture, mouse painting and generated image",
-  "tecnica_fr": "sculpture en argile, peinture à la souris et image générée",
+  "tecnica": "calavera de plástico cubierta de barro, fotografiada, y contexto generado",
+  "tecnica_en": "plastic skeleton covered in clay, photographed, and generated context",
+  "tecnica_fr": "squelette en plastique couvert d'argile, photographié, et contexte généré",
   "medidas": "3684 × 3024 px",
   "imagen": "original",
   "edicion": "1",

@@ -21451,7 +21451,8 @@
    "L'école de Stéphanie, performance colectivo de Claude Closky, La Force de l'art, Grand Palais, París, 2006"
   ],
   "estilo": [],
-  "corriente": []
+  "corriente": [],
+  "medidas": "medidas variables"
  },
  {
   "id": "060018",
@@ -21640,7 +21641,7 @@
  },
  {
   "id": "060013",
-  "titulo": "Hojas de palma",
+  "titulo": "Palmas II (Hojas de palma)",
   "carpeta": "obra/060013_HojasDePalma",
   "imagenes": [
    "01.jpg"
@@ -21683,7 +21684,7 @@
  },
  {
   "id": "060012",
-  "titulo": "Sin título (horizontes y hojas de palma)",
+  "titulo": "Palmas I (Horizontes y hojas de palma)",
   "carpeta": "obra/060012_Sintitulopalmas",
   "imagenes": [
    "01.jpg"
@@ -21863,7 +21864,7 @@
  },
  {
   "id": "060008",
-  "titulo": "Zones",
+  "titulo": "Zones (En rouge, gris et bleu)",
   "carpeta": "obra/060008_Zones",
   "imagenes": [
    "01.jpg"
@@ -21943,7 +21944,7 @@
    "perdido"
   ],
   "rescate": "2026",
-  "medidas": "76 × 76 cm",
+  "medidas": "90 × 90 cm",
   "imagen": "original",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
@@ -21953,7 +21954,7 @@
  },
  {
   "id": "060006",
-  "titulo": "Onions / En vert et noir",
+  "titulo": "Onions (En vert et noir)",
   "carpeta": "obra/060006_EnVertEtNoir",
   "imagenes": [
    "01.jpg"
@@ -22234,7 +22235,8 @@
   "estilo": [
    "constabliano"
   ],
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "060001i",
@@ -22284,7 +22286,8 @@
   "estilo": [],
   "corriente": [
    "minimized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "060001h",
@@ -22333,7 +22336,8 @@
   "estilo": [],
   "corriente": [
    "minimized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "060001g",
@@ -22384,7 +22388,8 @@
    "constabliano",
    "richteriano"
   ],
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "060001f",
@@ -22431,7 +22436,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "estilo": [],
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "060001e",
@@ -22481,7 +22487,8 @@
   "estilo": [
    "constabliano"
   ],
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "060001d",
@@ -22528,7 +22535,8 @@
   "estilo": [
    "constabliano"
   ],
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "060001c",
@@ -22581,7 +22589,8 @@
    "constabliano",
    "richteriano"
   ],
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "060001b",
@@ -22627,7 +22636,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "estilo": [],
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "060001a",
@@ -22673,7 +22683,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "estilo": [],
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "060001",
@@ -22730,7 +22741,8 @@
   "tecnica_en": "installation: ten paintings hung in relation to MAC VAL works",
   "tecnica_fr": "installation : dix peintures accrochées en relation avec des œuvres du MAC VAL",
   "estilo": [],
-  "corriente": []
+  "corriente": [],
+  "medidas": "medidas variables"
  },
  {
   "id": "051222",

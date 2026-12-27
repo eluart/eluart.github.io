@@ -1460,7 +1460,9 @@
   "cualidad": [
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "wardiano"
+  ],
   "animo": [
    "nervous"
   ],
@@ -1504,7 +1506,9 @@
   "cualidad": [
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "wardiano"
+  ],
   "animo": [
    "nervous"
   ],
@@ -1548,7 +1552,9 @@
   "cualidad": [
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "wardiano"
+  ],
   "animo": [
    "nervous"
   ],
@@ -3082,7 +3088,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "wardiano"
+  ],
   "motivo": [
    "landscape",
    "abstract"
@@ -3130,7 +3138,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "wardiano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -3178,7 +3188,9 @@
    "rough",
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "wardiano"
+  ],
   "motivo": [
    "landscape",
    "abstract"
@@ -3225,7 +3237,9 @@
    "rough",
    "bright"
   ],
-  "estilo": [],
+  "estilo": [
+   "wardiano"
+  ],
   "motivo": [
    "landscape",
    "abstract"
@@ -3271,7 +3285,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "wardiano"
+  ],
   "motivo": [
    "landscape",
    "abstract"
@@ -11251,7 +11267,9 @@
   "cualidad": [
    "rough"
   ],
-  "estilo": [],
+  "estilo": [
+   "wardiano"
+  ],
   "motivo": [
    "abstract"
   ],
@@ -11386,7 +11404,9 @@
    "rough",
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "wardiano"
+  ],
   "motivo": [
    "abstract"
   ],

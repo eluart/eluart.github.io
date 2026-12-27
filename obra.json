@@ -18283,7 +18283,7 @@
   "tecnica": "pastel seco y pastel al óleo sobre bastidor de madera",
   "tecnica_en": "soft pastel and oil pastel on wood panel",
   "tecnica_fr": "pastel sec et pastel à l'huile sur panneau de bois",
-  "medidas": "20.5 × 25.5 cm",
+  "medidas": "20,5 × 25,5 cm",
   "imagen": "original",
   "estilo": [],
   "corriente": [
@@ -18334,7 +18334,8 @@
   "corriente": [],
   "sola": [
    "02_sala.jpg"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "170506",
@@ -18347,8 +18348,6 @@
    "2017"
   ],
   "color": [
-   "white",
-   "blue",
    "red"
   ],
   "cualidad": [
@@ -18382,7 +18381,8 @@
   "corriente": [],
   "sola": [
    "02_sala.jpg"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "cualidad": [

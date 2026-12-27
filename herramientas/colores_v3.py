@@ -1,7 +1,7 @@
 # Color v3 (25/12/2026): el color tiene que DOMINAR la imagen, como la cualidad.
 # REGLA APLICADA: si ≥ 6 % de la superficie tiene color, entran las familias cromáticas con ≥ 30 % del peso de color
 # (saturación × luz), máximo 2; si no, blanco/gris/negro con ≥ 25 % de superficie, máximo 2. Antes: 15 % y hasta 3.
-# Excepción manual: Totems (170506), porque la foto incluye otra obra de fondo.
+# Sin excepciones a mano (27/12/2026). Se mide la obra, no lo que tiene detrás: en Totems (170506) se midieron solo las seis piezas.
 # (La función de abajo fue una prueba por superficie ponderada; dejaba todo gris y se descartó.)
 # Se mide la superficie de cada familia (incluidos blanco, gris y negro). Lo cromático pesa
 # un poco más según su saturación (hasta x1.5), para que un rojo vivo no pierda ante un gris sucio,

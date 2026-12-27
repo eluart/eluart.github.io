@@ -2143,9 +2143,9 @@
    "publicado",
    "vendido"
   ],
-  "tecnica": "video, 3D y pintura digital",
-  "tecnica_en": "video, 3D and digital painting",
-  "tecnica_fr": "vidéo, 3D et peinture numérique",
+  "tecnica": "video, 3D generado y pintura digital",
+  "tecnica_en": "video, generated 3D and digital painting",
+  "tecnica_fr": "vidéo, 3D générée et peinture numérique",
   "medidas": "2000 × 2000 px, 5 s",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1KT7W5x6Fi8YzkgvjAU1kJF8PwWcQJVH9s/1",
@@ -5193,9 +5193,9 @@
    "rescatado"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, foto encontrada",
-  "tecnica_en": "GIF, found photo",
-  "tecnica_fr": "GIF, photo trouvée",
+  "tecnica": "GIF, foto",
+  "tecnica_en": "GIF, photo",
+  "tecnica_fr": "GIF, photo",
   "medidas": "600 × 600 px",
   "imagen": "rescatada",
   "edicion": "10",
@@ -7364,7 +7364,7 @@
   "serie": "27 X 40",
   "carpeta": "obra/250310_RuidoInfluencia",
   "imagenes": [
-   "01.jpg"
+   "01_original.jpg"
   ],
   "ano": [
    "2025"
@@ -7395,7 +7395,7 @@
   "tecnica_en": "poster, digital composition",
   "tecnica_fr": "affiche, composition numérique",
   "medidas": "40 × 27 in",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1V1rmHzEiCCYyz1FWMnYCFFr9uaXyU63hp/6",
   "corriente": []
@@ -10079,7 +10079,7 @@
   "serie": "Intro",
   "carpeta": "obra/250105_ModernPlayground",
   "imagenes": [
-   "01.jpg"
+   "01_original.gif"
   ],
   "ano": [
    "2025"
@@ -10109,7 +10109,7 @@
   "tecnica_en": "GIF, 3D animation",
   "tecnica_fr": "GIF, animation 3D",
   "medidas": "540 × 960 px",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1GkDNLSyLk5G3STwCjFC8Hw5KieWh59VrV/2",
   "corriente": []
@@ -10213,7 +10213,7 @@
   "serie": "Strange Rocks (Satellites)",
   "carpeta": "obra/241221_PiedraSedienta",
   "imagenes": [
-   "01.jpg"
+   "01_original.jpg"
   ],
   "ano": [
    "2024"
@@ -10250,7 +10250,7 @@
   "tecnica_en": "digital painting",
   "tecnica_fr": "peinture numérique",
   "medidas": "2000 × 2000 px",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT1SsVQ8YmZuGtfoizieY5ie8wpFCwy1iTPV/0",
   "corriente": [

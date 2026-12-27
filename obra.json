@@ -14666,7 +14666,7 @@
   "titulo": "Night Train Murders (not the film)",
   "carpeta": "obra/211229_NightTrainMurders",
   "imagenes": [
-   "01.jpg"
+   "01_original.gif"
   ],
   "ano": [
    "2021"
@@ -14700,7 +14700,7 @@
   "tecnica_en": "GIF, digital painting",
   "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "3",
   "link": "https://objkt.com/tokens/KT18pVpRXKPY2c4U2yFEGSH3ZnhB2kL8kwXS/16796",
   "corriente": []
@@ -14786,9 +14786,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "22",
@@ -15492,9 +15492,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "500 × 500 px",
   "imagen": "original",
   "edicion": "100",
@@ -15538,9 +15538,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "493 × 638 px",
   "imagen": "original",
   "edicion": "40",
@@ -15584,9 +15584,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, pintura digital animada",
-  "tecnica_en": "GIF, animated digital painting",
-  "tecnica_fr": "GIF, peinture numérique animée",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "709 × 851 px",
   "imagen": "original",
   "edicion": "500",
@@ -15977,12 +15977,12 @@
    "nervous"
   ],
   "rescate": "2026",
-  "imagen": "provisional",
+  "imagen": "original",
   "id": "211021",
   "titulo": "nonosono",
   "carpeta": "obra/211021_nonosono",
   "imagenes": [
-   "01.jpg"
+   "01_original.jpg"
   ],
   "ano": [
    "2021"
@@ -16008,7 +16008,8 @@
   "serie": "hic et nunc",
   "corriente": [
    "expressionized"
-  ]
+  ],
+  "medidas": "5102 × 5102 px"
  },
  {
   "id": "211019",
@@ -16052,7 +16053,8 @@
   "corriente": [
    "cartoonized",
    "memeized"
-  ]
+  ],
+  "medidas": "4535 × 5102 px"
  },
  {
   "id": "211018",
@@ -16519,7 +16521,8 @@
   "link": "https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/540",
   "corriente": [
    "expressionized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "210525",
@@ -16929,7 +16932,8 @@
   "color": [
    "red"
   ],
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "ano": [
@@ -16974,7 +16978,8 @@
   ],
   "corriente": [
    "expressionized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "ano": [
@@ -17016,7 +17021,8 @@
   ],
   "corriente": [
    "expressionized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "210103",

@@ -19081,6 +19081,10 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19126,11 +19130,15 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
   "id": "070715f",
-  "titulo": "Salvation Army",
+  "titulo": "Grayscape (Salvation Army)",
   "carpeta": "obra/070715f_SalvationArmy",
   "imagenes": [
    "01.jpg"
@@ -19172,11 +19180,15 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
   "id": "070715e",
-  "titulo": "Rastaquère",
+  "titulo": "Jamaica (Rastaquère)",
   "carpeta": "obra/070715e_Rastaquère",
   "imagenes": [
    "01.jpg"
@@ -19216,11 +19228,15 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
   "id": "070715d",
-  "titulo": "Orange marron",
+  "titulo": "Orage (Orange marron)",
   "carpeta": "obra/070715d_Orangemarron",
   "imagenes": [
    "01.jpg"
@@ -19260,11 +19276,15 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
   "id": "070715c",
-  "titulo": "Lost",
+  "titulo": "Little Rothko (Lost)",
   "carpeta": "obra/070715c_Lost",
   "imagenes": [
    "01.jpg"
@@ -19306,6 +19326,10 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19351,6 +19375,10 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19396,6 +19424,10 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19441,6 +19473,10 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19487,6 +19523,10 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19532,6 +19572,10 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19577,6 +19621,10 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19621,11 +19669,15 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
   "id": "070709c",
-  "titulo": "Braun Sugar / Brown Sugar",
+  "titulo": "Braun Sugar (Brown Sugar)",
   "carpeta": "obra/070709c_BraunSugar",
   "imagenes": [
    "01.jpg"
@@ -19666,6 +19718,10 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19697,8 +19753,7 @@
    "pintado"
   ],
   "destino": [
-   "exhibido",
-   "vendido"
+   "regalado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -19752,7 +19807,8 @@
   "estilo": [],
   "corriente": [
    "expressionized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "070708m",
@@ -19829,6 +19885,7 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "desconocido"
   ],
   "rescate": "2026",
@@ -19842,6 +19899,9 @@
   ],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19875,6 +19935,7 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "perdido"
   ],
   "rescate": "2026",
@@ -19887,6 +19948,10 @@
   ],
   "corriente": [
    "minimized"
+  ],
+  "medidas": "210 × 110 cm",
+  "exhibicion": [
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -19918,14 +19983,15 @@
    "pintado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "prestado"
   ],
   "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
+  "tecnica": "tríptico, óleo sobre tela",
+  "tecnica_en": "triptych, oil on canvas",
+  "tecnica_fr": "triptyque, huile sur toile",
   "imagen": "original",
-  "medidas": "tríptico, 22 × 14 cm c/u",
+  "medidas": "22 × 14 cm c/u",
   "exhibicion": [
    "Novembre à Vitry, Vitry-sur-Seine, 2007"
   ],
@@ -19968,15 +20034,17 @@
    "pintado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "prestado"
   ],
   "rescate": "2026",
-  "tecnica": "óleo sobre tela",
-  "tecnica_en": "oil on canvas",
-  "tecnica_fr": "huile sur toile",
+  "tecnica": "díptico, óleo sobre tela y soleras de metal",
+  "tecnica_en": "diptych, oil on canvas and metal bars",
+  "tecnica_fr": "diptyque, huile sur toile et barres de métal",
   "imagen": "original",
-  "medidas": "díptico, 18 × 12 cm c/u",
+  "medidas": "18 × 12 cm c/u",
   "exhibicion": [
+   "Diploma ENSBA, París, 2007",
    "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
   ],
   "estilo": [],
@@ -20014,6 +20082,7 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "desconocido"
   ],
   "rescate": "2026",
@@ -20025,6 +20094,9 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -20065,7 +20137,7 @@
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
-  "medidas": "40 × 100 cm",
+  "medidas": "25 × 100 cm",
   "imagen": "original",
   "exhibicion": [
    "Diploma ENSBA, París, 2007"
@@ -20108,17 +20180,21 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "técnica mixta",
-  "tecnica_en": "mixed media",
-  "tecnica_fr": "technique mixte",
+  "tecnica": "tríptico, técnica mixta",
+  "tecnica_en": "triptych, mixed media",
+  "tecnica_fr": "triptyque, technique mixte",
   "imagen": "original",
-  "medidas": "tríptico, 20 × 20 × 5 cm c/u",
+  "medidas": "20 × 20 × 5 cm c/u",
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
@@ -20149,6 +20225,7 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "desconocido"
   ],
   "rescate": "2026",
@@ -20156,16 +20233,19 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "130 × 195 cm",
+  "medidas": "195 × 130 cm",
   "estilo": [],
   "corriente": [
    "expressionized",
    "impressionized"
+  ],
+  "exhibicion": [
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
   "id": "070708b",
-  "titulo": "Sans titre / Café naranja",
+  "titulo": "Café naranja",
   "carpeta": "obra/070708b_Cafénaranja",
   "imagenes": [
    "01.jpg"
@@ -20193,14 +20273,15 @@
    "pintado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "incierto"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "100 × 30 cm",
+  "medidas": "100 × 25 cm",
   "exhibicion": [
    "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
   ],
@@ -20252,11 +20333,15 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
   "id": "070705b",
-  "titulo": "-- (double negative) / Climax or (-)",
+  "titulo": "-- double negative (Climax)",
   "carpeta": "obra/070705b_doublenegative",
   "imagenes": [
    "01.jpg"
@@ -20285,7 +20370,8 @@
    "pintado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "prestado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -20294,6 +20380,7 @@
   "imagen": "original",
   "medidas": "21 × 18,5 cm",
   "exhibicion": [
+   "Galerie Kennory Kim, París, 2007",
    "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
   ],
   "estilo": [],
@@ -20303,7 +20390,7 @@
  },
  {
   "id": "070705a",
-  "titulo": "- (negative) / Negative",
+  "titulo": "- negative",
   "carpeta": "obra/070705a_negative",
   "imagenes": [
    "01.jpg"
@@ -20331,7 +20418,8 @@
    "pintado"
   ],
   "destino": [
-   "exhibido"
+   "exhibido",
+   "prestado"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",
@@ -20340,6 +20428,7 @@
   "imagen": "original",
   "medidas": "21 × 18,5 cm",
   "exhibicion": [
+   "Diploma ENSBA, París, 2007",
    "Prix Keskar, École nationale supérieure des Beaux-Arts, París, 2008"
   ],
   "estilo": [],
@@ -20377,6 +20466,7 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "desconocido"
   ],
   "rescate": "2026",
@@ -20384,16 +20474,19 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "40 × 100 cm",
+  "medidas": "25 × 100 cm",
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Diploma ENSBA, París, 2007"
   ]
  },
  {
   "id": "070213a5",
-  "titulo": "Sin título (voda)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Voda voda",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a5_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20437,8 +20530,8 @@
  },
  {
   "id": "070213a15",
-  "titulo": "Sin título (carrusel)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Huida",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a15_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20481,8 +20574,8 @@
  },
  {
   "id": "070213a14",
-  "titulo": "Sin título (remaches)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Lona",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a14_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20526,8 +20619,8 @@
  },
  {
   "id": "070213a13",
-  "titulo": "Sin título (cables)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Cables",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a13_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20571,8 +20664,8 @@
  },
  {
   "id": "070213a12",
-  "titulo": "Sin título (franjas)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Cama",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a12_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20614,8 +20707,8 @@
  },
  {
   "id": "070213a11",
-  "titulo": "Sin título (grava)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Pintura",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a11_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20658,8 +20751,8 @@
  },
  {
   "id": "070213a10",
-  "titulo": "Sin título (madera)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Tapiz",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a10_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20702,8 +20795,8 @@
  },
  {
   "id": "070213a09",
-  "titulo": "Sin título (línea)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Ventana",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a09_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20747,8 +20840,8 @@
  },
  {
   "id": "070213a08",
-  "titulo": "Sin título (tela verde)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Alfombra",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a08_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20791,8 +20884,8 @@
  },
  {
   "id": "070213a07",
-  "titulo": "Sin título (casas)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Vivienda",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a07_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20836,8 +20929,8 @@
  },
  {
   "id": "070213a06",
-  "titulo": "Sin título (piedra)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Barda",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a06_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20882,8 +20975,8 @@
  },
  {
   "id": "070213a05",
-  "titulo": "Sin título (ladera)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Panorama",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a05_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20925,8 +21018,8 @@
  },
  {
   "id": "070213a03",
-  "titulo": "Sin título (anuncios)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Espectacular",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a03_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -20969,8 +21062,8 @@
  },
  {
   "id": "070213a02",
-  "titulo": "Sin título (naranja)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Barrera",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a02_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -21014,8 +21107,8 @@
  },
  {
   "id": "070213a01",
-  "titulo": "Sin título (muro)",
-  "serie": "Panoramas / Breakpoints",
+  "titulo": "Banqueta",
+  "serie": "Panoramas (Breakpoints)",
   "carpeta": "obra/070213a01_Breakpoints",
   "imagenes": [
    "01.jpg"
@@ -21059,7 +21152,7 @@
  },
  {
   "id": "070009",
-  "titulo": "Little Homer / Sans titre",
+  "titulo": "Little Homer",
   "carpeta": "obra/070009_LittleHomer",
   "imagenes": [
    "01.jpg"
@@ -21099,7 +21192,7 @@
  },
  {
   "id": "070008",
-  "titulo": "Dalton II / Sans titre (Dalton)",
+  "titulo": "Dalton II",
   "carpeta": "obra/070008_DaltonII",
   "imagenes": [
    "01.jpg"
@@ -21146,7 +21239,7 @@
  },
  {
   "id": "070007",
-  "titulo": "Dalton I / Caresser dans le sens du poil",
+  "titulo": "Dalton I (Caresser dans le sens du poil)",
   "carpeta": "obra/070007_DaltonI",
   "imagenes": [
    "01.jpg"
@@ -21220,6 +21313,7 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "desconocido"
   ],
   "rescate": "2026",
@@ -21227,10 +21321,13 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "medidas": "21 × 18,5 cm",
+  "medidas": "18,5 × 21 cm",
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007"
   ]
  },
  {
@@ -21263,6 +21360,7 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "desconocido"
   ],
   "rescate": "2026",
@@ -21274,6 +21372,9 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007"
   ]
  },
  {
@@ -21306,6 +21407,7 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "desconocido"
   ],
   "rescate": "2026",
@@ -21316,6 +21418,10 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "medidas": "24 × 33,5 cm",
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007"
   ]
  },
  {
@@ -21348,6 +21454,7 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "desconocido"
   ],
   "rescate": "2026",
@@ -21359,6 +21466,9 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007"
   ]
  },
  {
@@ -21391,6 +21501,7 @@
    "pintado"
   ],
   "destino": [
+   "exhibido",
    "desconocido"
   ],
   "rescate": "2026",
@@ -21402,6 +21513,9 @@
   "estilo": [],
   "corriente": [
    "minimized"
+  ],
+  "exhibicion": [
+   "Galerie Kennory Kim, París, 2007"
   ]
  },
  {

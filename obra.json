@@ -4332,6 +4332,53 @@
   ]
  },
  {
+  "id": "250521",
+  "titulo": "Lost_in_details",
+  "serie": "VIDEO_GIFs_700px",
+  "carpeta": "obra/250521_Lostindetails",
+  "imagenes": [
+   "01.mp4"
+  ],
+  "ano": [
+   "2025"
+  ],
+  "color": [
+   "orange",
+   "yellow"
+  ],
+  "cualidad": [],
+  "estilo": [
+   "warholiano"
+  ],
+  "motivo": [
+   "figure"
+  ],
+  "animo": [],
+  "formato": [
+   "square"
+  ],
+  "procedimiento": [
+   "encontrado",
+   "escaneado",
+   "animado"
+  ],
+  "destino": [
+   "publicado"
+  ],
+  "rescate": "2026",
+  "tecnica": "video, imagen escaneada",
+  "tecnica_en": "video, scanned image",
+  "tecnica_fr": "vidéo, image scannée",
+  "medidas": "700 × 700 px",
+  "imagen": "original",
+  "edicion": "1",
+  "link": "https://www.transient.xyz/nfts/ethereum/0x93a7b0fd09d9f94a55276618db3f88c7db94517f/1",
+  "corriente": [
+   "glitcheado",
+   "popized"
+  ]
+ },
+ {
   "id": "250520b",
   "titulo": "Philosophy_had_broken",
   "serie": "GIFs_fORMATOs_vARIABLEs",

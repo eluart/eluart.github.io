@@ -12879,7 +12879,7 @@
   "serie": "Suspended Animation",
   "carpeta": "obra/230804_WomanwithBlackDog",
   "imagenes": [
-   "01.jpg"
+   "01_original.jpg"
   ],
   "ano": [
    "2023"
@@ -12909,7 +12909,7 @@
   "tecnica_en": "generated image",
   "tecnica_fr": "image générée",
   "medidas": "2500 × 3250 px",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "2",
   "link": "https://objkt.com/tokens/KT1XFk9EvPXGxTD9P6jNK67VWAo9F7Ue14u9/7",
   "animo": [],
@@ -13134,7 +13134,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "220901",
@@ -13175,7 +13176,8 @@
   "tecnica_en": "oil on canvas",
   "tecnica_fr": "huile sur toile",
   "imagen": "original",
-  "corriente": []
+  "corriente": [],
+  "medidas": "desconocidas"
  },
  {
   "id": "220830b",
@@ -13218,7 +13220,8 @@
   "imagen": "original",
   "corriente": [
    "minimized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "220830a",
@@ -13259,7 +13262,8 @@
   "imagen": "original",
   "corriente": [
    "minimized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "220825",
@@ -13347,14 +13351,15 @@
   "imagen": "original",
   "corriente": [
    "minimized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "220823",
   "titulo": "Bonito",
   "carpeta": "obra/220823_Bonito",
   "imagenes": [
-   "01.jpg"
+   "01_original.png"
   ],
   "ano": [
    "2022"
@@ -13387,7 +13392,7 @@
   "tecnica_en": "MS Paint painting",
   "tecnica_fr": "peinture sur MS Paint",
   "medidas": "800 × 1039 px",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "10",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/4",
   "corriente": [
@@ -13399,7 +13404,7 @@
   "titulo": "Front Page",
   "carpeta": "obra/220819d_FrontPage",
   "imagenes": [
-   "01.jpg"
+   "01_original.png"
   ],
   "ano": [
    "2022"
@@ -13434,7 +13439,7 @@
   "tecnica_en": "MS Paint painting",
   "tecnica_fr": "peinture sur MS Paint",
   "medidas": "758 × 552 px",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/3",
   "corriente": [
@@ -13446,7 +13451,7 @@
   "titulo": "Any Country",
   "carpeta": "obra/220819c_AnyCountry",
   "imagenes": [
-   "01.jpg"
+   "01_original.png"
   ],
   "ano": [
    "2022"
@@ -13481,7 +13486,7 @@
   "tecnica_en": "MS Paint painting",
   "tecnica_fr": "peinture sur MS Paint",
   "medidas": "758 × 1206 px",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/2",
   "corriente": [
@@ -13493,7 +13498,7 @@
   "titulo": "Sides",
   "carpeta": "obra/220819b_Sides",
   "imagenes": [
-   "01.jpg"
+   "01_original.png"
   ],
   "ano": [
    "2022"
@@ -13524,7 +13529,7 @@
   "tecnica_en": "MS Paint painting",
   "tecnica_fr": "peinture sur MS Paint",
   "medidas": "758 × 576 px",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/1",
   "corriente": []
@@ -13534,7 +13539,7 @@
   "titulo": "Pink Landscape",
   "carpeta": "obra/220819a_PinkLandscape",
   "imagenes": [
-   "01.jpg"
+   "01_original.png"
   ],
   "ano": [
    "2022"
@@ -13567,7 +13572,7 @@
   "tecnica_en": "MS Paint painting",
   "tecnica_fr": "peinture sur MS Paint",
   "medidas": "758 × 1261 px",
-  "imagen": "provisional",
+  "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1Hz83G7PY7RA7Ce3LHYx1kG4TwdxtHjn9X/0",
   "corriente": [
@@ -13613,7 +13618,8 @@
   "imagen": "original",
   "corriente": [
    "minimized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "220430",
@@ -13654,7 +13660,8 @@
   "imagen": "original",
   "corriente": [
    "minimized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "220411",
@@ -14205,9 +14212,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF",
-  "tecnica_en": "GIF",
-  "tecnica_fr": "GIF",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "4",
@@ -14294,9 +14301,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, Paint y Photoshop",
-  "tecnica_en": "GIF, Paint and Photoshop",
-  "tecnica_fr": "GIF, Paint et Photoshop",
+  "tecnica": "GIF, pintura en Paint y Photoshop",
+  "tecnica_en": "GIF, Paint and Photoshop painting",
+  "tecnica_fr": "GIF, peinture sur Paint et Photoshop",
   "medidas": "1300 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -14337,9 +14344,9 @@
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF, Paint y Photoshop",
-  "tecnica_en": "GIF, Paint and Photoshop",
-  "tecnica_fr": "GIF, Paint et Photoshop",
+  "tecnica": "GIF, pintura en Paint y Photoshop",
+  "tecnica_en": "GIF, Paint and Photoshop painting",
+  "tecnica_fr": "GIF, peinture sur Paint et Photoshop",
   "medidas": "1300 × 1000 px",
   "imagen": "original",
   "edicion": "1",
@@ -14382,9 +14389,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF",
-  "tecnica_en": "GIF",
-  "tecnica_fr": "GIF",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "6",
@@ -14429,9 +14436,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF sobre pintura digital",
-  "tecnica_en": "GIF on digital painting",
-  "tecnica_fr": "GIF sur peinture numérique",
+  "tecnica": "GIF, pintura digital",
+  "tecnica_en": "GIF, digital painting",
+  "tecnica_fr": "GIF, peinture numérique",
   "medidas": "1000 × 1000 px",
   "imagen": "original",
   "edicion": "3",
@@ -14580,7 +14587,7 @@
   "titulo": "Addicted to Theory",
   "carpeta": "obra/220106a_AddictedtoTheory",
   "imagenes": [
-   "01.gif"
+   "01_original.gif"
   ],
   "ano": [
    "2022"
@@ -14659,7 +14666,8 @@
   "imagen": "original",
   "corriente": [
    "minimized"
-  ]
+  ],
+  "medidas": "desconocidas"
  },
  {
   "id": "211229",

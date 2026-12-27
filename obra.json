@@ -3280,7 +3280,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1F2UBGv2zcwM36yGEdzEfcRaWf2ZgZkjbY/5",
-  "corriente": []
+  "corriente": [
+   "impressionized"
+  ]
  },
  {
   "id": "250705c",
@@ -12446,7 +12448,9 @@
   "imagen": "original",
   "edicion": "5",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/1",
-  "corriente": []
+  "corriente": [
+   "impressionized"
+  ]
  },
  {
   "id": "240108a",
@@ -12494,7 +12498,9 @@
   "imagen": "original",
   "edicion": "1",
   "link": "https://objkt.com/tokens/KT1QmEi6Sw3QT4pEnB9V8s6JVovySRMjcGRe/0",
-  "corriente": []
+  "corriente": [
+   "impressionized"
+  ]
  },
  {
   "id": "240106",
@@ -18385,7 +18391,8 @@
   "imagen": "original",
   "medidas": "180 × 160 cm",
   "corriente": [
-   "expressionized"
+   "expressionized",
+   "impressionized"
   ]
  },
  {
@@ -18592,7 +18599,9 @@
   ],
   "imagen": "original",
   "medidas": "103,5 × 177 cm",
-  "corriente": [],
+  "corriente": [
+   "impressionized"
+  ],
   "exhibicion": [
    "Habitat-art, 2017"
   ]
@@ -18684,7 +18693,9 @@
   "tecnica_fr": "diptyque, huile sur toile",
   "medidas": "280 × 400 cm",
   "imagen": "original",
-  "corriente": []
+  "corriente": [
+   "impressionized"
+  ]
  },
  {
   "cualidad": [
@@ -18725,7 +18736,9 @@
   ],
   "imagen": "original",
   "medidas": "107 × 170 cm",
-  "corriente": []
+  "corriente": [
+   "impressionized"
+  ]
  },
  {
   "cualidad": [
@@ -20113,7 +20126,8 @@
   "medidas": "130 × 195 cm",
   "estilo": [],
   "corriente": [
-   "expressionized"
+   "expressionized",
+   "impressionized"
   ]
  },
  {

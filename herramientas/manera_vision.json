@@ -9,7 +9,8 @@
   "opticized": "la imagen se volvió vibración: una repetición geométrica de alto contraste (cuadrícula, ajedrez, zigzag, franjas, patrón) domina y no deja descansar al ojo. El ruido de color no cuenta.",
   "minimized": "a la imagen se le quitó casi todo: queda un campo, un degradado, un gesto o una forma sola, o casi nada sobre el blanco o el negro, y el vacío domina.",
   "barroquized": "horror al vacío: la superficie entera está saturada por la acumulación de muchas formas, trazos, fragmentos o figuras que se enciman; no hay zona de descanso y el exceso domina la imagen. No cuenta el ruido o el glitch (grano uniforme), ni una imagen solo muy colorida.",
-  "memeized": "domina una imagen o un personaje que ya circula como meme en internet, o la imagen entera funciona como chiste visual de un solo golpe. Si parece anuncio es popized; puede llevar las dos. No basta que el meme aparezca en una esquina, ni que el personaje sea solo famoso."
+  "memeized": "domina una imagen o un personaje que ya circula como meme en internet, o la imagen entera funciona como chiste visual de un solo golpe. Si parece anuncio es popized; puede llevar las dos. No basta que el meme aparezca en una esquina, ni que el personaje sea solo famoso.",
+  "impressionized": "la imagen se deshizo en luz: toques sueltos y visibles de color construyen la escena, los contornos se abren y la luz o la atmósfera domina sobre el dibujo. La escena todavía se adivina. Si el gesto tuerce la figura es expressionized; si solo está barrida o desenfocada no entra; el ruido digital no cuenta. Puede llevar dos."
  },
  "obras": {
   "glitcheado": [
@@ -379,6 +380,16 @@
    "250528b",
    "250403b",
    "250305"
+  ],
+  "impressionized": [
+   "100413",
+   "100414",
+   "100624",
+   "110002",
+   "070708c",
+   "240108a",
+   "240108b",
+   "250705d"
   ]
  },
  "barroquized": {
@@ -433,6 +444,22 @@
    "250107 FREE",
    "250108 SALE",
    "250119 50%"
+  ]
+ },
+ "impressionized": {
+  "fecha": "26/12/2026",
+  "lectura": "todo el catálogo en miniaturas (hojas del mismo día), candidatas ampliadas. No fue a ciegas.",
+  "limite_dentro": [
+   "250705d Sardonic Arc: agua y reflejos en toques de luz, aunque es imagen generada",
+   "070708c Cascades: la escena casi se pierde"
+  ],
+  "limite_fuera": [
+   "110001 Loos: la arquitectura sigue firme",
+   "240108c Luxury Hotel Seaside PART B: domina el vacío",
+   "250705e Rey de la Selva: manchas, no luz",
+   "060001 y sus paisajes: degradado y barrido, no toque suelto",
+   "170813 naturaleza muerta: gesto",
+   "100415 Quinta fachada: barrida"
   ]
  }
 }

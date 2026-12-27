@@ -2373,10 +2373,11 @@
    "horizontal"
   ],
   "procedimiento": [
-   "fotografiado",
+   "encontrado",
+   "generado",
+   "pintado",
    "animado",
-   "sonorizado",
-   "generado"
+   "sonorizado"
   ],
   "destino": [
    "publicado"
@@ -2972,7 +2973,7 @@
    "vertical"
   ],
   "procedimiento": [
-   "fotografiado",
+   "escaneado",
    "pintado",
    "generado"
   ],
@@ -3846,8 +3847,8 @@
    "vertical"
   ],
   "procedimiento": [
-   "fotografiado",
    "escaneado",
+   "generado",
    "recortado o pegado",
    "animado"
   ],
@@ -3894,6 +3895,7 @@
   "procedimiento": [
    "fotografiado",
    "escaneado",
+   "recortado o pegado",
    "generado",
    "animado",
    "sonorizado"
@@ -3946,7 +3948,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "escaneado",
    "animado"
   ],
@@ -4185,8 +4186,8 @@
    "horizontal"
   ],
   "procedimiento": [
-   "fotografiado",
    "escaneado",
+   "generado",
    "animado",
    "sonorizado"
   ],
@@ -4575,7 +4576,6 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
    "escaneado",
    "animado"
   ],
@@ -6713,8 +6713,8 @@
   "procedimiento": [
    "fotografiado",
    "dibujado",
-   "sonorizado",
-   "generado"
+   "generado",
+   "sonorizado"
   ],
   "destino": [
    "publicado",
@@ -7317,9 +7317,10 @@
    "horizontal"
   ],
   "procedimiento": [
-   "fotografiado",
+   "encontrado",
    "recortado o pegado",
    "pintado",
+   "generado",
    "sonorizado"
   ],
   "destino": [
@@ -9070,7 +9071,7 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
+   "encontrado",
    "recortado o pegado",
    "animado"
   ],
@@ -9120,7 +9121,7 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
+   "encontrado",
    "recortado o pegado",
    "animado"
   ],
@@ -9171,7 +9172,7 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
+   "encontrado",
    "recortado o pegado",
    "animado"
   ],
@@ -9221,7 +9222,7 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
+   "encontrado",
    "recortado o pegado",
    "animado"
   ],
@@ -11700,18 +11701,18 @@
    "square"
   ],
   "procedimiento": [
-   "fotografiado",
-   "pintado",
-   "recortado o pegado"
+   "encontrado",
+   "recortado o pegado",
+   "pintado"
   ],
   "destino": [
    "publicado",
    "destruido"
   ],
   "rescate": "2026",
-  "tecnica": "pintura digital",
-  "tecnica_en": "digital painting",
-  "tecnica_fr": "peinture numérique",
+  "tecnica": "collage digital",
+  "tecnica_en": "digital collage",
+  "tecnica_fr": "collage numérique",
   "medidas": "2000 × 2000 px",
   "imagen": "original",
   "edicion": "1",

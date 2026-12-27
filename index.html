@@ -312,14 +312,13 @@ let SALAS = []; // fotos de sala por exposición (exposiciones.json)
 // Elegir nunca se bloquea (20/12/2026): si lo elegido no cruza con lo demás, se sueltan los otros filtros
 // (primero lo que se ve: color, formato) hasta que haya obra. Así Laskian se puede ver sin fondo de color.
 function elegir(k, v) {
-  if (compartido(k, v)) for (const c of CATEGORIAS) delete estado[c.k]; // puerta: sale del cruce y abre todo lo que comparte ese valor
   estado[k] = v;
   const hay = () => OBRAS.some(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
   const otros = [...VISTOS, ...CATEGORIAS.map(c => c.k).filter(x => !VISTOS.includes(x))].filter(x => x !== k);
   for (const x of otros) { if (hay()) break; delete estado[x]; }
 }
 // Compartido (27/12/2026): lo que tienen en común todas las obras a la vista, sin haberlo elegido. Se marca en gris.
-// Sumarlo al cruce no cambiaría nada; por eso es una puerta: elegirlo suelta lo demás y lleva a otras obras.
+// Es solo información: elegirlo se suma al cruce y no borra lo elegido (27/12/2026; antes era una puerta).
 const enCruce = () => (OBRAS || []).filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
 function compartido(k, v, vistas) {
   if (estado[k] === v || !CATEGORIAS.some(c => estado[c.k])) return false;

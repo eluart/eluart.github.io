@@ -580,7 +580,9 @@
    "smooth",
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "baconiano"
+  ],
   "animo": [
    "sad"
   ],
@@ -798,7 +800,9 @@
    "rough",
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "baconiano"
+  ],
   "animo": [],
   "motivo": [
    "portrait"
@@ -843,7 +847,9 @@
    "dry",
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "baconiano"
+  ],
   "animo": [
    "sad"
   ],
@@ -1039,7 +1045,9 @@
    "smooth",
    "dark"
   ],
-  "estilo": [],
+  "estilo": [
+   "baconiano"
+  ],
   "animo": [
    "sad"
   ],
@@ -1134,6 +1142,7 @@
    "dark"
   ],
   "estilo": [
+   "baconiano",
    "davidiano"
   ],
   "animo": [],
@@ -1179,6 +1188,7 @@
    "dark"
   ],
   "estilo": [
+   "baconiano",
    "magrittiano"
   ],
   "animo": [
@@ -6651,7 +6661,9 @@
   "cualidad": [
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "baconiano"
+  ],
   "motivo": [
    "interior",
    "abstract"
@@ -7206,7 +7218,9 @@
    "red"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "baconiano"
+  ],
   "motivo": [
    "portrait"
   ],
@@ -18603,6 +18617,7 @@
   "tecnica_fr": "huile sur toile",
   "animo": [],
   "estilo": [
+   "baconiano",
    "dekooniano",
    "picassiano"
   ],

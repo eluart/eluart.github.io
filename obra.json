@@ -2147,8 +2147,7 @@
   ],
   "estilo": [],
   "motivo": [
-   "figure",
-   "landscape"
+   "figure"
   ],
   "animo": [
    "nervous"
@@ -3933,7 +3932,8 @@
    "nostalgic"
   ],
   "motivo": [
-   "figure"
+   "figure",
+   "landscape"
   ],
   "formato": [
    "square"
@@ -6466,7 +6466,8 @@
   "estilo": [],
   "animo": [],
   "motivo": [
-   "figure"
+   "figure",
+   "landscape"
   ],
   "formato": [
    "horizontal"
@@ -10399,8 +10400,7 @@
   ],
   "animo": [],
   "motivo": [
-   "figure",
-   "landscape"
+   "figure"
   ],
   "formato": [
    "horizontal"
@@ -10486,7 +10486,6 @@
   ],
   "estilo": [],
   "motivo": [
-   "landscape",
    "still life"
   ],
   "animo": [],
@@ -10580,7 +10579,7 @@
    "naumaniano"
   ],
   "motivo": [
-   "landscape"
+   "figure"
   ],
   "animo": [
    "nervous"
@@ -11395,7 +11394,8 @@
    "gustoniano"
   ],
   "motivo": [
-   "figure"
+   "figure",
+   "landscape"
   ],
   "animo": [
    "happy"
@@ -11728,7 +11728,9 @@
    "dekooniano",
    "gustoniano"
   ],
-  "motivo": [],
+  "motivo": [
+   "figure"
+  ],
   "animo": [
    "sad"
   ],
@@ -14265,7 +14267,9 @@
    "bright"
   ],
   "estilo": [],
-  "motivo": [],
+  "motivo": [
+   "landscape"
+  ],
   "animo": [
    "happy"
   ],
@@ -18305,7 +18309,8 @@
    "muted"
   ],
   "motivo": [
-   "architecture"
+   "architecture",
+   "landscape"
   ],
   "procedimiento": [
    "pintado"
@@ -18411,7 +18416,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "architecture"
+   "architecture",
+   "landscape"
   ],
   "animo": [
    "calm"
@@ -20606,7 +20612,9 @@
   "exhibicion": [
    "Mobileye, Užice (Serbia), 2007"
   ],
-  "motivo": [],
+  "motivo": [
+   "landscape"
+  ],
   "animo": [
    "bored"
   ],
@@ -20647,7 +20655,9 @@
   "exhibicion": [
    "Mobileye, Užice (Serbia), 2007"
   ],
-  "motivo": [],
+  "motivo": [
+   "landscape"
+  ],
   "animo": [
    "bored"
   ],

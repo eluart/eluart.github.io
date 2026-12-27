@@ -119,9 +119,9 @@ function armarAnos() { // los años salen de las obras: un año sin obra no apar
 
 const OJO = '<svg width="15" height="14" viewBox="0 0 15 14" aria-hidden="true"><path d="M7.5 1 L14 13 H1 Z" fill="#f5c400" stroke="#000" stroke-width="1" stroke-linejoin="round"/><path d="M4.3 9.4 Q7.5 6.6 10.7 9.4 Q7.5 12.2 4.3 9.4 Z" fill="#fff" stroke="#000" stroke-width=".8"/><circle cx="7.5" cy="9.4" r="1.1"/></svg>';
 const TEXTOS = {
-  es: { aviso: 'contiene imágenes con destellos', firma: 'reformateando desde 2026', rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'ed. abierta' : 'ed. ' + n, proc: 'proceso', sonido: 'sonido', expo: 'mostrada en', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
-  en: { aviso: 'contains flashing images', firma: 'reformatting since 2026', rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'open ed.' : 'ed. ' + n, proc: 'process', sonido: 'sound', expo: 'shown at', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
-  fr: { aviso: 'contient des images clignotantes', firma: 'reformatage depuis 2026', rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'éd. ouverte' : 'éd. ' + n, proc: 'processus', sonido: 'son', expo: 'montrée à', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
+  es: { aviso: 'contiene imágenes con destellos', firma: 'reformateando desde 2026', rescate: 'reformateada en', medidas: 'medidas', imagen: 'imagen', doc: 'texto de presentación', link: 'ver en', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'ed. abierta' : 'ed. ' + n, proc: 'proceso', sonido: 'sonido', idioma: { fr: 'en francés', en: 'en inglés', es: 'en español' } },
+  en: { aviso: 'contains flashing images', firma: 'reformatting since 2026', rescate: 'reformatted in', medidas: 'size', imagen: 'image', doc: 'presentation text', link: 'view on', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'open ed.' : 'ed. ' + n, proc: 'process', sonido: 'sound', idioma: { fr: 'in French', en: 'in English', es: 'in Spanish' } },
+  fr: { aviso: 'contient des images clignotantes', firma: 'reformatage depuis 2026', rescate: 'reformatée en', medidas: 'dimensions', imagen: 'image', doc: 'texte de présentation', link: 'voir sur', ed: n => n === '1' ? '1/1' : n === 'abierta' ? 'éd. ouverte' : 'éd. ' + n, proc: 'processus', sonido: 'son', idioma: { fr: 'en français', en: 'en anglais', es: 'en espagnol' } },
 };
 // Palabras de la ficha que se repiten: se traducen solas
 const PALABRAS = {
@@ -462,11 +462,6 @@ function mostrarObras() {
     linea((o.ano || []).join(', ') + (o.rescate && o.rescate !== '2026' ? ' · ' + T.rescate + ' ' + o.rescate : ''));
     const datos = [o.medidas && trad(pulgadas(o.medidas), lang), o.imagen === 'provisional' && pal(o.imagen), o.edicion && T.ed(o.edicion)].filter(Boolean);
     if (datos.length) linea(datos.join(' · '));
-    if (o.exhibicion && o.exhibicion.length) {
-      const lx = document.createElement('p');
-      lx.textContent = T.expo + ' ' + [].concat(o.exhibicion).map(e => { const p = e.split(', '); return trad((p.length > 3 ? [p[0], ...p.slice(-2)] : p).join(', '), lang); }).join(' · ');
-      f.appendChild(lx);
-    }
     if (o.documento) {
       const l4 = document.createElement('p');
       const a = document.createElement('a');

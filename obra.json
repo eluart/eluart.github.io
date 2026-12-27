@@ -21307,7 +21307,7 @@
    "abstract"
   ],
   "formato": [
-   "vertical"
+   "horizontal"
   ],
   "procedimiento": [
    "pintado"
@@ -21401,14 +21401,14 @@
    "abstract"
   ],
   "formato": [
-   "vertical"
+   "horizontal"
   ],
   "procedimiento": [
    "pintado"
   ],
   "destino": [
    "exhibido",
-   "desconocido"
+   "sin destino"
   ],
   "rescate": "2026",
   "tecnica": "óleo sobre tela",

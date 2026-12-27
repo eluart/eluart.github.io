@@ -2491,7 +2491,9 @@
    "pink"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "weischeriano"
+  ],
   "motivo": [
    "interior",
    "figure"
@@ -2533,7 +2535,8 @@
   ],
   "cualidad": [],
   "estilo": [
-   "lichtensteiniano"
+   "lichtensteiniano",
+   "weischeriano"
   ],
   "motivo": [
    "interior"
@@ -7326,7 +7329,9 @@
    "orange"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "weischeriano"
+  ],
   "motivo": [
    "interior"
   ],
@@ -7371,7 +7376,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "weischeriano"
+  ],
   "motivo": [
    "interior"
   ],
@@ -7414,7 +7421,9 @@
    "blue"
   ],
   "cualidad": [],
-  "estilo": [],
+  "estilo": [
+   "weischeriano"
+  ],
   "motivo": [
    "interior"
   ],
@@ -8416,7 +8425,9 @@
    "smooth",
    "glossy"
   ],
-  "estilo": [],
+  "estilo": [
+   "weischeriano"
+  ],
   "animo": [
    "bored"
   ],
@@ -11129,7 +11140,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "weischeriano"
+  ],
   "motivo": [
    "interior",
    "figure",
@@ -17907,7 +17920,8 @@
   "medidas": "40 × 60 cm",
   "imagen": "original",
   "estilo": [
-   "gustoniano"
+   "gustoniano",
+   "weischeriano"
   ],
   "corriente": [
    "expressionized"
@@ -17972,7 +17986,9 @@
   "cualidad": [
    "muted"
   ],
-  "estilo": [],
+  "estilo": [
+   "weischeriano"
+  ],
   "motivo": [
    "still life"
   ],

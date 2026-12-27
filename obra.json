@@ -210,7 +210,7 @@
   ],
   "estilo": [],
   "motivo": [
-   "figure"
+   "portrait"
   ],
   "animo": [
    "nervous"
@@ -585,7 +585,7 @@
    "sad"
   ],
   "motivo": [
-   "figure"
+   "portrait"
   ],
   "formato": [
    "square"
@@ -673,7 +673,8 @@
   "animo": [],
   "motivo": [
    "portrait",
-   "interior"
+   "interior",
+   "figure"
   ],
   "formato": [
    "vertical"
@@ -946,7 +947,8 @@
   ],
   "motivo": [
    "animal",
-   "still life"
+   "still life",
+   "figure"
   ],
   "formato": [
    "square"
@@ -1632,7 +1634,8 @@
    "nervous"
   ],
   "motivo": [
-   "abstract"
+   "abstract",
+   "figure"
   ],
   "formato": [
    "square"
@@ -1729,7 +1732,8 @@
    "nervous"
   ],
   "motivo": [
-   "abstract"
+   "abstract",
+   "figure"
   ],
   "formato": [
    "square"
@@ -1827,7 +1831,8 @@
    "nervous"
   ],
   "motivo": [
-   "abstract"
+   "abstract",
+   "figure"
   ],
   "formato": [
    "square"
@@ -5161,7 +5166,8 @@
   ],
   "motivo": [
    "still life",
-   "abstract"
+   "abstract",
+   "figure"
   ],
   "formato": [
    "horizontal"
@@ -5405,7 +5411,7 @@
    "calm"
   ],
   "motivo": [
-   "figure"
+   "portrait"
   ],
   "formato": [
    "square"
@@ -6509,7 +6515,7 @@
    "nervous"
   ],
   "motivo": [
-   "figure"
+   "portrait"
   ],
   "formato": [
    "horizontal"
@@ -7466,7 +7472,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "interior"
+   "interior",
+   "figure"
   ],
   "animo": [],
   "formato": [
@@ -7611,7 +7618,8 @@
   ],
   "estilo": [],
   "motivo": [
-   "interior"
+   "interior",
+   "figure"
   ],
   "animo": [
    "bored"
@@ -7803,7 +7811,7 @@
    "nervous"
   ],
   "motivo": [
-   "figure"
+   "portrait"
   ],
   "formato": [
    "square"
@@ -7896,7 +7904,7 @@
    "happy"
   ],
   "motivo": [
-   "figure"
+   "portrait"
   ],
   "formato": [
    "square"
@@ -8836,7 +8844,7 @@
   ],
   "estilo": [],
   "motivo": [
-   "figure"
+   "portrait"
   ],
   "animo": [
    "nervous"
@@ -9349,7 +9357,8 @@
    "baldessariano"
   ],
   "motivo": [
-   "still life"
+   "still life",
+   "figure"
   ],
   "animo": [],
   "formato": [
@@ -9965,8 +9974,7 @@
    "magrittiano"
   ],
   "motivo": [
-   "architecture",
-   "figure"
+   "architecture"
   ],
   "animo": [
    "happy"
@@ -10519,7 +10527,8 @@
    "naumaniano"
   ],
   "motivo": [
-   "interior"
+   "interior",
+   "figure"
   ],
   "animo": [
    "calm"
@@ -11023,7 +11032,7 @@
    "orange"
   ],
   "motivo": [
-   "figure"
+   "portrait"
   ],
   "animo": [],
   "procedimiento": [
@@ -11612,7 +11621,8 @@
    "picassiano"
   ],
   "motivo": [
-   "portrait"
+   "portrait",
+   "figure"
   ],
   "animo": [],
   "formato": [
@@ -12650,8 +12660,8 @@
   ],
   "cualidad": [],
   "motivo": [
-   "figure",
-   "landscape"
+   "landscape",
+   "figure"
   ],
   "formato": [
    "horizontal"
@@ -14069,7 +14079,9 @@
    "rough"
   ],
   "estilo": [],
-  "motivo": [],
+  "motivo": [
+   "figure"
+  ],
   "animo": [
    "sad"
   ],
@@ -20742,7 +20754,6 @@
   ],
   "estilo": [],
   "motivo": [
-   "figure",
    "abstract"
   ],
   "animo": [],
@@ -20788,7 +20799,7 @@
    "picassiano"
   ],
   "motivo": [
-   "figure"
+   "portrait"
   ],
   "animo": [],
   "formato": [
@@ -20834,7 +20845,7 @@
    "picassiano"
   ],
   "motivo": [
-   "figure"
+   "portrait"
   ],
   "animo": [],
   "formato": [

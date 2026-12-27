@@ -1,4 +1,5 @@
 {
  "fecha": "25/12/2026",
- "abstract": "en la imagen no domina nada reconocible (ni figura, ni objeto, ni lugar); domina la forma, el color, el trazo o la textura. Si hay algo reconocible pero chico o secundario, sigue siendo abstracta."
+ "abstract": "en la imagen no domina nada reconocible (ni figura, ni objeto, ni lugar); domina la forma, el color, el trazo o la textura. Si hay algo reconocible pero chico o secundario, sigue siendo abstracta.",
+ "figure": "domina un cuerpo humano o una figura con forma humana (esqueleto, estatua, muñeco, caricatura), entero o en buena parte; también cuando dominan fragmentos del cuerpo que actúan (manos, pies). Si lo que domina es la cara, es portrait. Varias figuras chicas que pueblan la imagen también cuentan (regla doble con abstract)."
 }

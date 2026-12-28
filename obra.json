@@ -5788,6 +5788,8 @@
    "square"
   ],
   "procedimiento": [
+   "fotografiado",
+   "pintado",
    "animado"
   ],
   "destino": [
@@ -5795,9 +5797,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "GIF",
-  "tecnica_en": "GIF",
-  "tecnica_fr": "GIF",
+  "tecnica": "GIF, pintura digital sobre foto",
+  "tecnica_en": "GIF, digital painting on photo",
+  "tecnica_fr": "GIF, peinture numérique sur photo",
   "medidas": "500 × 500 px",
   "imagen": "original",
   "edicion": "3",

@@ -2221,17 +2221,18 @@
    "square"
   ],
   "procedimiento": [
+   "pintado",
    "generado",
-   "pintado"
+   "dibujado"
   ],
   "destino": [
    "publicado",
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "imagen digital generada",
-  "tecnica_en": "generated digital image",
-  "tecnica_fr": "image numérique générée",
+  "tecnica": "3D generado a partir de pintura, imagen generada y dibujo",
+  "tecnica_en": "generated 3D from painting, generated image and drawing",
+  "tecnica_fr": "3D générée à partir de peinture, image générée et dessin",
   "medidas": "2000 × 2000 px",
   "imagen": "original",
   "edicion": "1",
@@ -3509,6 +3510,8 @@
    "horizontal"
   ],
   "procedimiento": [
+   "escaneado",
+   "generado",
    "pintado",
    "animado",
    "sonorizado"
@@ -3518,9 +3521,9 @@
    "vendido"
   ],
   "rescate": "2026",
-  "tecnica": "video",
-  "tecnica_en": "video",
-  "tecnica_fr": "vidéo",
+  "tecnica": "video, escaneo, imagen generada y pintura digital",
+  "tecnica_en": "video, scan, generated image and digital painting",
+  "tecnica_fr": "vidéo, scan, image générée et peinture numérique",
   "medidas": "1080 × 1920 px, 4 s",
   "imagen": "original",
   "edicion": "1",

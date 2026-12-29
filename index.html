@@ -171,20 +171,22 @@ let lang = 'en';
 const estado = {};
 // Prueba #sinmenus: las palabras se suman y pasan, tachadas, a la línea guía. Todo son links normales: la dirección trae la suma.
 const sinMenus = () => document.documentElement.classList.contains('sinmenus');
-let SUMA = []; // [categoría, valor] en el orden en que se tocaron; puede haber dos de la misma categoría si una obra tiene las dos
+let SUMA = []; // [categoría, valor] en el orden en que se tocaron. Las de la misma categoría se juntan (2003 o 2004); las de categorías distintas se cruzan
 const trae = (o, p) => (o[p[0]] || []).includes(p[1]);
 function sumar(k, v) {
-  // Se conserva lo más que se pueda: solo sale lo que estorba. En empate, se queda lo más reciente.
+  // La palabra nueva siempre trae obras. Se conserva lo más que se pueda: solo sale lo que estorba; en empate, se queda lo más reciente.
+  const antes = SUMA.filter(p => !(p[0] === k && p[1] === v));
   let quedan = [], mejor = -1;
   for (const o of OBRAS) if (trae(o, [k, v])) {
-    const t = SUMA.filter(p => trae(o, p) && !(p[0] === k && p[1] === v));
-    const peso = t.length * 1e6 + t.reduce((s, p) => s + 2 ** Math.min(SUMA.indexOf(p), 16), 0);
+    const t = antes.filter(p => p[0] === k || antes.some(q => q[0] === p[0] && trae(o, q)));
+    const peso = t.length * 1e6 + t.reduce((s, p) => s + 2 ** Math.min(antes.indexOf(p), 16), 0);
     if (peso > mejor) { mejor = peso; quedan = t; }
   }
   SUMA = [...quedan, [k, v]];
   for (const c of CATEGORIAS) delete estado[c.k];
   for (const [q, w] of SUMA) estado[q] = w;
 }
+const enSuma = o => SUMA.every(p => SUMA.some(q => q[0] === p[0] && trae(o, q)));
 const palabra = p => CATEGORIAS.find(c => c.k === p[0]).v.find(x => x[0] === p[1]);
 const direccion = s => '?' + [...(lang === 'en' ? [] : [lang]), ...s.map(p => slug(palabra(p)[2]))].join('+') + '#sinmenus';
 
@@ -459,7 +461,7 @@ function mostrarObras() {
   if (!OBRAS || !CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús (o catálogo aún sin llegar)
   // Exposición sola en el cruce: se ven las fotos de sala (la exposición como sucedió), no las obras sueltas.
   const sala = SALAS.find(x => x.exposicion === estado.exposicion);
-  if (sala && Object.keys(estado).length === 1) {
+  if (sala && Object.keys(estado).length === 1 && !(sinMenus() && SUMA.length > 1)) {
     medir(sala.fotos.length);
     document.getElementById('aviso').hidden = true;
     for (const f of sala.fotos) {
@@ -470,7 +472,7 @@ function mostrarObras() {
     }
     return;
   }
-  const elegidas = OBRAS.filter(o => !sinMenus() || SUMA.every(p => trae(o, p))).filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
+  const elegidas = OBRAS.filter(o => sinMenus() ? enSuma(o) : CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
   elegidas.sort((x, y) => y.id.localeCompare(x.id)); // por fecha: de la más nueva a la más antigua (el número es AAMMDD)
   medir(elegidas.length);
   { const av = document.getElementById('aviso'); if (!av.innerHTML) av.innerHTML = OJO; av.hidden = !elegidas.some(o => o.intenso); if (av.hidden) document.getElementById('aviso-texto').hidden = true; av.title = TEXTOS[lang].aviso; av.setAttribute('aria-label', TEXTOS[lang].aviso); } // ojo en triángulo: solo si en el cruce hay obras con destellos (herramientas/destellos.py)

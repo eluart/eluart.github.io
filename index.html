@@ -169,7 +169,7 @@ const OSCUROS = ['black', 'blue'];
 
 let lang = 'en';
 const estado = {};
-// Prueba #sinmenus: las palabras se suman y pasan, tachadas, a la línea guía. Todo son links normales: la dirección trae la suma.
+// Prueba #sinmenus: las palabras se suman y pasan, tachadas, a la línea guía. Todo son links normales: la dirección trae la suma. Sin nada escogido no hay nada (Eluart, 29/12/2026).
 const sinMenus = () => document.documentElement.classList.contains('sinmenus');
 let SUMA = []; // [categoría, valor] en el orden en que se tocaron. Las de la misma categoría se juntan (2003 o 2004); las de categorías distintas se cruzan
 const trae = (o, p) => (o[p[0]] || []).includes(p[1]);
@@ -308,7 +308,6 @@ function dibujar() {
     menus.appendChild(etiqueta);
   }
   // Prueba #sinmenus: las palabras de los menús que no están en la suma, como links normales (Eluart: «lo más crudo posible»).
-  if (sinMenus() && !SUMA.length) SUMA = CATEGORIAS.filter(c => estado[c.k]).map(c => [c.k, estado[c.k]]); // se entró con un cruce al azar
   const muro = document.getElementById('palabras'); muro.textContent = '';
   const todas = CATEGORIAS.flatMap(c => c.v.map(x => [c.k, x[0]])).filter(p => (OBRAS || []).some(o => trae(o, p)) && !SUMA.some(q => q[0] === p[0] && q[1] === p[1]));
   todas.sort((p, q) => palabra(p)[COL[lang]].localeCompare(palabra(q)[COL[lang]], lang));
@@ -629,7 +628,7 @@ function cruceAlAzar() {
   Object.assign(estado, mejor);
 }
 
-fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); if (!CATEGORIAS.some(c => estado[c.k])) cruceAlAzar(); else escribirDireccion(); dibujar(); });
+fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); if (!sinMenus() && !CATEGORIAS.some(c => estado[c.k])) cruceAlAzar(); else escribirDireccion(); dibujar(); });
 </script>
 <script>
 // Favicon que gira: Chrome/Safari no animan GIF en la pestaña, así que se cambia cuadro por cuadro (17/12/2026).

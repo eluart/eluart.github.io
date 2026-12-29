@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="noestilo.css?v=23">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<!-- Prueba (29/12/2026): reformatting.art/#sinmenus esconde la columna y los menús y pone arriba todas sus palabras, revueltas en orden alfabético, como links. Escoger funciona igual que en los menús. La dirección normal no cambia. -->
+<!-- Prueba (29/12/2026): reformatting.art/#sinmenus esconde la columna y los menús y pone arriba todas sus palabras, revueltas en orden alfabético, como links. Cada palabra lleva a su página. La dirección normal no cambia. -->
 <style>.sinmenus #paleta, .sinmenus #menus { display: none; } .sinmenus body { display: block; } #palabras { display: none; } .sinmenus #palabras { display: block; margin-bottom: 1em; }</style>
 <script>{ const f = () => document.documentElement.classList.toggle('sinmenus', location.hash === '#sinmenus'); f(); addEventListener('hashchange', f); }</script>
 </head>
@@ -286,16 +286,14 @@ function dibujar() {
     etiqueta.appendChild(s);
     menus.appendChild(etiqueta);
   }
-  // Prueba #sinmenus: todas las palabras de los menús como links; la ya elegida va como texto, porque ya se está ahí. Quitar sigue en la línea.
+  // Prueba #sinmenus: todas las palabras de los menús como links normales, sin programa: cada una lleva a su página (Eluart: «lo más crudo posible»).
   const muro = document.getElementById('palabras'); muro.textContent = '';
-  const todas = CATEGORIAS.flatMap(c => c.v.filter(x => (OBRAS || []).some(o => (o[c.k] || []).includes(x[0]))).map(x => ({ k: c.k, x })));
-  todas.sort((p, q) => p.x[COL[lang]].localeCompare(q.x[COL[lang]], lang));
-  for (const { k, x } of todas) {
+  const todas = CATEGORIAS.flatMap(c => c.v.filter(x => (OBRAS || []).some(o => (o[c.k] || []).includes(x[0]))));
+  todas.sort((p, q) => p[COL[lang]].localeCompare(q[COL[lang]], lang));
+  for (const x of todas) {
     if (muro.childNodes.length) muro.append(' · ');
-    if (estado[k] === x[0]) { muro.append(x[COL[lang]]); continue; }
     const a = document.createElement('a'); a.textContent = x[COL[lang]];
     a.href = '?' + (lang === 'en' ? '' : lang + '+') + slug(x[2]) + '#sinmenus';
-    a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); elegir(k, x[0]); escribirDireccion(); dibujar(); });
     muro.append(a);
   }
   // Paint it (2005): fuera del cruce y del tiempo, siempre en el menú

@@ -303,8 +303,8 @@ function mostrarCruce() {
     const no = !estado[c.k];
     const a = document.createElement('a'); a.href = '#';
     a.textContent = c.v.find(x => x[0] === (estado[c.k] || NO[c.k]))[COL[lang]]; if (no) a.className = 'no';
-    a.title = (sinMenus() ? { es: 'salir', en: 'leave', fr: 'sortir' } : { es: 'quitar', en: 'remove', fr: 'retirer' })[lang];
-    a.setAttribute('aria-label', a.title + ' ' + a.textContent);
+    const accion = (sinMenus() ? { es: 'salir', en: 'leave', fr: 'sortir' } : { es: 'quitar', en: 'remove', fr: 'retirer' })[lang];
+    a.setAttribute('aria-label', accion + ' ' + a.textContent); // sin letrero visible (Eluart, 29/12/2026): solo lo dice el lector de pantalla
     a.addEventListener('click', e => {
       e.preventDefault();
       if (sinMenus()) { salir(); escribirDireccion(); dibujar(); scrollTo(0, 0); return; }

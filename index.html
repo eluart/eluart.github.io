@@ -300,6 +300,7 @@ function mostrarCruce() {
     a.setAttribute('aria-label', a.title + ' ' + a.textContent);
     a.addEventListener('click', e => {
       e.preventDefault();
+      if (sinMenus()) { soltar(c.k); escribirDireccion(); dibujar(); scrollTo(0, 0); return; }
       delete estado[c.k];
       escribirDireccion();
       // Vaciar todo es barajar de nuevo: el sitio nunca queda vacío (17/12/2026).
@@ -577,6 +578,46 @@ function armarExposiciones() {
 fetch('exposiciones.json', { cache: 'no-store' }).then(r => r.json()).then(j => { SALAS = j; if (OBRAS) mostrarObras(); }).catch(() => {});
 // Entrada sin link: un cruce al azar que dé pocas obras (máx. 10), para que la primera carga sea ligera y cambie cada visita (17/12/2026).
 // No se escribe en la dirección: recargar da otro cruce. Al tocar un menú, la dirección vuelve a escribirse.
+// Prueba #sinmenus (29/12/2026): se empieza con una sola palabra y muchas obras. Tocar una palabra la elimina, con todas sus obras,
+// y entra otra que deja menos que antes, hasta quedar una sola pieza. El vacío nunca se ve: si no queda nada, se suelta también otra palabra.
+const sinMenus = () => document.documentElement.classList.contains('sinmenus');
+let FUERA = []; // lo eliminado en este recorrido: [categoría, valor]
+const alAzar = a => a[Math.floor(Math.random() * a.length)];
+const trae = (o, p) => (o[p[0]] || []).includes(p[1]);
+function empezar() {
+  FUERA = [];
+  for (const c of CATEGORIAS) delete estado[c.k];
+  const palabras = CATEGORIAS.flatMap(c => c.v.map(x => [c.k, x[0]])).filter(p => OBRAS.filter(o => trae(o, p)).length >= 20);
+  const p = alAzar(palabras); estado[p[0]] = p[1];
+}
+function soltar(k) {
+  const antes = enCruce().length;
+  if (antes <= 1) return empezar(); // ya se llegó a una pieza: otro recorrido
+  FUERA.push([k, estado[k]]); delete estado[k];
+  const limpia = o => !FUERA.some(p => trae(o, p));
+  let quedan;
+  while (!(quedan = enCruce().filter(limpia)).length) {
+    const otras = CATEGORIAS.filter(c => estado[c.k]); if (!otras.length) return empezar();
+    delete estado[alAzar(otras).k];
+  }
+  const poner = e => { for (const c of CATEGORIAS) { delete estado[c.k]; if (e[c.k]) estado[c.k] = e[c.k]; } };
+  const base = { ...estado };
+  let mejor = null, cuantas = 0; // de varias maneras de bajar se toma la más suave: la que deja más obras
+  for (let intento = 0; intento < 40 && !(mejor && intento >= 10); intento++) {
+    poner(base);
+    const guia = alAzar(quedan); let hay = enCruce();
+    const listo = () => hay.length < antes && hay.every(limpia);
+    const nuevas = CATEGORIAS.filter(c => !estado[c.k]).flatMap(c => c.v.filter(x => trae(guia, [c.k, x[0]])).map(x => [c.k, x[0]])).sort(() => Math.random() - .5);
+    for (const p of nuevas) {
+      if (listo()) break;
+      if (estado[p[0]]) continue;
+      estado[p[0]] = p[1]; const n = enCruce();
+      if (n.length < hay.length) hay = n; else delete estado[p[0]];
+    }
+    if (listo() && hay.length > cuantas) { mejor = { ...estado }; cuantas = hay.length; }
+  }
+  if (mejor) poner(mejor); else empezar();
+}
 function cruceAlAzar() {
   const cuenta = e => OBRAS.filter(o => CATEGORIAS.every(c => !e[c.k] || (o[c.k] || []).includes(e[c.k]))).length;
   let mejor = null, n = Infinity;
@@ -592,7 +633,7 @@ function cruceAlAzar() {
   Object.assign(estado, mejor);
 }
 
-fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); if (!CATEGORIAS.some(c => estado[c.k])) cruceAlAzar(); else escribirDireccion(); dibujar(); });
+fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); if (!CATEGORIAS.some(c => estado[c.k])) { if (sinMenus()) { empezar(); escribirDireccion(); } else cruceAlAzar(); } else escribirDireccion(); dibujar(); });
 </script>
 <script>
 // Favicon que gira: Chrome/Safari no animan GIF en la pestaña, así que se cambia cuadro por cuadro (17/12/2026).

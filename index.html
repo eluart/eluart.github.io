@@ -17,6 +17,9 @@
 <link rel="stylesheet" href="noestilo.css?v=23">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Prueba (29/12/2026): reformatting.art/#sinmenus esconde la columna y los menús; todo lo demás funciona igual. La dirección normal no cambia. -->
+<style>.sinmenus #paleta, .sinmenus #menus { display: none; } .sinmenus body { display: block; }</style>
+<script>{ const f = () => document.documentElement.classList.toggle('sinmenus', location.hash === '#sinmenus'); f(); addEventListener('hashchange', f); }</script>
 </head>
 <body>
 
@@ -196,7 +199,7 @@ function escribirDireccion() {
   const t = [];
   if (lang !== 'en') t.push(lang);
   for (const c of CATEGORIAS) if (estado[c.k]) { const x = c.v.find(x => x[0] === estado[c.k]); t.push(slug(x ? x[2] : estado[c.k])); }
-  history.replaceState(null, '', t.length ? '?' + t.join('+') : location.pathname);
+  history.replaceState(null, '', (t.length ? '?' + t.join('+') : location.pathname) + (document.documentElement.classList.contains('sinmenus') ? '#sinmenus' : ''));
   contarCruce();
 }
 

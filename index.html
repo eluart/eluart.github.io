@@ -17,8 +17,8 @@
 <link rel="stylesheet" href="noestilo.css?v=23">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<!-- Prueba (29/12/2026): reformatting.art/#sinmenus esconde la columna y los menús y pone arriba todas sus palabras, revueltas en orden alfabético, como links. Cada palabra lleva a su página. La dirección normal no cambia. -->
-<style>.sinmenus #paleta, .sinmenus #menus { display: none; } .sinmenus body { display: block; } #palabras { display: none; } .sinmenus #palabras { display: block; margin-bottom: 1em; }</style>
+<!-- Prueba (29/12/2026): reformatting.art/#sinmenus esconde la columna y los menús y pone arriba todas sus palabras, revueltas en orden alfabético, como links. Tocar una la suma y la pasa, tachada, a la línea guía; tocarla ahí la regresa. La dirección normal no cambia. -->
+<style>.sinmenus #paleta, .sinmenus #menus { display: none; } .sinmenus body { display: block; } #palabras { display: none; } .sinmenus #palabras { display: block; margin-bottom: 1em; } #cruce a.usada { text-decoration: line-through; }</style>
 <script>{ const f = () => document.documentElement.classList.toggle('sinmenus', location.hash === '#sinmenus'); f(); addEventListener('hashchange', f); }</script>
 </head>
 <body>
@@ -169,6 +169,24 @@ const OSCUROS = ['black', 'blue'];
 
 let lang = 'en';
 const estado = {};
+// Prueba #sinmenus: las palabras se suman y pasan, tachadas, a la línea guía. Todo son links normales: la dirección trae la suma.
+const sinMenus = () => document.documentElement.classList.contains('sinmenus');
+let SUMA = []; // [categoría, valor] en el orden en que se tocaron; puede haber dos de la misma categoría si una obra tiene las dos
+const trae = (o, p) => (o[p[0]] || []).includes(p[1]);
+function sumar(k, v) {
+  // Se conserva lo más que se pueda: solo sale lo que estorba. En empate, se queda lo más reciente.
+  let quedan = [], mejor = -1;
+  for (const o of OBRAS) if (trae(o, [k, v])) {
+    const t = SUMA.filter(p => trae(o, p) && !(p[0] === k && p[1] === v));
+    const peso = t.length * 1e6 + t.reduce((s, p) => s + 2 ** Math.min(SUMA.indexOf(p), 16), 0);
+    if (peso > mejor) { mejor = peso; quedan = t; }
+  }
+  SUMA = [...quedan, [k, v]];
+  for (const c of CATEGORIAS) delete estado[c.k];
+  for (const [q, w] of SUMA) estado[q] = w;
+}
+const palabra = p => CATEGORIAS.find(c => c.k === p[0]).v.find(x => x[0] === p[1]);
+const direccion = s => '?' + [...(lang === 'en' ? [] : [lang]), ...s.map(p => slug(palabra(p)[2]))].join('+') + '#sinmenus';
 
 // Dirección legible: las opciones elegidas, en inglés, como en la línea del cruce (17/12/2026).
 // eluart.github.io/?white+2025+animated · el idioma base es inglés; es o fr van primero (?es+white…).
@@ -191,16 +209,17 @@ function leerDireccion() {
     if (COL[t]) { lang = t; continue; }
     for (const c of CATEGORIAS) {
       const x = c.v.find(x => slug(x[2]) === t || slug(x[0]) === t);
-      if (x) { estado[c.k] = x[0]; break; }
+      if (x) { if (!sinMenus()) estado[c.k] = x[0]; else if (OBRAS) sumar(c.k, x[0]); break; }
     }
   }
 }
 
 function escribirDireccion() {
+  if (sinMenus()) { history.replaceState(null, '', direccion(SUMA)); contarCruce(); return; }
   const t = [];
   if (lang !== 'en') t.push(lang);
   for (const c of CATEGORIAS) if (estado[c.k]) { const x = c.v.find(x => x[0] === estado[c.k]); t.push(slug(x ? x[2] : estado[c.k])); }
-  history.replaceState(null, '', (t.length ? '?' + t.join('+') : location.pathname) + (document.documentElement.classList.contains('sinmenus') ? '#sinmenus' : ''));
+  history.replaceState(null, '', t.length ? '?' + t.join('+') : location.pathname);
   contarCruce();
 }
 
@@ -286,14 +305,14 @@ function dibujar() {
     etiqueta.appendChild(s);
     menus.appendChild(etiqueta);
   }
-  // Prueba #sinmenus: todas las palabras de los menús como links normales, sin programa: cada una lleva a su página (Eluart: «lo más crudo posible»).
+  // Prueba #sinmenus: las palabras de los menús que no están en la suma, como links normales (Eluart: «lo más crudo posible»).
+  if (sinMenus() && !SUMA.length) SUMA = CATEGORIAS.filter(c => estado[c.k]).map(c => [c.k, estado[c.k]]); // se entró con un cruce al azar
   const muro = document.getElementById('palabras'); muro.textContent = '';
-  const todas = CATEGORIAS.flatMap(c => c.v.filter(x => (OBRAS || []).some(o => (o[c.k] || []).includes(x[0]))));
-  todas.sort((p, q) => p[COL[lang]].localeCompare(q[COL[lang]], lang));
-  for (const x of todas) {
+  const todas = CATEGORIAS.flatMap(c => c.v.map(x => [c.k, x[0]])).filter(p => (OBRAS || []).some(o => trae(o, p)) && !SUMA.some(q => q[0] === p[0] && q[1] === p[1]));
+  todas.sort((p, q) => palabra(p)[COL[lang]].localeCompare(palabra(q)[COL[lang]], lang));
+  for (const p of todas) {
     if (muro.childNodes.length) muro.append(' · ');
-    const a = document.createElement('a'); a.textContent = x[COL[lang]];
-    a.href = '?' + (lang === 'en' ? '' : lang + '+') + slug(x[2]) + '#sinmenus';
+    const a = document.createElement('a'); a.textContent = palabra(p)[COL[lang]]; a.href = direccion([...SUMA, p]);
     muro.append(a);
   }
   // Paint it (2005): fuera del cruce y del tiempo, siempre en el menú
@@ -304,7 +323,12 @@ function mostrarCruce() {
   // Arriba se escoge, aquí se suelta: tocar una palabra la quita del cruce (27/12/2026).
   const div = document.getElementById('cruce');
   div.textContent = '';
-  for (const c of CATEGORIAS.filter(c => estado[c.k])) {
+  if (sinMenus()) SUMA.forEach((p, i) => {
+    const a = document.createElement('a'); a.className = 'usada'; a.textContent = palabra(p)[COL[lang]]; a.href = direccion(SUMA.filter(q => q !== p));
+    a.setAttribute('aria-label', { es: 'quitar', en: 'remove', fr: 'retirer' }[lang] + ' ' + a.textContent);
+    div.append(i ? ' · ' : '', a);
+  });
+  else for (const c of CATEGORIAS.filter(c => estado[c.k])) {
     const a = document.createElement('a'); a.href = '#';
     a.textContent = c.v.find(x => x[0] === estado[c.k])[COL[lang]];
     const accion = { es: 'quitar', en: 'remove', fr: 'retirer' }[lang];
@@ -446,7 +470,7 @@ function mostrarObras() {
     }
     return;
   }
-  const elegidas = OBRAS.filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
+  const elegidas = OBRAS.filter(o => !sinMenus() || SUMA.every(p => trae(o, p))).filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
   elegidas.sort((x, y) => y.id.localeCompare(x.id)); // por fecha: de la más nueva a la más antigua (el número es AAMMDD)
   medir(elegidas.length);
   { const av = document.getElementById('aviso'); if (!av.innerHTML) av.innerHTML = OJO; av.hidden = !elegidas.some(o => o.intenso); if (av.hidden) document.getElementById('aviso-texto').hidden = true; av.title = TEXTOS[lang].aviso; av.setAttribute('aria-label', TEXTOS[lang].aviso); } // ojo en triángulo: solo si en el cruce hay obras con destellos (herramientas/destellos.py)

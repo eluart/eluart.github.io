@@ -11709,7 +11709,9 @@
   "corriente": [
    "expressionized"
   ],
-  "destino": [],
+  "destino": [
+   "sin destino"
+  ],
   "tecnica": "pintura digital",
   "tecnica_en": "digital painting",
   "tecnica_fr": "peinture numérique",

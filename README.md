@@ -14,7 +14,7 @@ El sitio anterior quedó guardado en la rama `archivo-sitio-anterior`.
 
 ## Cómo se comporta
 
-- A la vista solo hay tres menús: influencia, año y procedimiento (`A_LA_VISTA` en `index.html`). Las demás categorías siguen en `obra.json`, en los cruces al azar y en los links. La versión con todos los menús está en la etiqueta `menus-completos-2026-12-29`.
+- A la vista hay tres menús: influencia, año y procedimiento (`A_LA_VISTA` en `index.html`). Los demás están en «más» (`EN_MAS`). La versión con símbolos está en la etiqueta `menus-completos-2026-12-29`.
 - Sin nada elegido, la portada da un cruce al azar. Un link viejo que ya no da obras también.
 - Los menús se cruzan (todos a la vez). Todas las opciones se pueden elegir: si una no cruza con lo elegido, suelta lo que estorba.
 - **El cruce decide el tamaño.** Si el cruce da una sola obra, se ve a tamaño real. Si da varias, se reparten la pantalla: el alto de cada una es la raíz de (área de pantalla ÷ número de obras), mínimo 60 px. Abajo de 150 px la ficha se esconde y queda solo la imagen.

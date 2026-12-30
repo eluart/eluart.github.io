@@ -7,10 +7,12 @@
 .mini .ficha { display: none; }
 #obras:not(.sola) .proceso, #obras:not(.sola) .solo-sola { display: none; }
 .proceso img { display: block; margin-top: .5em; }
-#menus label { white-space: nowrap; margin-right: 1em; }
+#menus label, #mas-menus label { white-space: nowrap; margin-right: 1em; }
 .obra > model-viewer { width: var(--h); height: var(--h); }
 .sola .obra > model-viewer { width: 90vmin; height: 90vmin; }
-#idiomas, #menus, #obras { margin-bottom: 1em; }
+#idiomas, #mas, #obras { margin-bottom: 1em; }
+#menus { margin-bottom: .25em; }
+#mas summary { cursor: pointer; width: max-content; padding: .3em 0; }
 #cruce { margin-bottom: .5em; }
 #idiomas { font-size: smaller; }
 body { background: #f2efe8; }
@@ -23,8 +25,10 @@ body { background: #f2efe8; }
 @media (max-width: 600px) {
   body { margin: 8px; }
   #menus { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .5em .75em; }
-  #menus label { display: flex; flex-direction: column; margin: 0; font-size: smaller; white-space: normal; }
-  #menus select { width: 100%; font-size: 16px; } /* 16 px: el teléfono no hace zoom al tocar */
+  #mas summary { padding: .7em 1em .7em 0; }
+  #mas-menus { display: grid; grid-template-columns: 1fr 1fr; gap: .5em .75em; }
+  #menus label, #mas-menus label { display: flex; flex-direction: column; margin: 0; font-size: smaller; white-space: normal; }
+  #menus select, #mas-menus select { width: 100%; font-size: 16px; } /* 16 px: el teléfono no hace zoom al tocar */
   .sola .obra > iframe { width: calc(100vw - 16px); height: 60vh; }
 }
 .menu-obra { display: block; white-space: nowrap; }

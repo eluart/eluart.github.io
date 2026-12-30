@@ -14,7 +14,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="noestilo.css?v=24">
+<link rel="stylesheet" href="noestilo.css?v=25">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -27,6 +27,7 @@
 </div>
   
 <div id="menus"></div>
+<details id="mas"><summary></summary><div id="mas-menus"></div></details>
   
 
 <div id="cruce"></div>
@@ -164,9 +165,10 @@ const OSCUROS = ['black', 'blue'];
 
 let lang = 'en';
 const estado = {};
-// A la vista solo tres menús, en este orden: influencia, año, procedimiento (Eluart, 29/12/2026). Las demás categorías siguen vivas:
-// salen en los cruces al azar y en los links. La versión con todos los menús está en la etiqueta de git menus-completos-2026-12-29.
+// A la vista tres menús: influencia, año, procedimiento. Los demás, en «más», también como menús de palabras, sin símbolos (Eluart, 29/12/2026).
+// Etiquetas de git: menus-completos-2026-12-29 (menús simbolizados), prueba-sinmenus-links y prueba-sinmenus-mas (pruebas).
 const A_LA_VISTA = ['estilo', 'ano', 'procedimiento'];
+const EN_MAS = ['color', 'formato', 'cualidad', 'animo', 'corriente', 'motivo', 'destino', 'exposicion'];
 
 // Dirección legible: las opciones elegidas, en inglés, como en la línea del cruce (17/12/2026).
 // eluart.github.io/?white+2025+animated · el idioma base es inglés; es o fr van primero (?es+white…).
@@ -243,7 +245,9 @@ function dibujar() {
 
   const menus = document.getElementById('menus');
   menus.innerHTML = '';
-  for (const c of A_LA_VISTA.map(k => CATEGORIAS.find(c => c.k === k))) {
+  const mas = document.getElementById('mas-menus'); mas.innerHTML = '';
+  document.querySelector('#mas summary').textContent = { es: 'más', en: 'more', fr: 'plus' }[lang];
+  for (const c of [...A_LA_VISTA, ...EN_MAS].map(k => CATEGORIAS.find(c => c.k === k))) {
     const etiqueta = document.createElement('label');
     etiqueta.append(c.n[lang] + ' ');
     const s = document.createElement('select');
@@ -258,7 +262,7 @@ function dibujar() {
       dibujar();
     });
     etiqueta.appendChild(s);
-    menus.appendChild(etiqueta);
+    (A_LA_VISTA.includes(c.k) ? menus : mas).appendChild(etiqueta);
   }
   // Paint it (2005): fuera del cruce y del tiempo, siempre en el menú
   mostrarCruce();

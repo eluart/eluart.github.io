@@ -17,8 +17,18 @@
 <link rel="stylesheet" href="noestilo.css?v=23">
 <link rel="icon" type="image/gif" href="favicon.gif">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<!-- Prueba (29/12/2026): reformatting.art/#sinmenus esconde la columna y los menús y pone arriba todas sus palabras, revueltas en orden alfabético, como links. Tocar una la suma y la pasa, tachada, a la línea guía; tocarla ahí la regresa. La dirección normal no cambia. -->
-<style>.sinmenus #paleta, .sinmenus #menus { display: none; } .sinmenus body { display: block; } #palabras { display: none; } .sinmenus #palabras { display: block; margin-bottom: 1em; } #cruce a.usada { text-decoration: line-through; }</style>
+<!-- Prueba (29/12/2026): reformatting.art/#sinmenus deja a la vista año, procedimiento e influencia, y mete los demás menús y la columna en un «más». Todo funciona igual. La dirección normal no cambia. -->
+<style>#mas { display: none; }
+.sinmenus body, .sinmenus #mas { display: block; } .sinmenus #mas { margin-bottom: 1em; }
+.sinmenus #menus { margin-bottom: .25em; } #mas summary { cursor: pointer; width: max-content; padding: .3em 0; }
+#mas-menus label { white-space: nowrap; margin-right: 1em; } #mas-menus { margin: .25em 0 1em; }
+.sinmenus #paleta { position: static; } .sinmenus #paleta label { display: inline-block; margin-right: .75em; }
+@media (max-width: 600px) {
+  .sinmenus #menus { grid-template-columns: 1fr 1fr 1fr; } #mas summary { padding: .7em 1em .7em 0; }
+  #mas-menus { display: grid; grid-template-columns: 1fr 1fr; gap: .5em .75em; }
+  #mas-menus label { display: flex; flex-direction: column; margin: 0; font-size: smaller; white-space: normal; } #mas-menus select { width: 100%; font-size: 16px; }
+  .sinmenus #paleta label { padding: .35em 0; }
+}</style>
 <script>{ const f = () => document.documentElement.classList.toggle('sinmenus', location.hash === '#sinmenus'); f(); addEventListener('hashchange', f); }</script>
 </head>
 <body>
@@ -31,7 +41,7 @@
   
 <div id="paleta"></div>
 <div id="menus"></div>
-<div id="palabras"></div>
+<details id="mas"><summary></summary><div id="mas-menus"></div></details>
   
 
 <div id="cruce"></div>
@@ -169,26 +179,8 @@ const OSCUROS = ['black', 'blue'];
 
 let lang = 'en';
 const estado = {};
-// Prueba #sinmenus: las palabras se suman y pasan, tachadas, a la línea guía. Todo son links normales: la dirección trae la suma. Sin nada escogido no hay nada (Eluart, 29/12/2026).
 const sinMenus = () => document.documentElement.classList.contains('sinmenus');
-let SUMA = []; // [categoría, valor] en el orden en que se tocaron. Las de la misma categoría se juntan (2003 o 2004); las de categorías distintas se cruzan
-const trae = (o, p) => (o[p[0]] || []).includes(p[1]);
-function sumar(k, v) {
-  // La palabra nueva siempre trae obras. Se conserva lo más que se pueda: solo sale lo que estorba; en empate, se queda lo más reciente.
-  const antes = SUMA.filter(p => !(p[0] === k && p[1] === v));
-  let quedan = [], mejor = -1;
-  for (const o of OBRAS) if (trae(o, [k, v])) {
-    const t = antes.filter(p => p[0] === k || antes.some(q => q[0] === p[0] && trae(o, q)));
-    const peso = t.length * 1e6 + t.reduce((s, p) => s + 2 ** Math.min(antes.indexOf(p), 16), 0);
-    if (peso > mejor) { mejor = peso; quedan = t; }
-  }
-  SUMA = [...quedan, [k, v]];
-  for (const c of CATEGORIAS) delete estado[c.k];
-  for (const [q, w] of SUMA) estado[q] = w;
-}
-const enSuma = o => SUMA.every(p => SUMA.some(q => q[0] === p[0] && trae(o, q)));
-const palabra = p => CATEGORIAS.find(c => c.k === p[0]).v.find(x => x[0] === p[1]);
-const direccion = s => '?' + [...(lang === 'en' ? [] : [lang]), ...s.map(p => slug(palabra(p)[2]))].join('+') + '#sinmenus';
+const A_LA_VISTA = ['ano', 'procedimiento', 'estilo']; // prueba #sinmenus: año, procedimiento e influencia; lo demás va en «más»
 
 // Dirección legible: las opciones elegidas, en inglés, como en la línea del cruce (17/12/2026).
 // eluart.github.io/?white+2025+animated · el idioma base es inglés; es o fr van primero (?es+white…).
@@ -211,17 +203,16 @@ function leerDireccion() {
     if (COL[t]) { lang = t; continue; }
     for (const c of CATEGORIAS) {
       const x = c.v.find(x => slug(x[2]) === t || slug(x[0]) === t);
-      if (x) { if (!sinMenus()) estado[c.k] = x[0]; else if (OBRAS) sumar(c.k, x[0]); break; }
+      if (x) { estado[c.k] = x[0]; break; }
     }
   }
 }
 
 function escribirDireccion() {
-  if (sinMenus()) { history.replaceState(null, '', direccion(SUMA)); contarCruce(); return; }
   const t = [];
   if (lang !== 'en') t.push(lang);
   for (const c of CATEGORIAS) if (estado[c.k]) { const x = c.v.find(x => x[0] === estado[c.k]); t.push(slug(x ? x[2] : estado[c.k])); }
-  history.replaceState(null, '', t.length ? '?' + t.join('+') : location.pathname);
+  history.replaceState(null, '', (t.length ? '?' + t.join('+') : location.pathname) + (document.documentElement.classList.contains('sinmenus') ? '#sinmenus' : ''));
   contarCruce();
 }
 
@@ -266,9 +257,12 @@ function dibujar() {
 
   const menus = document.getElementById('menus');
   menus.innerHTML = '';
+  const masMenus = document.getElementById('mas-menus'); masMenus.innerHTML = '';
+  document.querySelector('#mas summary').textContent = { es: 'más', en: 'more', fr: 'plus' }[lang];
   // Columna lateral (20/12/2026): el menú de lo que se ve (color y formato), sin palabras.
   // Botón de opción + muestra en HTML puro. Clic otra vez sobre lo elegido lo quita. Los selects de arriba: lo que se lee.
   const pal = document.getElementById('paleta'); pal.innerHTML = '';
+  if (sinMenus()) masMenus.after(pal); else menus.before(pal);
   for (const k of VISTOS) {
     const grupo = document.createElement('div'); grupo.className = 'grupo';
     for (const x of CATEGORIAS.find(c => c.k === k).v) {
@@ -305,16 +299,7 @@ function dibujar() {
       dibujar();
     });
     etiqueta.appendChild(s);
-    menus.appendChild(etiqueta);
-  }
-  // Prueba #sinmenus: las palabras de los menús que no están en la suma, como links normales (Eluart: «lo más crudo posible»).
-  const muro = document.getElementById('palabras'); muro.textContent = '';
-  const todas = CATEGORIAS.flatMap(c => c.v.map(x => [c.k, x[0]])).filter(p => (OBRAS || []).some(o => trae(o, p)) && !SUMA.some(q => q[0] === p[0] && q[1] === p[1]));
-  todas.sort((p, q) => palabra(p)[COL[lang]].localeCompare(palabra(q)[COL[lang]], lang));
-  for (const p of todas) {
-    if (muro.childNodes.length) muro.append(' · ');
-    const a = document.createElement('a'); a.textContent = palabra(p)[COL[lang]]; a.href = direccion([...SUMA, p]);
-    muro.append(a);
+    (sinMenus() && !A_LA_VISTA.includes(c.k) ? masMenus : menus).appendChild(etiqueta);
   }
   // Paint it (2005): fuera del cruce y del tiempo, siempre en el menú
   mostrarCruce();
@@ -324,12 +309,7 @@ function mostrarCruce() {
   // Arriba se escoge, aquí se suelta: tocar una palabra la quita del cruce (27/12/2026).
   const div = document.getElementById('cruce');
   div.textContent = '';
-  if (sinMenus()) SUMA.forEach((p, i) => {
-    const a = document.createElement('a'); a.className = 'usada'; a.textContent = palabra(p)[COL[lang]]; a.href = direccion(SUMA.filter(q => q !== p));
-    a.setAttribute('aria-label', { es: 'quitar', en: 'remove', fr: 'retirer' }[lang] + ' ' + a.textContent);
-    div.append(i ? ' · ' : '', a);
-  });
-  else for (const c of CATEGORIAS.filter(c => estado[c.k])) {
+  for (const c of CATEGORIAS.filter(c => estado[c.k])) {
     const a = document.createElement('a'); a.href = '#';
     a.textContent = c.v.find(x => x[0] === estado[c.k])[COL[lang]];
     const accion = { es: 'quitar', en: 'remove', fr: 'retirer' }[lang];
@@ -383,7 +363,7 @@ function apagar() {
   if (!OBRAS) return;
   const vistas = enCruce();
   for (const c of CATEGORIAS) {
-    const s = document.querySelector('#menus select[name="' + c.k + '"]');
+    const s = document.querySelector('#menus select[name="' + c.k + '"], #mas-menus select[name="' + c.k + '"]');
     if (!s) continue;
     for (const op of s.options) {
       if (!op.value) continue;
@@ -460,7 +440,7 @@ function mostrarObras() {
   if (!OBRAS || !CATEGORIAS.some(c => estado[c.k])) return; // portada: solo menús (o catálogo aún sin llegar)
   // Exposición sola en el cruce: se ven las fotos de sala (la exposición como sucedió), no las obras sueltas.
   const sala = SALAS.find(x => x.exposicion === estado.exposicion);
-  if (sala && Object.keys(estado).length === 1 && !(sinMenus() && SUMA.length > 1)) {
+  if (sala && Object.keys(estado).length === 1) {
     medir(sala.fotos.length);
     document.getElementById('aviso').hidden = true;
     for (const f of sala.fotos) {
@@ -471,7 +451,7 @@ function mostrarObras() {
     }
     return;
   }
-  const elegidas = OBRAS.filter(o => sinMenus() ? enSuma(o) : CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
+  const elegidas = OBRAS.filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
   elegidas.sort((x, y) => y.id.localeCompare(x.id)); // por fecha: de la más nueva a la más antigua (el número es AAMMDD)
   medir(elegidas.length);
   { const av = document.getElementById('aviso'); if (!av.innerHTML) av.innerHTML = OJO; av.hidden = !elegidas.some(o => o.intenso); if (av.hidden) document.getElementById('aviso-texto').hidden = true; av.title = TEXTOS[lang].aviso; av.setAttribute('aria-label', TEXTOS[lang].aviso); } // ojo en triángulo: solo si en el cruce hay obras con destellos (herramientas/destellos.py)
@@ -591,6 +571,7 @@ function mostrarObras() {
 
 leerDireccion();
 dibujar();
+addEventListener('hashchange', () => dibujar());
 // Orden de los valores: del más común al más raro (cuántas obras tiene cada uno). Color y año guardan su orden propio.
 const ORDEN_FIJO = ['color', 'exposicion', 'animo', 'cualidad']; // año va de más a menos obras; color en espectro desde la paleta lateral (20/12/2026)
 function ordenarPorObras() {
@@ -628,7 +609,7 @@ function cruceAlAzar() {
   Object.assign(estado, mejor);
 }
 
-fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); if (!sinMenus() && !CATEGORIAS.some(c => estado[c.k])) cruceAlAzar(); else escribirDireccion(); dibujar(); });
+fetch('obra.json', { cache: 'no-store' }).then(r => r.json()).then(j => { OBRAS = j; armarAnos(); armarExposiciones(); ordenarPorObras(); leerDireccion(); if (!CATEGORIAS.some(c => estado[c.k])) cruceAlAzar(); else escribirDireccion(); dibujar(); });
 </script>
 <script>
 // Favicon que gira: Chrome/Safari no animan GIF en la pestaña, así que se cambia cuadro por cuadro (17/12/2026).

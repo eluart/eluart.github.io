@@ -180,7 +180,7 @@ const OSCUROS = ['black', 'blue'];
 let lang = 'en';
 const estado = {};
 const sinMenus = () => document.documentElement.classList.contains('sinmenus');
-const A_LA_VISTA = ['ano', 'procedimiento', 'estilo']; // prueba #sinmenus: año, procedimiento e influencia; lo demás va en «más»
+const A_LA_VISTA = ['estilo', 'ano', 'procedimiento']; // prueba #sinmenus, en este orden: influencia, año, procedimiento; lo demás va en «más»
 
 // Dirección legible: las opciones elegidas, en inglés, como en la línea del cruce (17/12/2026).
 // eluart.github.io/?white+2025+animated · el idioma base es inglés; es o fr van primero (?es+white…).
@@ -301,6 +301,7 @@ function dibujar() {
     etiqueta.appendChild(s);
     (sinMenus() && !A_LA_VISTA.includes(c.k) ? masMenus : menus).appendChild(etiqueta);
   }
+  if (sinMenus()) for (const k of A_LA_VISTA) menus.append(menus.querySelector('select[name="' + k + '"]').parentNode);
   // Paint it (2005): fuera del cruce y del tiempo, siempre en el menú
   mostrarCruce();
 }

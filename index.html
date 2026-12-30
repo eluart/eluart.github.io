@@ -309,35 +309,8 @@ function elegir(k, v) {
   const otros = [...VISTOS, ...CATEGORIAS.map(c => c.k).filter(x => !VISTOS.includes(x))].filter(x => x !== k);
   for (const x of otros) { if (hay()) break; delete estado[x]; }
 }
-// Compartido (27/12/2026): lo que tienen en común todas las obras a la vista, sin haberlo elegido. Se marca con un punto gris en la columna lateral; los menús de arriba solo dicen lo elegido; sin elección van en blanco.
-// Es solo información: elegirlo se suma al cruce y no borra lo elegido (27/12/2026; antes era una puerta).
 const enCruce = () => (OBRAS || []).filter(o => CATEGORIAS.every(c => !estado[c.k] || (o[c.k] || []).includes(estado[c.k])));
-function compartido(k, v, vistas) {
-  if (estado[k] === v || !CATEGORIAS.some(c => estado[c.k])) return false;
-  const l = vistas || enCruce();
-  return l.length > 0 && l.every(o => (o[k] || []).includes(v));
-}
-// Los valores que no cruzan con lo elegido se ven en gris, pero se pueden elegir: elegirlos suelta lo que estorba.
-function apagar() {
-  if (!OBRAS) return;
-  const vistas = enCruce();
-  for (const c of CATEGORIAS) {
-    const s = document.querySelector('#menus select[name="' + c.k + '"]');
-    if (!s) continue;
-    for (const op of s.options) {
-      if (!op.value) continue;
-      const prueba = Object.assign({}, estado, { [c.k]: op.value });
-      const hay = OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
-      op.style.color = hay ? '#000' : '#aaa';
-    }
-  }
-  document.querySelectorAll('#paleta input').forEach(r => {
-    const prueba = Object.assign({}, estado, { [r.name]: r.value });
-    const hay = OBRAS.some(o => CATEGORIAS.every(k => !prueba[k.k] || (o[k.k] || []).includes(prueba[k.k])));
-    r.parentNode.classList.toggle('apagado', !hay);
-    r.parentNode.classList.toggle('compartido', compartido(r.name, r.value, vistas));
-  });
-}
+// Ningún valor sale en gris (Eluart, 29/12/2026): todo se puede elegir, y elegir suelta lo que estorba.
 
 // Videos: se reproducen solo mientras están en pantalla (ahorra datos en el celular).
 // Arrancan en fila, uno cada 80 ms: treinta a la vez congelaban la página (27/12/2026).
@@ -391,7 +364,6 @@ function medir(n) {
 addEventListener('resize', () => medir());
 
 function mostrarObras() {
-  apagar();
   const caja = document.getElementById('obras');
   // Soltar los videos del cruce anterior: quitarlos de la página no basta, el navegador los sigue cargando.
   caja.querySelectorAll('video').forEach(v => { VISTA.unobserve(v); v.pause(); v.removeAttribute('src'); v.load(); });

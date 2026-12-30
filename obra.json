@@ -10250,6 +10250,45 @@
   ]
  },
  {
+  "id": "241115",
+  "titulo": "Primavera (Flores)",
+  "carpeta": "obra/241115_Primavera",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "animo": [],
+  "motivo": [
+   "still life",
+   "abstract"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [],
+  "estilo": [],
+  "corriente": [
+   "barroquized"
+  ],
+  "destino": [
+   "vendido"
+  ],
+  "tecnica": "óleo sobre tela",
+  "tecnica_en": "oil on canvas",
+  "tecnica_fr": "huile sur toile",
+  "medidas": "desconocidas",
+  "imagen": "original"
+ },
+ {
   "id": "240425",
   "titulo": "No Dreams For Joe",
   "serie": "Intro",
@@ -11635,6 +11674,47 @@
    "cartoonized",
    "memeized"
   ]
+ },
+ {
+  "id": "240131c",
+  "titulo": "Flores 3",
+  "carpeta": "obra/240131c_Flores3",
+  "imagenes": [
+   "01.jpg"
+  ],
+  "ano": [
+   "2024"
+  ],
+  "formato": [
+   "horizontal"
+  ],
+  "procedimiento": [
+   "pintado"
+  ],
+  "rescate": "2026",
+  "animo": [],
+  "motivo": [
+   "still life",
+   "abstract"
+  ],
+  "color": [
+   "red"
+  ],
+  "cualidad": [
+   "muted"
+  ],
+  "estilo": [
+   "dekooniano"
+  ],
+  "corriente": [
+   "expressionized"
+  ],
+  "destino": [],
+  "tecnica": "pintura digital",
+  "tecnica_en": "digital painting",
+  "tecnica_fr": "peinture numérique",
+  "medidas": "1000 × 1500 px",
+  "imagen": "original"
  },
  {
   "id": "240131b",

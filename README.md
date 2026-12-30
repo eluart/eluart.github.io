@@ -1,6 +1,6 @@
 # Eluart
 
-Catálogo de obra. Portada: menús que se cruzan.
+Catálogo de obra. Portada: tres menús que se cruzan (influencia, año, procedimiento).
 
 El sitio anterior quedó guardado en la rama `archivo-sitio-anterior`.
 
@@ -14,7 +14,8 @@ El sitio anterior quedó guardado en la rama `archivo-sitio-anterior`.
 
 ## Cómo se comporta
 
-- Sin nada elegido, la portada muestra solo los menús.
+- A la vista solo hay tres menús: influencia, año y procedimiento (`A_LA_VISTA` en `index.html`). Las demás categorías siguen en `obra.json`, en los cruces al azar y en los links. La versión con todos los menús está en la etiqueta `menus-completos-2026-12-29`.
+- Sin nada elegido, la portada da un cruce al azar. Un link viejo que ya no da obras también.
 - Los menús se cruzan (todos a la vez). Las opciones que no darían ninguna obra salen en gris.
 - **El cruce decide el tamaño.** Si el cruce da una sola obra, se ve a tamaño real. Si da varias, se reparten la pantalla: el alto de cada una es la raíz de (área de pantalla ÷ número de obras), mínimo 60 px. Abajo de 150 px la ficha se esconde y queda solo la imagen.
 - Al elegir un color, el fondo de la página toma ese color.
@@ -61,7 +62,7 @@ Los valores se escriben con su clave (la primera palabra de cada lista en `index
 - `cualidad`: bright, dark, pale, muted, glossy, matte, rough, smooth
 - `motivo`: landscape, panorama, figure, portrait, still life, interior, genre scene, architecture, animal, abstract
 - `animo`: happy, sad, calm, nervous, bored, nostalgic
-- `exposicion`: no se escribe; el menú se arma solo con las líneas de `exhibicion` de cada ficha (de la más nueva a la más vieja). Escribe cada expo siempre igual: nombre, lugar, ciudad, año.
+- `exposicion`: no se escribe; la categoría se arma sola con las líneas de `exhibicion` de cada ficha (de la más nueva a la más vieja). Escribe cada expo siempre igual: nombre, lugar, ciudad, año.
 - `destino`: sin destino, exhibido, publicado, vendido, regalado, prestado, perdido, destruido, incierto, desconocido
 
 ## Reglas del catálogo
